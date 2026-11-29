@@ -1,14 +1,10 @@
 {
-  "amsterdamvintagewatches": {
-    "misses": 1,
-    "reason": "no CSV produced this run"
-  },
   "maunderwatches": {
-    "misses": 190,
+    "misses": 191,
     "reason": "no CSV produced this run"
   },
   "watchcenter": {
-    "misses": 309,
+    "misses": 310,
     "reason": "no CSV produced this run"
   }
 }

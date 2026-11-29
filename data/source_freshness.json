@@ -1,7 +1,7 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "ad441c153967dfaa",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "253ba3db74060232",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
     "rows": 76
   },
@@ -12,10 +12,10 @@
     "rows": 321
   },
   "Analog Shift": {
-    "fingerprint": "ccb509d2dab533d7",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "109c66fedcd4ab8c",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 733
+    "rows": 731
   },
   "Belmont Watches": {
     "fingerprint": "fb17ea0ea4cc9d12",
@@ -102,10 +102,10 @@
     "rows": 19
   },
   "Huntington Company": {
-    "fingerprint": "549578f52dcd373d",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "2863498f4b835688",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 102
+    "rows": 107
   },
   "Luna Royster": {
     "fingerprint": "a47f54f930539835",
@@ -204,8 +204,8 @@
     "rows": 80
   },
   "Tropical Watch": {
-    "fingerprint": "5ebfea260fe1cbd3",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "483c7f1d8ab07952",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
     "rows": 122
   },
@@ -216,15 +216,15 @@
     "rows": 48
   },
   "Vintage Watch Fam": {
-    "fingerprint": "80b35fd2d8c9e4ec",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "d144e90530df3cf1",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 621
+    "rows": 620
   },
   "Vintage Watch Shop": {
     "fingerprint": "657ccbde74eec8c9",
     "lastChanged": "2026-11-26",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-11-29",
     "rows": 34
   },
   "Vision Vintage Watches": {
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "8f918f3e132004c1",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "c5bdfb61bd71ffc6",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
     "rows": 54
   },
@@ -438,9 +438,9 @@
     "rows": 127
   },
   "merged:listings": {
-    "fingerprint": "5dc61815605911f4",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "e602961ad646fe4a",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 13770
+    "rows": 13782
   }
 }
