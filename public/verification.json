@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29T10:15:23+00:00",
+  "updated_at": "2026-11-29T22:14:23+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 95,
@@ -48,8 +48,8 @@
     "Amsterdam Vintage Watches": 74,
     "Salt Vintage Watches": 43,
     "Tommy Zhao": 78,
-    "eBay": 49
+    "eBay": 48
   },
-  "total_listings": 4664,
+  "total_listings": 4663,
   "sources_tracked": 46
 }

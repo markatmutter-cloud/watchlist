@@ -12,10 +12,10 @@
     "rows": 321
   },
   "Analog Shift": {
-    "fingerprint": "109c66fedcd4ab8c",
+    "fingerprint": "78eaf13fde65d06e",
     "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 731
+    "rows": 729
   },
   "Belmont Watches": {
     "fingerprint": "fb17ea0ea4cc9d12",
@@ -54,8 +54,8 @@
     "rows": 121
   },
   "Collectors Corner NY": {
-    "fingerprint": "0ae8ae78a61e36dd",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "06daeefd97e5b343",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
     "rows": 111
   },
@@ -108,10 +108,10 @@
     "rows": 107
   },
   "Luna Royster": {
-    "fingerprint": "a47f54f930539835",
-    "lastChanged": "2026-11-25",
+    "fingerprint": "60c68a43b8120937",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 32
+    "rows": 30
   },
   "Maunder Watches": {
     "fingerprint": "1b40d0d8891c8323",
@@ -132,14 +132,14 @@
     "rows": 26
   },
   "Oliver & Clarke": {
-    "fingerprint": "5839c2fa86638db2",
-    "lastChanged": "2026-11-26",
+    "fingerprint": "b7623d46387358ed",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 110
+    "rows": 109
   },
   "Pascal Karp": {
-    "fingerprint": "da2dc962e6dc75c9",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "525da7cc372867cd",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
     "rows": 103
   },
@@ -156,10 +156,10 @@
     "rows": 15
   },
   "Salt Vintage Watches": {
-    "fingerprint": "ae68f38b10e2a668",
-    "lastChanged": "2026-11-26",
+    "fingerprint": "e239d3a292732249",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 43
+    "rows": 42
   },
   "Shuck the Oyster": {
     "fingerprint": "566b268c2ef7da57",
@@ -180,10 +180,10 @@
     "rows": 165
   },
   "Swiss Hours": {
-    "fingerprint": "535e7b5306c27246",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "b93ba5b8ece1d0af",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 72
+    "rows": 71
   },
   "The Vintage Watch": {
     "fingerprint": "cc1c56c184831f26",
@@ -204,14 +204,14 @@
     "rows": 80
   },
   "Tropical Watch": {
-    "fingerprint": "483c7f1d8ab07952",
+    "fingerprint": "cd4df6c4ebe901ea",
     "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 122
+    "rows": 119
   },
   "Vintage Watch Collective": {
-    "fingerprint": "d7f870fe73acdcb3",
-    "lastChanged": "2026-11-27",
+    "fingerprint": "a0f71477893af8c6",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
     "rows": 48
   },
@@ -228,10 +228,10 @@
     "rows": 34
   },
   "Vision Vintage Watches": {
-    "fingerprint": "858a1e2f5e46233b",
+    "fingerprint": "3b253966e263e39a",
     "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 109
+    "rows": 110
   },
   "Watch Brothers London": {
     "fingerprint": "716d3f65afcfba0c",
@@ -438,9 +438,9 @@
     "rows": 127
   },
   "merged:listings": {
-    "fingerprint": "064d5431e670bf11",
+    "fingerprint": "5edb91dfa1726966",
     "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
-    "rows": 13782
+    "rows": 13783
   }
 }
