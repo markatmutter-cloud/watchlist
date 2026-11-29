@@ -282,8 +282,8 @@
     "rows": 170
   },
   "calendar:antiquorum": {
-    "fingerprint": "a834f4030143be95",
-    "lastChanged": "2026-11-09",
+    "fingerprint": "0ea6f8bd9afea2bf",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
     "rows": 3
   },
@@ -426,14 +426,14 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "3c89f3a5d5cf3ce8",
+    "fingerprint": "3adc9480fe9dae8f",
     "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
     "rows": 8042
   },
   "merged:auctions": {
-    "fingerprint": "d30f8ef3a3a9971d",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "d71c155f81d2bfef",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-29",
     "rows": 127
   },
