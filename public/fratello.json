@@ -44711,6 +44711,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "news",
+      "design"
+    ],
     "title": "Weather Permitting: The Omega × Swatch MoonSwatch Mission to Earthphase – Silver Snowflake",
     "updated_at": "2026-11-25",
     "url": "https://www.fratellowatches.com/omega-x-swatch-moonswatch-mission-to-earthphase-silver-snowflake-a-moonswatch-that-depends-on-the-weather/",
@@ -51223,6 +51227,11 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "celebrity",
+      "aviation",
+      "collecting_philosophy"
+    ],
     "title": "The Watch And The Wearer: Rosemary Arnold And Her Breitling Navitimer Cosmonaute",
     "updated_at": "2026-11-28",
     "url": "https://www.fratellowatches.com/rosemary-arnold-and-her-breitling-navitimer-cosmonaute/",
@@ -60209,6 +60218,9 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "review"
+    ],
     "title": "Sunday Morning Showdown: Casio CMK-100 Vs. Citizen NJ0180",
     "updated_at": "2026-11-28",
     "url": "https://www.fratellowatches.com/sunday-morning-showdown-casio-cmk-100-vs-citizen-nj0180/",
