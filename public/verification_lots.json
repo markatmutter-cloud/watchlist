@@ -1,22 +1,22 @@
 {
-  "date": "2026-11-29",
-  "updated_at": "2026-11-29T15:11:26+00:00",
+  "date": "2026-11-30",
+  "updated_at": "2026-11-30T18:08:27+00:00",
   "alerts": [
     {
       "house": "Antiquorum",
       "level": "WARN",
-      "today": 133,
+      "today": 134,
       "median": 461,
-      "note": "count is 29% of recent median (133 vs ~461)"
+      "note": "count is 29% of recent median (134 vs ~461)"
     }
   ],
   "counts": {
     "Marteau & Co": 23,
-    "Antiquorum": 133,
+    "Antiquorum": 134,
     "Christie's": 642,
     "Phillips": 246,
     "Sotheby's": 819
   },
-  "total_live_lots": 1863,
+  "total_live_lots": 1864,
   "houses_tracked": 5
 }
