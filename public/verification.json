@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated_at": "2026-11-30T02:27:56+00:00",
+  "updated_at": "2026-11-30T11:26:04+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 95,
@@ -19,8 +19,8 @@
     "DB1983": 48,
     "Hairspring": 34,
     "Somlo": 165,
-    "Analog Shift": 701,
-    "Watches of Knightsbridge": 55,
+    "Analog Shift": 700,
+    "Watches of Knightsbridge": 73,
     "Belmont Watches": 37,
     "Watchfid": 54,
     "Bulang & Sons": 151,
@@ -45,11 +45,11 @@
     "Swiss Hours": 68,
     "Watch Center": 261,
     "Amsterdam Watch Company": 310,
-    "Amsterdam Vintage Watches": 74,
+    "Amsterdam Vintage Watches": 75,
     "Salt Vintage Watches": 42,
     "Tommy Zhao": 78,
     "eBay": 48
   },
-  "total_listings": 4664,
+  "total_listings": 4682,
   "sources_tracked": 46
 }
