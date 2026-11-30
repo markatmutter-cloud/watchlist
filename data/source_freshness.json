@@ -12,10 +12,10 @@
     "rows": 321
   },
   "Analog Shift": {
-    "fingerprint": "78eaf13fde65d06e",
-    "lastChanged": "2026-11-29",
+    "fingerprint": "b679e4124d535a02",
+    "lastChanged": "2026-11-30",
     "lastSeen": "2026-11-30",
-    "rows": 729
+    "rows": 728
   },
   "Belmont Watches": {
     "fingerprint": "fb17ea0ea4cc9d12",
@@ -54,8 +54,8 @@
     "rows": 121
   },
   "Collectors Corner NY": {
-    "fingerprint": "06daeefd97e5b343",
-    "lastChanged": "2026-11-29",
+    "fingerprint": "2d110cb18e78b330",
+    "lastChanged": "2026-11-30",
     "lastSeen": "2026-11-30",
     "rows": 111
   },
@@ -96,10 +96,10 @@
     "rows": 47
   },
   "Heuertime": {
-    "fingerprint": "a0acc6c39f441461",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "d73bf5b6beea84e8",
+    "lastChanged": "2026-11-30",
     "lastSeen": "2026-11-30",
-    "rows": 19
+    "rows": 28
   },
   "Huntington Company": {
     "fingerprint": "2863498f4b835688",
@@ -108,10 +108,10 @@
     "rows": 107
   },
   "Luna Royster": {
-    "fingerprint": "60c68a43b8120937",
-    "lastChanged": "2026-11-29",
+    "fingerprint": "c051f2d7d19cc2c6",
+    "lastChanged": "2026-11-30",
     "lastSeen": "2026-11-30",
-    "rows": 30
+    "rows": 32
   },
   "Maunder Watches": {
     "fingerprint": "1b40d0d8891c8323",
@@ -204,8 +204,8 @@
     "rows": 80
   },
   "Tropical Watch": {
-    "fingerprint": "cd4df6c4ebe901ea",
-    "lastChanged": "2026-11-29",
+    "fingerprint": "12e287ab0c583343",
+    "lastChanged": "2026-11-30",
     "lastSeen": "2026-11-30",
     "rows": 119
   },
@@ -216,8 +216,8 @@
     "rows": 48
   },
   "Vintage Watch Fam": {
-    "fingerprint": "d144e90530df3cf1",
-    "lastChanged": "2026-11-29",
+    "fingerprint": "a63cdacdf75de41c",
+    "lastChanged": "2026-11-30",
     "lastSeen": "2026-11-30",
     "rows": 620
   },
@@ -246,8 +246,8 @@
     "rows": 429
   },
   "Watch Club": {
-    "fingerprint": "a2624d26e5dd4c16",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "baba9113fe8483bf",
+    "lastChanged": "2026-11-30",
     "lastSeen": "2026-11-30",
     "rows": 55
   },
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "c5bdfb61bd71ffc6",
-    "lastChanged": "2026-11-29",
+    "fingerprint": "f847011603b479cd",
+    "lastChanged": "2026-11-30",
     "lastSeen": "2026-11-30",
     "rows": 54
   },
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "483e7f13629a17ba",
-    "lastChanged": "2026-11-30",
+    "fingerprint": "925c70c9d0395760",
+    "lastChanged": "2026-11-29",
     "lastSeen": "2026-11-30",
     "rows": 8042
   },
@@ -438,9 +438,9 @@
     "rows": 127
   },
   "merged:listings": {
-    "fingerprint": "5edb91dfa1726966",
-    "lastChanged": "2026-11-29",
+    "fingerprint": "3a38de39506043e0",
+    "lastChanged": "2026-11-30",
     "lastSeen": "2026-11-30",
-    "rows": 13783
+    "rows": 13785
   }
 }
