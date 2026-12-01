@@ -1,15 +1,15 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "f9144261c57434ef",
+    "fingerprint": "1213bc5ea75dbf24",
     "lastChanged": "2026-12-01",
     "lastSeen": "2026-12-01",
-    "rows": 77
+    "rows": 76
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "bdf92e49803a5d75",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "7b31af4b7e1e8aee",
+    "lastChanged": "2026-12-01",
     "lastSeen": "2026-12-01",
-    "rows": 321
+    "rows": 318
   },
   "Analog Shift": {
     "fingerprint": "66805997fdd2d178",
@@ -30,10 +30,10 @@
     "rows": 92
   },
   "Bulang & Sons": {
-    "fingerprint": "f9e3a4565d24be5b",
+    "fingerprint": "567fdc4a476e0fc0",
     "lastChanged": "2026-12-01",
     "lastSeen": "2026-12-01",
-    "rows": 151
+    "rows": 150
   },
   "Central Watch": {
     "fingerprint": "65d8c000ec69d957",
@@ -66,10 +66,10 @@
     "rows": 111
   },
   "DB1983": {
-    "fingerprint": "123be763fbf5f1fe",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "93fb6172defae13f",
+    "lastChanged": "2026-12-01",
     "lastSeen": "2026-12-01",
-    "rows": 49
+    "rows": 48
   },
   "European Watch": {
     "fingerprint": "377ca4b8e658add8",
@@ -84,10 +84,10 @@
     "rows": 5
   },
   "Grey & Patina": {
-    "fingerprint": "99ada333ac6e9d5e",
+    "fingerprint": "48377a6c8967a483",
     "lastChanged": "2026-12-01",
     "lastSeen": "2026-12-01",
-    "rows": 34
+    "rows": 35
   },
   "Hairspring": {
     "fingerprint": "e2d9d4fcaa72e4a6",
@@ -138,10 +138,10 @@
     "rows": 108
   },
   "Pascal Karp": {
-    "fingerprint": "667ac1eeb947626f",
+    "fingerprint": "5dfe394fa7bf6ac9",
     "lastChanged": "2026-12-01",
     "lastSeen": "2026-12-01",
-    "rows": 101
+    "rows": 102
   },
   "Romain R\u00e9a": {
     "fingerprint": "496f1dc73086b90a",
@@ -228,10 +228,10 @@
     "rows": 34
   },
   "Vision Vintage Watches": {
-    "fingerprint": "483f5aed2c0a2dd5",
+    "fingerprint": "3e13da6809da1b8b",
     "lastChanged": "2026-12-01",
     "lastSeen": "2026-12-01",
-    "rows": 110
+    "rows": 111
   },
   "Watch Brothers London": {
     "fingerprint": "716d3f65afcfba0c",
@@ -276,10 +276,10 @@
     "rows": 5
   },
   "Wind Vintage": {
-    "fingerprint": "2505baebe4a312f5",
+    "fingerprint": "1f328c090113c288",
     "lastChanged": "2026-12-01",
     "lastSeen": "2026-12-01",
-    "rows": 175
+    "rows": 173
   },
   "calendar:antiquorum": {
     "fingerprint": "0ea6f8bd9afea2bf",
@@ -438,9 +438,9 @@
     "rows": 127
   },
   "merged:listings": {
-    "fingerprint": "48f29451e9fa85e9",
+    "fingerprint": "8db5e13b50c29e68",
     "lastChanged": "2026-12-01",
     "lastSeen": "2026-12-01",
-    "rows": 13844
+    "rows": 13847
   }
 }
