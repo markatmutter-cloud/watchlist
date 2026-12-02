@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T18:08:27+00:00",
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02T01:05:06+00:00",
   "alerts": [
     {
       "house": "Antiquorum",
@@ -15,8 +15,8 @@
     "Antiquorum": 134,
     "Christie's": 642,
     "Phillips": 246,
-    "Sotheby's": 819
+    "Sotheby's": 839
   },
-  "total_live_lots": 1864,
+  "total_live_lots": 1884,
   "houses_tracked": 5
 }
