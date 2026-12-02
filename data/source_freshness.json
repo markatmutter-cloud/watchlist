@@ -1,15 +1,15 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "ce9ef2b650ec55e5",
-    "lastChanged": "2026-12-01",
-    "lastSeen": "2026-12-02",
-    "rows": 71
-  },
-  "Amsterdam Watch Company": {
-    "fingerprint": "c7d47202dee0e507",
+    "fingerprint": "0a688e21351dadcc",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
-    "rows": 325
+    "rows": 67
+  },
+  "Amsterdam Watch Company": {
+    "fingerprint": "6cd50fe435ed5639",
+    "lastChanged": "2026-12-02",
+    "lastSeen": "2026-12-02",
+    "rows": 322
   },
   "Analog Shift": {
     "fingerprint": "d4b524844df5b013",
@@ -30,16 +30,16 @@
     "rows": 92
   },
   "Bulang & Sons": {
-    "fingerprint": "f2476674fe573afa",
+    "fingerprint": "253fdf9c7642dce6",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
     "rows": 152
   },
   "Central Watch": {
-    "fingerprint": "365a4d14a566f0f6",
+    "fingerprint": "bbfd663887e00bd7",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
-    "rows": 185
+    "rows": 188
   },
   "Chronoholic": {
     "fingerprint": "1e046eb43f7384b8",
@@ -90,16 +90,16 @@
     "rows": 34
   },
   "Hairspring": {
-    "fingerprint": "eb7ea42fc72d9470",
+    "fingerprint": "81691f7030cd0693",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
     "rows": 48
   },
   "Heuertime": {
-    "fingerprint": "a0acc6c39f441461",
+    "fingerprint": "0af8428d44767c5a",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
-    "rows": 19
+    "rows": 21
   },
   "Huntington Company": {
     "fingerprint": "2863498f4b835688",
@@ -138,8 +138,8 @@
     "rows": 108
   },
   "Pascal Karp": {
-    "fingerprint": "625f96f6e24f340b",
-    "lastChanged": "2026-12-01",
+    "fingerprint": "d8f5eb025a6c3d7a",
+    "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
     "rows": 103
   },
@@ -174,16 +174,16 @@
     "rows": 43
   },
   "Somlo": {
-    "fingerprint": "cc451f043fe4d62b",
-    "lastChanged": "2026-12-01",
+    "fingerprint": "5e641cffd4a3ffe7",
+    "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
     "rows": 168
   },
   "Swiss Hours": {
-    "fingerprint": "eef0a595231dbf27",
+    "fingerprint": "127485b85856a4d4",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
-    "rows": 72
+    "rows": 73
   },
   "The Vintage Watch": {
     "fingerprint": "cc1c56c184831f26",
@@ -192,10 +192,10 @@
     "rows": 33
   },
   "Tokant": {
-    "fingerprint": "7b75195221bfe521",
-    "lastChanged": "2026-12-01",
+    "fingerprint": "5ea0d3861e776e03",
+    "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
-    "rows": 34
+    "rows": 35
   },
   "Tommy Zhao": {
     "fingerprint": "c1d1404fdf64ff66",
@@ -216,7 +216,7 @@
     "rows": 49
   },
   "Vintage Watch Fam": {
-    "fingerprint": "4738217b51b0b1d9",
+    "fingerprint": "41138e17905dff30",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
     "rows": 654
@@ -228,16 +228,16 @@
     "rows": 36
   },
   "Vision Vintage Watches": {
-    "fingerprint": "f5a4ebf2a2fe082e",
+    "fingerprint": "912789c9680cf02f",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
     "rows": 111
   },
   "Watch Brothers London": {
-    "fingerprint": "961aa60094e3b4b4",
+    "fingerprint": "f7b11a3ae6646948",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
-    "rows": 5
+    "rows": 4
   },
   "Watch Center": {
     "fingerprint": "3707b75fa5d6d83d",
@@ -246,7 +246,7 @@
     "rows": 429
   },
   "Watch Club": {
-    "fingerprint": "6edfeea40bb8ff5b",
+    "fingerprint": "ed14893edad56db3",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
     "rows": 55
@@ -264,10 +264,10 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "654051f827a660ce",
+    "fingerprint": "8832b0c28bb15341",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
-    "rows": 54
+    "rows": 52
   },
   "Watchurbia": {
     "fingerprint": "1e598902a3ebd84a",
@@ -276,10 +276,10 @@
     "rows": 5
   },
   "Wind Vintage": {
-    "fingerprint": "c4f3ba62d9dd5072",
+    "fingerprint": "9e2371f4fe87a0cf",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
-    "rows": 170
+    "rows": 173
   },
   "calendar:antiquorum": {
     "fingerprint": "0ea6f8bd9afea2bf",
@@ -438,9 +438,9 @@
     "rows": 128
   },
   "merged:listings": {
-    "fingerprint": "34a555bb55838f12",
+    "fingerprint": "469bf136fb3b100b",
     "lastChanged": "2026-12-02",
     "lastSeen": "2026-12-02",
-    "rows": 13924
+    "rows": 13933
   }
 }
