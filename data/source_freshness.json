@@ -324,10 +324,10 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "b3a01613dd77ecf1",
+    "fingerprint": "b120247a1334368c",
     "lastChanged": "2026-12-03",
     "lastSeen": "2026-12-03",
-    "rows": 48
+    "rows": 47
   },
   "editorial:acollectedman_journal": {
     "fingerprint": "5b2287a5ce9dddd2",
@@ -438,7 +438,7 @@
     "rows": 128
   },
   "merged:listings": {
-    "fingerprint": "5a6a45894d3a6ed3",
+    "fingerprint": "9ce0a935c9b31370",
     "lastChanged": "2026-12-03",
     "lastSeen": "2026-12-03",
     "rows": 13955
