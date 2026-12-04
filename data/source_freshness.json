@@ -282,14 +282,14 @@
     "rows": 171
   },
   "calendar:antiquorum": {
-    "fingerprint": "0ea6f8bd9afea2bf",
-    "lastChanged": "2026-11-29",
+    "fingerprint": "dd4324aeee1a3527",
+    "lastChanged": "2026-12-04",
     "lastSeen": "2026-12-04",
-    "rows": 3
+    "rows": 1
   },
   "calendar:christies": {
-    "fingerprint": "9f083a8e0955ffc4",
-    "lastChanged": "2026-11-27",
+    "fingerprint": "922a3f11d11625ff",
+    "lastChanged": "2026-12-04",
     "lastSeen": "2026-12-04",
     "rows": 5
   },
@@ -306,8 +306,8 @@
     "rows": 20
   },
   "calendar:phillips": {
-    "fingerprint": "e1f58c6767e6651d",
-    "lastChanged": "2026-11-24",
+    "fingerprint": "a8547ce90139d44c",
+    "lastChanged": "2026-12-04",
     "lastSeen": "2026-12-04",
     "rows": 5
   },
@@ -426,16 +426,16 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "76ef1f74344d1aad",
-    "lastChanged": "2026-12-03",
+    "fingerprint": "3c11f205b104bb04",
+    "lastChanged": "2026-12-04",
     "lastSeen": "2026-12-04",
-    "rows": 8185
+    "rows": 8183
   },
   "merged:auctions": {
-    "fingerprint": "659a7616b78e67ad",
-    "lastChanged": "2026-12-03",
+    "fingerprint": "72e615e6663727a5",
+    "lastChanged": "2026-12-04",
     "lastSeen": "2026-12-04",
-    "rows": 128
+    "rows": 129
   },
   "merged:listings": {
     "fingerprint": "8cac30a3abc24f0c",
