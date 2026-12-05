@@ -282,16 +282,16 @@
     "rows": 167
   },
   "calendar:antiquorum": {
-    "fingerprint": "dd4324aeee1a3527",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "b40f198606c07f9c",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
     "rows": 1
   },
   "calendar:christies": {
-    "fingerprint": "922a3f11d11625ff",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "676c080cb9c5c5cd",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 5
+    "rows": 4
   },
   "calendar:marteauandco": {
     "fingerprint": "7daf5d37e07be88c",
@@ -426,16 +426,16 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "092b42d1cee301be",
+    "fingerprint": "63e999ecf95774a0",
     "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 8183
+    "rows": 8334
   },
   "merged:auctions": {
-    "fingerprint": "72e615e6663727a5",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "fcf2125c30eb13ac",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 129
+    "rows": 130
   },
   "merged:listings": {
     "fingerprint": "e3c503276d0401a9",

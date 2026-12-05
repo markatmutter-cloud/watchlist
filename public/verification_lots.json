@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-04",
-  "updated_at": "2026-12-04T06:57:19+00:00",
+  "date": "2026-12-05",
+  "updated_at": "2026-12-05T15:21:17+00:00",
   "alerts": [],
   "counts": {
     "Marteau & Co": 23,
-    "Antiquorum": 134,
-    "Christie's": 763,
-    "Phillips": 231,
+    "Antiquorum": 285,
+    "Christie's": 639,
+    "Phillips": 206,
     "Sotheby's": 839
   },
-  "total_live_lots": 1990,
+  "total_live_lots": 1992,
   "houses_tracked": 5
 }
