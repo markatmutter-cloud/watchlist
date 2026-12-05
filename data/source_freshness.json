@@ -60,10 +60,10 @@
     "rows": 108
   },
   "Craft & Tailored": {
-    "fingerprint": "1b5fa4b9432161a9",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "b004a78c5ac5291f",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 111
+    "rows": 112
   },
   "DB1983": {
     "fingerprint": "cd4c69eb23f64650",
@@ -96,10 +96,10 @@
     "rows": 47
   },
   "Heuertime": {
-    "fingerprint": "a0acc6c39f441461",
-    "lastChanged": "2026-12-03",
+    "fingerprint": "0858ba26a770beb1",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 19
+    "rows": 20
   },
   "Huntington Company": {
     "fingerprint": "44faccfd23f6297c",
@@ -168,8 +168,8 @@
     "rows": 145
   },
   "Sierra Time Co": {
-    "fingerprint": "16cf7035e97f3f73",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "02a0ecdca325dace",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
     "rows": 45
   },
@@ -204,10 +204,10 @@
     "rows": 91
   },
   "Tropical Watch": {
-    "fingerprint": "1c86910e40f81b90",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "36480fd8ad158092",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 131
+    "rows": 129
   },
   "Vintage Watch Collective": {
     "fingerprint": "1ef21ae903f58b91",
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "42b7a8f690e0b4ba",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "b25dd00ae9a8f041",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
     "rows": 55
   },
@@ -276,10 +276,10 @@
     "rows": 4
   },
   "Wind Vintage": {
-    "fingerprint": "1abf5e6e1e7cee23",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "60cd43767868a694",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 171
+    "rows": 167
   },
   "calendar:antiquorum": {
     "fingerprint": "dd4324aeee1a3527",
@@ -438,9 +438,9 @@
     "rows": 129
   },
   "merged:listings": {
-    "fingerprint": "8af5d2f699792e2f",
+    "fingerprint": "5e947d8e005e06ef",
     "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 14099
+    "rows": 14101
   }
 }
