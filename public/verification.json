@@ -1,19 +1,19 @@
 {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05T02:46:13+00:00",
+  "updated_at": "2026-12-05T10:35:24+00:00",
   "alerts": [],
   "counts": {
-    "Wind Vintage": 117,
-    "Tropical Watch": 131,
+    "Wind Vintage": 113,
+    "Tropical Watch": 128,
     "Menta Watches": 59,
     "Collectors Corner NY": 99,
     "Falco Watches": 5,
     "Pascal Karp": 104,
     "Tokant": 32,
     "Romain R\u00e9a": 241,
-    "Grey & Patina": 36,
+    "Grey & Patina": 38,
     "Oliver & Clarke": 96,
-    "Craft & Tailored": 84,
+    "Craft & Tailored": 85,
     "Watch Brothers London": 4,
     "Sierra Time Co": 45,
     "DB1983": 43,
@@ -48,8 +48,8 @@
     "Amsterdam Vintage Watches": 64,
     "Salt Vintage Watches": 43,
     "Tommy Zhao": 89,
-    "eBay": 48
+    "eBay": 46
   },
-  "total_listings": 4751,
+  "total_listings": 4745,
   "sources_tracked": 46
 }

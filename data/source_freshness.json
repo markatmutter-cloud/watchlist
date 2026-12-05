@@ -6,16 +6,16 @@
     "rows": 66
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "a089cd8ba0071d21",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "243a25bf3cbb8a2b",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
     "rows": 332
   },
   "Analog Shift": {
-    "fingerprint": "6e374b59d0522a36",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "522f183ecba075c8",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 705
+    "rows": 704
   },
   "Belmont Watches": {
     "fingerprint": "08d3acc1b110fc00",
@@ -60,10 +60,10 @@
     "rows": 108
   },
   "Craft & Tailored": {
-    "fingerprint": "b004a78c5ac5291f",
+    "fingerprint": "23ce6f0d324bc7c1",
     "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 112
+    "rows": 113
   },
   "DB1983": {
     "fingerprint": "cd4c69eb23f64650",
@@ -84,10 +84,10 @@
     "rows": 5
   },
   "Grey & Patina": {
-    "fingerprint": "55dfcc90cbc44cb1",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "fd017a246f1052cc",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 36
+    "rows": 38
   },
   "Hairspring": {
     "fingerprint": "ac7c124d4821c6f4",
@@ -96,10 +96,10 @@
     "rows": 47
   },
   "Heuertime": {
-    "fingerprint": "0858ba26a770beb1",
+    "fingerprint": "a0acc6c39f441461",
     "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 20
+    "rows": 19
   },
   "Huntington Company": {
     "fingerprint": "44faccfd23f6297c",
@@ -138,8 +138,8 @@
     "rows": 109
   },
   "Pascal Karp": {
-    "fingerprint": "aa09af2859227dcd",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "4a7a58b0c0dc647a",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
     "rows": 105
   },
@@ -438,9 +438,9 @@
     "rows": 129
   },
   "merged:listings": {
-    "fingerprint": "5e947d8e005e06ef",
+    "fingerprint": "8da396ead1f50ca3",
     "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-05",
-    "rows": 14101
+    "rows": 14104
   }
 }
