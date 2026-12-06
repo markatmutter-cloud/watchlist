@@ -60,10 +60,10 @@
     "rows": 104
   },
   "Craft & Tailored": {
-    "fingerprint": "70834e98eb79894f",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "23ce6f0d324bc7c1",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-06",
-    "rows": 112
+    "rows": 113
   },
   "DB1983": {
     "fingerprint": "cd4c69eb23f64650",
@@ -96,10 +96,10 @@
     "rows": 48
   },
   "Heuertime": {
-    "fingerprint": "0858ba26a770beb1",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "a0acc6c39f441461",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-06",
-    "rows": 20
+    "rows": 19
   },
   "Huntington Company": {
     "fingerprint": "acae3a8a8a511c88",
@@ -132,10 +132,10 @@
     "rows": 26
   },
   "Oliver & Clarke": {
-    "fingerprint": "4752de2ee499b227",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "3a171a19d1027b8f",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-06",
-    "rows": 106
+    "rows": 107
   },
   "Pascal Karp": {
     "fingerprint": "df2e560f4e3b19a1",
@@ -204,8 +204,8 @@
     "rows": 91
   },
   "Tropical Watch": {
-    "fingerprint": "0dd04ae7a333b213",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "d1c1bd0599a5ca93",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-06",
     "rows": 124
   },
@@ -216,8 +216,8 @@
     "rows": 50
   },
   "Vintage Watch Fam": {
-    "fingerprint": "3ee102bc3370064a",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "fc77dcec1c140ac3",
+    "lastChanged": "2026-12-04",
     "lastSeen": "2026-12-06",
     "rows": 630
   },
@@ -228,8 +228,8 @@
     "rows": 36
   },
   "Vision Vintage Watches": {
-    "fingerprint": "ef5897887dce12dd",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "aa89ea55169a47f2",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-06",
     "rows": 116
   },
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "05622fe75e3ff85d",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "b25dd00ae9a8f041",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-06",
     "rows": 55
   },
@@ -276,10 +276,10 @@
     "rows": 4
   },
   "Wind Vintage": {
-    "fingerprint": "b14ca51b606369cd",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "2706a41afa113359",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-06",
-    "rows": 177
+    "rows": 174
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "8989d74c09f1890a",
-    "lastChanged": "2026-12-05",
+    "fingerprint": "1f278c0fa4bde99f",
+    "lastChanged": "2026-12-06",
     "lastSeen": "2026-12-06",
     "rows": 8334
   },
@@ -438,9 +438,9 @@
     "rows": 130
   },
   "merged:listings": {
-    "fingerprint": "77298cdee581b6f6",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "95b5247c9fc1e56c",
+    "lastChanged": "2026-12-05",
     "lastSeen": "2026-12-06",
-    "rows": 14121
+    "rows": 14118
   }
 }
