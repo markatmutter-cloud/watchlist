@@ -12953,6 +12953,9 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "news"
+    ],
     "title": "Event Invitation: Join Us For An OMEGA × Fratello Evening On December 15",
     "updated_at": "2026-12-02",
     "url": "https://www.fratellowatches.com/event-invitation-join-us-for-an-omega-x-fratello-evening-on-december-15/",
@@ -34926,6 +34929,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "news",
+      "design"
+    ],
     "title": "Longines Gives The Conquest Chrono A Titanium Makeover For The Ski Edition 2027",
     "updated_at": "2026-12-01",
     "url": "https://www.fratellowatches.com/longines-gives-the-conquest-chrono-a-titanium-makeover-for-the-ski-edition-2027/",
@@ -37351,6 +37358,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "review",
+      "collecting_philosophy"
+    ],
     "title": "My First G-Shock: Bodysurfing At Bondi With The G-5600UE-1",
     "updated_at": "2026-12-02",
     "url": "https://www.fratellowatches.com/my-first-g-shock-the-g-5600ue-1/",
@@ -39267,6 +39278,11 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "celebrity",
+      "collecting_philosophy",
+      "reference_profile"
+    ],
     "title": "Not For Sale: Inside Paul Altieri’s 134-Watch Vintage Rolex Collection",
     "updated_at": "2026-12-04",
     "url": "https://www.fratellowatches.com/not-for-sale-inside-paul-altieris-134-watch-vintage-rolex-collection/",
@@ -48079,6 +48095,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "news",
+      "review"
+    ],
     "title": "RJ’s Best Watches Of 2026: Featuring Piaget, Chopard, Fleming, Rolex, And More",
     "updated_at": "2026-12-03",
     "url": "https://www.fratellowatches.com/rjs-best-watches-of-2026-featuring-piaget-chopard-fleming-rolex-and-more/",
@@ -77705,6 +77725,11 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "military",
+      "celebrity",
+      "life_lessons"
+    ],
     "title": "The Watch And The Wearer: Bluey Truscott’s Gold Rolex",
     "updated_at": "2026-12-05",
     "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-bluey-truscotts-gold-rolex/",

@@ -6261,6 +6261,10 @@
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "reference_profile",
+      "racing"
+    ],
     "title": "WATCHFID ACCUEILLE LOIC VOUMARD ET RENFORCE SES AMBITIONS INTERNATIONALES by MONTRES DE LUXE",
     "updated_at": "2026-12-04",
     "url": "https://www.watchfid.com/watchfid-accueille-loic-voumard-et-renforce-ses-ambitions-internationales-by-montres-de-luxe/",
@@ -6303,6 +6307,11 @@
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "reference_profile",
+      "celebrity",
+      "brand_history"
+    ],
     "title": "WATCHFID COLLECTIBLES DAYTONA PAUL NEWMAN ONLY by L’EXPRESS",
     "updated_at": "2026-12-05",
     "url": "https://www.watchfid.com/watchfid-collectibels-daytona-paul-newman-only-by-lexpress/",

@@ -10805,6 +10805,10 @@
     "source": "hairspring_finds",
     "source_type": "editorial_finds",
     "sub_model": null,
+    "themes": [
+      "reference_profile",
+      "complications"
+    ],
     "title": "5951P Patek Philippe Split Seconds Perpetual Calendar",
     "updated_at": "2026-12-03",
     "url": "https://hairspring.com/blogs/finds/5951p-patek-philippe-split-seconds-perpetual-calendar",
