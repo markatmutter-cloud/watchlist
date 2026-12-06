@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at": "2026-12-06T01:58:05+00:00",
+  "updated_at": "2026-12-06T10:16:48+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 123,
@@ -13,7 +13,7 @@
     "Romain R\u00e9a": 241,
     "Grey & Patina": 35,
     "Oliver & Clarke": 94,
-    "Craft & Tailored": 85,
+    "Craft & Tailored": 84,
     "Watch Brothers London": 4,
     "Sierra Time Co": 45,
     "DB1983": 43,
@@ -25,14 +25,14 @@
     "Watchfid": 55,
     "Bulang & Sons": 154,
     "Moonphase": 26,
-    "Huntington Company": 94,
+    "Huntington Company": 102,
     "The Vintage Watch": 32,
     "Chronoholic": 4,
     "Vintage Watch Fam": 614,
     "Shuck the Oyster": 140,
     "Central Watch": 184,
     "Vintage Watch Collective": 48,
-    "Vision Vintage Watches": 88,
+    "Vision Vintage Watches": 89,
     "Watchurbia": 4,
     "Maunder Watches": 73,
     "Watch Club": 57,
@@ -50,6 +50,6 @@
     "Tommy Zhao": 89,
     "eBay": 47
   },
-  "total_listings": 4743,
+  "total_listings": 4751,
   "sources_tracked": 46
 }
