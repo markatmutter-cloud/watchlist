@@ -12,10 +12,10 @@
     "rows": 332
   },
   "Analog Shift": {
-    "fingerprint": "3516f345f35e8b8b",
-    "lastChanged": "2026-12-05",
+    "fingerprint": "2f040280c88fbc50",
+    "lastChanged": "2026-12-06",
     "lastSeen": "2026-12-06",
-    "rows": 703
+    "rows": 701
   },
   "Belmont Watches": {
     "fingerprint": "c8d3407e40030bc6",
@@ -84,16 +84,16 @@
     "rows": 5
   },
   "Grey & Patina": {
-    "fingerprint": "3116f52de2fb8c56",
-    "lastChanged": "2026-12-05",
-    "lastSeen": "2026-12-06",
-    "rows": 35
-  },
-  "Hairspring": {
-    "fingerprint": "31533aa5eb76a96a",
+    "fingerprint": "ff34ff905cc21180",
     "lastChanged": "2026-12-06",
     "lastSeen": "2026-12-06",
-    "rows": 47
+    "rows": 34
+  },
+  "Hairspring": {
+    "fingerprint": "e46a8c12106111f0",
+    "lastChanged": "2026-12-06",
+    "lastSeen": "2026-12-06",
+    "rows": 48
   },
   "Heuertime": {
     "fingerprint": "a0acc6c39f441461",
@@ -198,10 +198,10 @@
     "rows": 33
   },
   "Tommy Zhao": {
-    "fingerprint": "349cf523fb2c1748",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "9cc24bffab379a68",
+    "lastChanged": "2026-12-06",
     "lastSeen": "2026-12-06",
-    "rows": 91
+    "rows": 90
   },
   "Tropical Watch": {
     "fingerprint": "0dd04ae7a333b213",
@@ -210,16 +210,16 @@
     "rows": 124
   },
   "Vintage Watch Collective": {
-    "fingerprint": "1ef21ae903f58b91",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "5ae8b2ab84738d4c",
+    "lastChanged": "2026-12-06",
     "lastSeen": "2026-12-06",
     "rows": 50
   },
   "Vintage Watch Fam": {
-    "fingerprint": "cfa883042e64bd29",
+    "fingerprint": "7fc4128bedc95f98",
     "lastChanged": "2026-12-06",
     "lastSeen": "2026-12-06",
-    "rows": 630
+    "rows": 629
   },
   "Vintage Watch Shop": {
     "fingerprint": "6bd69b15c4b23377",
@@ -228,8 +228,8 @@
     "rows": 36
   },
   "Vision Vintage Watches": {
-    "fingerprint": "aa89ea55169a47f2",
-    "lastChanged": "2026-12-05",
+    "fingerprint": "ef5897887dce12dd",
+    "lastChanged": "2026-12-06",
     "lastSeen": "2026-12-06",
     "rows": 116
   },
@@ -264,10 +264,10 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "05622fe75e3ff85d",
+    "fingerprint": "ba7ed1dfde99b1a8",
     "lastChanged": "2026-12-06",
     "lastSeen": "2026-12-06",
-    "rows": 55
+    "rows": 58
   },
   "Watchurbia": {
     "fingerprint": "2775c69e1295fac5",
@@ -438,9 +438,9 @@
     "rows": 130
   },
   "merged:listings": {
-    "fingerprint": "9f819c990b426cf4",
+    "fingerprint": "17c9b7360cfb575e",
     "lastChanged": "2026-12-06",
     "lastSeen": "2026-12-06",
-    "rows": 14129
+    "rows": 14133
   }
 }

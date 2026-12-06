@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at": "2026-12-06T10:16:48+00:00",
+  "updated_at": "2026-12-06T22:14:01+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 123,
@@ -22,23 +22,23 @@
     "Analog Shift": 676,
     "Watches of Knightsbridge": 72,
     "Belmont Watches": 36,
-    "Watchfid": 55,
+    "Watchfid": 58,
     "Bulang & Sons": 154,
     "Moonphase": 26,
-    "Huntington Company": 102,
+    "Huntington Company": 99,
     "The Vintage Watch": 32,
     "Chronoholic": 4,
     "Vintage Watch Fam": 614,
-    "Shuck the Oyster": 140,
+    "Shuck the Oyster": 139,
     "Central Watch": 184,
-    "Vintage Watch Collective": 48,
-    "Vision Vintage Watches": 89,
+    "Vintage Watch Collective": 47,
+    "Vision Vintage Watches": 88,
     "Watchurbia": 4,
     "Maunder Watches": 73,
     "Watch Club": 57,
     "Vintage Watch Shop": 36,
     "Watches of Lancashire": 53,
-    "Heuertime": 19,
+    "Heuertime": 18,
     "ClassicHeuer": 44,
     "Luna Royster": 32,
     "S.Song Watches": 15,
@@ -48,8 +48,8 @@
     "Amsterdam Vintage Watches": 64,
     "Salt Vintage Watches": 44,
     "Tommy Zhao": 89,
-    "eBay": 47
+    "eBay": 44
   },
-  "total_listings": 4751,
+  "total_listings": 4744,
   "sources_tracked": 46
 }
