@@ -1,14 +1,14 @@
 {
   "date": "2026-12-07",
-  "updated_at": "2026-12-07T02:19:53+00:00",
+  "updated_at": "2026-12-07T11:12:52+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 123,
-    "Tropical Watch": 123,
+    "Tropical Watch": 122,
     "Menta Watches": 59,
     "Collectors Corner NY": 95,
     "Falco Watches": 5,
-    "Pascal Karp": 103,
+    "Pascal Karp": 104,
     "Tokant": 32,
     "Romain R\u00e9a": 241,
     "Grey & Patina": 34,
@@ -28,7 +28,7 @@
     "Huntington Company": 99,
     "The Vintage Watch": 32,
     "Chronoholic": 4,
-    "Vintage Watch Fam": 613,
+    "Vintage Watch Fam": 612,
     "Shuck the Oyster": 139,
     "Central Watch": 184,
     "Vintage Watch Collective": 47,
@@ -50,6 +50,6 @@
     "Tommy Zhao": 88,
     "eBay": 44
   },
-  "total_listings": 4740,
+  "total_listings": 4739,
   "sources_tracked": 46
 }

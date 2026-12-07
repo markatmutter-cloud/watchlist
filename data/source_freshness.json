@@ -30,10 +30,10 @@
     "rows": 92
   },
   "Bulang & Sons": {
-    "fingerprint": "1b32c40c75ac289a",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "927fef0a9de62879",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 154
+    "rows": 149
   },
   "Central Watch": {
     "fingerprint": "344aca57ad6738ca",
@@ -96,10 +96,10 @@
     "rows": 48
   },
   "Heuertime": {
-    "fingerprint": "0858ba26a770beb1",
+    "fingerprint": "a0acc6c39f441461",
     "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 20
+    "rows": 19
   },
   "Huntington Company": {
     "fingerprint": "7e0adb8927cb4d21",
@@ -126,10 +126,10 @@
     "rows": 60
   },
   "Moonphase": {
-    "fingerprint": "c008420356d2233a",
-    "lastChanged": "2026-11-28",
+    "fingerprint": "e466cbbe7d2a6ee8",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 26
+    "rows": 23
   },
   "Oliver & Clarke": {
     "fingerprint": "4752de2ee499b227",
@@ -138,10 +138,10 @@
     "rows": 106
   },
   "Pascal Karp": {
-    "fingerprint": "df2e560f4e3b19a1",
-    "lastChanged": "2026-12-05",
+    "fingerprint": "7ef3c70495a503b4",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 104
+    "rows": 105
   },
   "Romain R\u00e9a": {
     "fingerprint": "52c0017602987253",
@@ -162,10 +162,10 @@
     "rows": 44
   },
   "Shuck the Oyster": {
-    "fingerprint": "2a3786f757ed6f70",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "810bcff1f3ddbd76",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 144
+    "rows": 142
   },
   "Sierra Time Co": {
     "fingerprint": "02a0ecdca325dace",
@@ -192,10 +192,10 @@
     "rows": 33
   },
   "Tokant": {
-    "fingerprint": "8b4cd3712a70fe4b",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "81bb03f986cc0a9b",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 33
+    "rows": 32
   },
   "Tommy Zhao": {
     "fingerprint": "9cc24bffab379a68",
@@ -228,7 +228,7 @@
     "rows": 36
   },
   "Vision Vintage Watches": {
-    "fingerprint": "8a4feec6d7a03fd1",
+    "fingerprint": "ef5897887dce12dd",
     "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
     "rows": 116
@@ -264,10 +264,10 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "6deaa50935d582e2",
+    "fingerprint": "56f30242c0e1e83a",
     "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 56
+    "rows": 58
   },
   "Watchurbia": {
     "fingerprint": "2775c69e1295fac5",
@@ -324,10 +324,10 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "6cb9af3a3b8c0814",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "e2db65a6ec51f419",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 44
+    "rows": 43
   },
   "editorial:acollectedman_journal": {
     "fingerprint": "5b2287a5ce9dddd2",
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "dcefb11484e9d408",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "31f8e3f240dae4a3",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
     "rows": 8334
   },
@@ -438,9 +438,9 @@
     "rows": 130
   },
   "merged:listings": {
-    "fingerprint": "c425d6a13a05239e",
+    "fingerprint": "60d65c2542cc0d47",
     "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 14133
+    "rows": 14134
   }
 }
