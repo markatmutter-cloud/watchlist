@@ -96,10 +96,10 @@
     "rows": 48
   },
   "Heuertime": {
-    "fingerprint": "a0acc6c39f441461",
-    "lastChanged": "2026-12-05",
+    "fingerprint": "0858ba26a770beb1",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 19
+    "rows": 20
   },
   "Huntington Company": {
     "fingerprint": "7e0adb8927cb4d21",
@@ -204,10 +204,10 @@
     "rows": 90
   },
   "Tropical Watch": {
-    "fingerprint": "0dd04ae7a333b213",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "46b4d9e04cbdd4c3",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 124
+    "rows": 123
   },
   "Vintage Watch Collective": {
     "fingerprint": "5ae8b2ab84738d4c",
@@ -216,10 +216,10 @@
     "rows": 50
   },
   "Vintage Watch Fam": {
-    "fingerprint": "7fc4128bedc95f98",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "723b68685a3688ea",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 629
+    "rows": 628
   },
   "Vintage Watch Shop": {
     "fingerprint": "6bd69b15c4b23377",
@@ -228,8 +228,8 @@
     "rows": 36
   },
   "Vision Vintage Watches": {
-    "fingerprint": "ef5897887dce12dd",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "8a4feec6d7a03fd1",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
     "rows": 116
   },
@@ -264,10 +264,10 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "ba7ed1dfde99b1a8",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "6deaa50935d582e2",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
-    "rows": 58
+    "rows": 56
   },
   "Watchurbia": {
     "fingerprint": "2775c69e1295fac5",
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "31f8e3f240dae4a3",
-    "lastChanged": "2026-12-07",
+    "fingerprint": "dcefb11484e9d408",
+    "lastChanged": "2026-12-06",
     "lastSeen": "2026-12-07",
     "rows": 8334
   },
@@ -438,8 +438,8 @@
     "rows": 130
   },
   "merged:listings": {
-    "fingerprint": "17c9b7360cfb575e",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "c425d6a13a05239e",
+    "lastChanged": "2026-12-07",
     "lastSeen": "2026-12-07",
     "rows": 14133
   }
