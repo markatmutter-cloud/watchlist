@@ -12,10 +12,10 @@
     "rows": 332
   },
   "Analog Shift": {
-    "fingerprint": "5799ed57e33c0f19",
+    "fingerprint": "f547bf9b3d5ff5a0",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 689
+    "rows": 688
   },
   "Belmont Watches": {
     "fingerprint": "9a12ee18eb0d3f91",
@@ -90,10 +90,10 @@
     "rows": 32
   },
   "Hairspring": {
-    "fingerprint": "616b3869c8b0480c",
+    "fingerprint": "c6b3942d8cddc8bd",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 49
+    "rows": 48
   },
   "Heuertime": {
     "fingerprint": "a0acc6c39f441461",
@@ -168,10 +168,10 @@
     "rows": 141
   },
   "Sierra Time Co": {
-    "fingerprint": "02a0ecdca325dace",
-    "lastChanged": "2026-12-05",
+    "fingerprint": "16d5a6d71abc2176",
+    "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 45
+    "rows": 44
   },
   "Somlo": {
     "fingerprint": "aa87d30bca89ff47",
@@ -216,10 +216,10 @@
     "rows": 52
   },
   "Vintage Watch Fam": {
-    "fingerprint": "2effe533f5e74729",
+    "fingerprint": "1adcc6d3138b3df9",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 624
+    "rows": 636
   },
   "Vintage Watch Shop": {
     "fingerprint": "a8209a3f03da1058",
@@ -438,9 +438,9 @@
     "rows": 130
   },
   "merged:listings": {
-    "fingerprint": "6248a7f0f1d8ed26",
+    "fingerprint": "bbcfb1463b2ad731",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 14182
+    "rows": 14197
   }
 }
