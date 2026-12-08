@@ -1,15 +1,15 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "7cdd4b00903f0852",
-    "lastChanged": "2026-12-04",
+    "fingerprint": "34b5a153ad06f5a5",
+    "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
     "rows": 66
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "e892e621b077227b",
-    "lastChanged": "2026-12-05",
+    "fingerprint": "e234c52d68b2ffe4",
+    "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 332
+    "rows": 330
   },
   "Analog Shift": {
     "fingerprint": "f547bf9b3d5ff5a0",
@@ -90,16 +90,16 @@
     "rows": 32
   },
   "Hairspring": {
-    "fingerprint": "c6b3942d8cddc8bd",
+    "fingerprint": "103a624c8b8ab5e2",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 48
+    "rows": 49
   },
   "Heuertime": {
-    "fingerprint": "a0acc6c39f441461",
-    "lastChanged": "2026-12-07",
+    "fingerprint": "0858ba26a770beb1",
+    "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 19
+    "rows": 20
   },
   "Huntington Company": {
     "fingerprint": "7e0adb8927cb4d21",
@@ -138,10 +138,10 @@
     "rows": 105
   },
   "Pascal Karp": {
-    "fingerprint": "692e2631c7ffeee2",
+    "fingerprint": "7d60988ba8c0bd04",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 104
+    "rows": 103
   },
   "Romain R\u00e9a": {
     "fingerprint": "6f6b9bf1e809264b",
@@ -162,10 +162,10 @@
     "rows": 43
   },
   "Shuck the Oyster": {
-    "fingerprint": "5ed9642d976b1f8c",
+    "fingerprint": "cd5c56a1667874f6",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 141
+    "rows": 140
   },
   "Sierra Time Co": {
     "fingerprint": "16d5a6d71abc2176",
@@ -192,16 +192,16 @@
     "rows": 33
   },
   "Tokant": {
-    "fingerprint": "dcd784a70f927d74",
+    "fingerprint": "473381491ff21b85",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
     "rows": 33
   },
   "Tommy Zhao": {
-    "fingerprint": "9cc24bffab379a68",
-    "lastChanged": "2026-12-06",
+    "fingerprint": "a3c6aa3dbb91d0b9",
+    "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 90
+    "rows": 89
   },
   "Tropical Watch": {
     "fingerprint": "c622ac80b36b17cd",
@@ -222,7 +222,7 @@
     "rows": 636
   },
   "Vintage Watch Shop": {
-    "fingerprint": "a8209a3f03da1058",
+    "fingerprint": "a751209939c80cf8",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
     "rows": 38
@@ -246,10 +246,10 @@
     "rows": 429
   },
   "Watch Club": {
-    "fingerprint": "8fe6f4fd25c19d3b",
+    "fingerprint": "5ad63739c3d91ef2",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 55
+    "rows": 54
   },
   "Watches of Knightsbridge": {
     "fingerprint": "3d97b0acebdc56d3",
@@ -438,9 +438,9 @@
     "rows": 130
   },
   "merged:listings": {
-    "fingerprint": "bbcfb1463b2ad731",
+    "fingerprint": "418e992cf80e0235",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 14197
+    "rows": 14201
   }
 }
