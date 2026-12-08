@@ -312,10 +312,10 @@
     "rows": 3
   },
   "calendar:sothebys": {
-    "fingerprint": "94295649cad77282",
-    "lastChanged": "2026-12-07",
+    "fingerprint": "5d13b919ae89b709",
+    "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 5
+    "rows": 6
   },
   "calendar:watchesofknightsbridge": {
     "fingerprint": "44fcfb1e407ce0ce",
@@ -426,16 +426,16 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "5eb1f5ceed90365c",
+    "fingerprint": "815a3c377eec458c",
     "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
     "rows": 8336
   },
   "merged:auctions": {
-    "fingerprint": "ca5dad7a30b27173",
-    "lastChanged": "2026-12-07",
+    "fingerprint": "8e24e5b2a0d8474d",
+    "lastChanged": "2026-12-08",
     "lastSeen": "2026-12-08",
-    "rows": 130
+    "rows": 131
   },
   "merged:listings": {
     "fingerprint": "d4baa08f4f915ee0",
