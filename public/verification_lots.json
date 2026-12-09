@@ -1,28 +1,21 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T17:51:17+00:00",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T20:05:45+00:00",
   "alerts": [
-    {
-      "house": "Marteau & Co",
-      "level": "ERROR",
-      "today": 0,
-      "previous": 23,
-      "note": "house absent from today's lot scrape (was present yesterday)"
-    },
     {
       "house": "Phillips",
       "level": "WARN",
       "today": 12,
-      "median": 231,
-      "note": "count is 5% of recent median (12 vs ~231)"
+      "median": 206,
+      "note": "count is 6% of recent median (12 vs ~206)"
     }
   ],
   "counts": {
-    "Antiquorum": 289,
+    "Antiquorum": 226,
     "Christie's": 638,
     "Phillips": 12,
-    "Sotheby's": 838
+    "Sotheby's": 696
   },
-  "total_live_lots": 1777,
+  "total_live_lots": 1572,
   "houses_tracked": 4
 }
