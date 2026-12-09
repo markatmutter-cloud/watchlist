@@ -1,15 +1,15 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "f79b5b4c75380bac",
+    "fingerprint": "6ea04ecbc8654b79",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 67
+    "rows": 68
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "61a7226849842030",
+    "fingerprint": "3ae2ff24af1e5f64",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 333
+    "rows": 339
   },
   "Analog Shift": {
     "fingerprint": "3f0934f17dbe844c",
@@ -30,10 +30,10 @@
     "rows": 92
   },
   "Bulang & Sons": {
-    "fingerprint": "5e437ff80dc271e2",
-    "lastChanged": "2026-12-08",
+    "fingerprint": "e4a7d0f2d0bad390",
+    "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 145
+    "rows": 150
   },
   "Central Watch": {
     "fingerprint": "d381e6f8a05f7471",
@@ -54,10 +54,10 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "17b900d51df6f4b1",
+    "fingerprint": "bdd76f7026b36944",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 100
+    "rows": 105
   },
   "Craft & Tailored": {
     "fingerprint": "bd37cd2c7d118432",
@@ -66,7 +66,7 @@
     "rows": 112
   },
   "DB1983": {
-    "fingerprint": "d4864240f5464562",
+    "fingerprint": "645f571e2e6dfe68",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
     "rows": 44
@@ -90,10 +90,10 @@
     "rows": 32
   },
   "Hairspring": {
-    "fingerprint": "103a624c8b8ab5e2",
-    "lastChanged": "2026-12-08",
+    "fingerprint": "77be068c0f6c09f9",
+    "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 49
+    "rows": 50
   },
   "Heuertime": {
     "fingerprint": "a0acc6c39f441461",
@@ -126,8 +126,8 @@
     "rows": 68
   },
   "Moonphase": {
-    "fingerprint": "e466cbbe7d2a6ee8",
-    "lastChanged": "2026-12-07",
+    "fingerprint": "94b0baf778283e5c",
+    "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
     "rows": 23
   },
@@ -138,10 +138,10 @@
     "rows": 105
   },
   "Pascal Karp": {
-    "fingerprint": "69d67a18166c81dc",
+    "fingerprint": "a99750bc1b6d1489",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 105
+    "rows": 104
   },
   "Romain R\u00e9a": {
     "fingerprint": "6f6b9bf1e809264b",
@@ -162,10 +162,10 @@
     "rows": 43
   },
   "Shuck the Oyster": {
-    "fingerprint": "cd5c56a1667874f6",
-    "lastChanged": "2026-12-08",
+    "fingerprint": "10c3e9c4af3a3739",
+    "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 140
+    "rows": 138
   },
   "Sierra Time Co": {
     "fingerprint": "331003fdbf239ff0",
@@ -180,7 +180,7 @@
     "rows": 170
   },
   "Swiss Hours": {
-    "fingerprint": "f12777af51330d95",
+    "fingerprint": "8a0fe80f9072d904",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
     "rows": 75
@@ -216,10 +216,10 @@
     "rows": 52
   },
   "Vintage Watch Fam": {
-    "fingerprint": "08884d061e5d477c",
+    "fingerprint": "8f9a9b0044362efd",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 635
+    "rows": 641
   },
   "Vintage Watch Shop": {
     "fingerprint": "a751209939c80cf8",
@@ -270,8 +270,8 @@
     "rows": 56
   },
   "Watchurbia": {
-    "fingerprint": "2775c69e1295fac5",
-    "lastChanged": "2026-12-03",
+    "fingerprint": "77df434b5c414783",
+    "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
     "rows": 4
   },
@@ -438,9 +438,9 @@
     "rows": 131
   },
   "merged:listings": {
-    "fingerprint": "e8d6a985beb8c063",
+    "fingerprint": "7f41202a24e6b1f2",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 14224
+    "rows": 14248
   }
 }
