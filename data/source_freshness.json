@@ -60,10 +60,10 @@
     "rows": 100
   },
   "Craft & Tailored": {
-    "fingerprint": "56542cda9091a25f",
+    "fingerprint": "bd37cd2c7d118432",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 110
+    "rows": 112
   },
   "DB1983": {
     "fingerprint": "d4864240f5464562",
@@ -102,7 +102,7 @@
     "rows": 19
   },
   "Huntington Company": {
-    "fingerprint": "7af62cbce1ee6dd3",
+    "fingerprint": "994927d300b385a4",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
     "rows": 105
@@ -204,14 +204,14 @@
     "rows": 89
   },
   "Tropical Watch": {
-    "fingerprint": "76e79f766845af79",
+    "fingerprint": "f24c62aaaeb3ecc5",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 131
+    "rows": 130
   },
   "Vintage Watch Collective": {
-    "fingerprint": "2da24d2a728ae98c",
-    "lastChanged": "2026-12-08",
+    "fingerprint": "3a0619ba3a8a0f89",
+    "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
     "rows": 52
   },
@@ -438,9 +438,9 @@
     "rows": 131
   },
   "merged:listings": {
-    "fingerprint": "dc3e673b904b7da0",
+    "fingerprint": "e8d6a985beb8c063",
     "lastChanged": "2026-12-09",
     "lastSeen": "2026-12-09",
-    "rows": 14222
+    "rows": 14224
   }
 }
