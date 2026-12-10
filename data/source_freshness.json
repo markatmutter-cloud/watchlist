@@ -1,21 +1,21 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "1a9b59fd2c38a96b",
+    "fingerprint": "1668a8234b02b8af",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 67
+    "rows": 66
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "2f8f9cf6c81ee759",
+    "fingerprint": "7b8b9eba21aee9cf",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 337
+    "rows": 343
   },
   "Analog Shift": {
-    "fingerprint": "90c41ff6caac8c84",
+    "fingerprint": "9b8883188d5fa3bc",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 678
+    "rows": 680
   },
   "Belmont Watches": {
     "fingerprint": "82c47a3c642abbe5",
@@ -30,16 +30,16 @@
     "rows": 92
   },
   "Bulang & Sons": {
-    "fingerprint": "e4a7d0f2d0bad390",
-    "lastChanged": "2026-12-09",
+    "fingerprint": "1d6438bc9ba8c64a",
+    "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
     "rows": 150
   },
   "Central Watch": {
-    "fingerprint": "5568e9c23d17840f",
+    "fingerprint": "c4446bcb3b0fcd12",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 188
+    "rows": 187
   },
   "Chronoholic": {
     "fingerprint": "1e046eb43f7384b8",
@@ -54,7 +54,7 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "91eccfe2db088f00",
+    "fingerprint": "f61e72a57829e7f5",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
     "rows": 105
@@ -90,10 +90,10 @@
     "rows": 27
   },
   "Hairspring": {
-    "fingerprint": "1f9e5c22d1a9d997",
+    "fingerprint": "56efd2f6ba44b4f8",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 50
+    "rows": 51
   },
   "Heuertime": {
     "fingerprint": "a0acc6c39f441461",
@@ -138,8 +138,8 @@
     "rows": 105
   },
   "Pascal Karp": {
-    "fingerprint": "a99750bc1b6d1489",
-    "lastChanged": "2026-12-09",
+    "fingerprint": "0077ea3b2bcadec7",
+    "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
     "rows": 104
   },
@@ -174,7 +174,7 @@
     "rows": 48
   },
   "Somlo": {
-    "fingerprint": "dd60b36239e50ee1",
+    "fingerprint": "14020b6da8372692",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
     "rows": 173
@@ -192,13 +192,13 @@
     "rows": 33
   },
   "Tokant": {
-    "fingerprint": "501ad382eac517f4",
-    "lastChanged": "2026-12-09",
+    "fingerprint": "85e80f0e9a85baac",
+    "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 33
+    "rows": 32
   },
   "Tommy Zhao": {
-    "fingerprint": "201f7c2dead5e1f5",
+    "fingerprint": "ba4e884913066e3c",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
     "rows": 88
@@ -276,10 +276,10 @@
     "rows": 4
   },
   "Wind Vintage": {
-    "fingerprint": "613f2efb07db2fcf",
+    "fingerprint": "2b1aaee40350f40b",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 186
+    "rows": 189
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -438,9 +438,9 @@
     "rows": 131
   },
   "merged:listings": {
-    "fingerprint": "7addbdaa45c03ba2",
+    "fingerprint": "3f4da33e710674c2",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 14285
+    "rows": 14302
   }
 }
