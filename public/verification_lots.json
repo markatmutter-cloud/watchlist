@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-09",
-  "updated_at": "2026-12-09T20:05:45+00:00",
+  "date": "2026-12-10",
+  "updated_at": "2026-12-10T21:56:27+00:00",
   "alerts": [
     {
       "house": "Phillips",
       "level": "WARN",
       "today": 12,
-      "median": 206,
-      "note": "count is 6% of recent median (12 vs ~206)"
+      "median": 104,
+      "note": "count is 12% of recent median (12 vs ~104)"
     }
   ],
   "counts": {
     "Antiquorum": 226,
     "Christie's": 638,
     "Phillips": 12,
-    "Sotheby's": 696
+    "Sotheby's": 296
   },
-  "total_live_lots": 1572,
+  "total_live_lots": 1172,
   "houses_tracked": 4
 }

@@ -312,8 +312,8 @@
     "rows": 3
   },
   "calendar:sothebys": {
-    "fingerprint": "7850549cb578479a",
-    "lastChanged": "2026-12-09",
+    "fingerprint": "399d2c366cbdcbe3",
+    "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
     "rows": 3
   },
@@ -426,14 +426,14 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "7b7fee66d5c105a0",
+    "fingerprint": "cff320517d103698",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
     "rows": 8089
   },
   "merged:auctions": {
-    "fingerprint": "266e9f74d23addf0",
-    "lastChanged": "2026-12-09",
+    "fingerprint": "7ed2ed2534fb863e",
+    "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
     "rows": 131
   },
