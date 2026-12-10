@@ -66,10 +66,10 @@
     "rows": 112
   },
   "DB1983": {
-    "fingerprint": "645f571e2e6dfe68",
-    "lastChanged": "2026-12-09",
+    "fingerprint": "f35604f5bfdc38bc",
+    "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 44
+    "rows": 43
   },
   "European Watch": {
     "fingerprint": "377ca4b8e658add8",
@@ -96,10 +96,10 @@
     "rows": 50
   },
   "Heuertime": {
-    "fingerprint": "d73bf5b6beea84e8",
+    "fingerprint": "a0acc6c39f441461",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 28
+    "rows": 19
   },
   "Huntington Company": {
     "fingerprint": "62adff606dc95b65",
@@ -156,10 +156,10 @@
     "rows": 15
   },
   "Salt Vintage Watches": {
-    "fingerprint": "c396d703ed41f8c8",
+    "fingerprint": "5407f06e76bf3676",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
-    "rows": 42
+    "rows": 41
   },
   "Shuck the Oyster": {
     "fingerprint": "10c3e9c4af3a3739",
@@ -438,7 +438,7 @@
     "rows": 131
   },
   "merged:listings": {
-    "fingerprint": "3ae190390e18b6b3",
+    "fingerprint": "7addbdaa45c03ba2",
     "lastChanged": "2026-12-10",
     "lastSeen": "2026-12-10",
     "rows": 14285
