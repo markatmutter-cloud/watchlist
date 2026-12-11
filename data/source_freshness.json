@@ -288,10 +288,10 @@
     "rows": 1
   },
   "calendar:christies": {
-    "fingerprint": "676c080cb9c5c5cd",
-    "lastChanged": "2026-12-05",
+    "fingerprint": "37b43ac9f8aa6df8",
+    "lastChanged": "2026-12-11",
     "lastSeen": "2026-12-11",
-    "rows": 4
+    "rows": 3
   },
   "calendar:marteauandco": {
     "fingerprint": "7daf5d37e07be88c",
@@ -312,8 +312,8 @@
     "rows": 3
   },
   "calendar:sothebys": {
-    "fingerprint": "399d2c366cbdcbe3",
-    "lastChanged": "2026-12-10",
+    "fingerprint": "e2dba36186898efe",
+    "lastChanged": "2026-12-11",
     "lastSeen": "2026-12-11",
     "rows": 3
   },
@@ -426,16 +426,16 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "1433b40011ccb99c",
+    "fingerprint": "b6b622a052f53075",
     "lastChanged": "2026-12-11",
     "lastSeen": "2026-12-11",
     "rows": 8089
   },
   "merged:auctions": {
-    "fingerprint": "7ed2ed2534fb863e",
-    "lastChanged": "2026-12-10",
+    "fingerprint": "6a2fc7c6ddaadc37",
+    "lastChanged": "2026-12-11",
     "lastSeen": "2026-12-11",
-    "rows": 131
+    "rows": 132
   },
   "merged:listings": {
     "fingerprint": "3afa4f4c2173a030",

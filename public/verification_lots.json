@@ -1,15 +1,7 @@
 {
-  "date": "2026-12-10",
-  "updated_at": "2026-12-10T21:56:27+00:00",
-  "alerts": [
-    {
-      "house": "Phillips",
-      "level": "WARN",
-      "today": 12,
-      "median": 104,
-      "note": "count is 12% of recent median (12 vs ~104)"
-    }
-  ],
+  "date": "2026-12-11",
+  "updated_at": "2026-12-11T22:56:21+00:00",
+  "alerts": [],
   "counts": {
     "Antiquorum": 226,
     "Christie's": 638,
