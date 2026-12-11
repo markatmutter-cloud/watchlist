@@ -1,9 +1,9 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "1668a8234b02b8af",
-    "lastChanged": "2026-12-10",
+    "fingerprint": "9fcff89987ed64ab",
+    "lastChanged": "2026-12-11",
     "lastSeen": "2026-12-11",
-    "rows": 66
+    "rows": 65
   },
   "Amsterdam Watch Company": {
     "fingerprint": "39ed071a421c71fd",
@@ -30,10 +30,10 @@
     "rows": 92
   },
   "Bulang & Sons": {
-    "fingerprint": "1d6438bc9ba8c64a",
-    "lastChanged": "2026-12-10",
+    "fingerprint": "2dc5835cc7fd2b18",
+    "lastChanged": "2026-12-11",
     "lastSeen": "2026-12-11",
-    "rows": 150
+    "rows": 155
   },
   "Central Watch": {
     "fingerprint": "7f0de008d44c535c",
@@ -138,8 +138,8 @@
     "rows": 114
   },
   "Pascal Karp": {
-    "fingerprint": "0077ea3b2bcadec7",
-    "lastChanged": "2026-12-10",
+    "fingerprint": "6c0d92bd48b3831f",
+    "lastChanged": "2026-12-11",
     "lastSeen": "2026-12-11",
     "rows": 104
   },
@@ -168,10 +168,10 @@
     "rows": 138
   },
   "Sierra Time Co": {
-    "fingerprint": "dc1f61209b305667",
+    "fingerprint": "6648d78b224b8294",
     "lastChanged": "2026-12-11",
     "lastSeen": "2026-12-11",
-    "rows": 47
+    "rows": 48
   },
   "Somlo": {
     "fingerprint": "14020b6da8372692",
@@ -198,10 +198,10 @@
     "rows": 32
   },
   "Tommy Zhao": {
-    "fingerprint": "ba4e884913066e3c",
-    "lastChanged": "2026-12-10",
+    "fingerprint": "83d456c0fb500efa",
+    "lastChanged": "2026-12-11",
     "lastSeen": "2026-12-11",
-    "rows": 88
+    "rows": 97
   },
   "Tropical Watch": {
     "fingerprint": "16f0ca542eca2ace",
@@ -438,9 +438,9 @@
     "rows": 131
   },
   "merged:listings": {
-    "fingerprint": "abe42407050e8965",
+    "fingerprint": "9928a17654a1e2e5",
     "lastChanged": "2026-12-11",
     "lastSeen": "2026-12-11",
-    "rows": 14333
+    "rows": 14349
   }
 }
