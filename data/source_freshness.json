@@ -426,14 +426,14 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "137b9799f9d1bf34",
+    "fingerprint": "c552b79e4d3dbdbd",
     "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
     "rows": 8089
   },
   "merged:auctions": {
-    "fingerprint": "6a2fc7c6ddaadc37",
-    "lastChanged": "2026-12-11",
+    "fingerprint": "f7df9c0a12bcdadc",
+    "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
     "rows": 132
   },
