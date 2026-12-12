@@ -6,8 +6,8 @@
     "rows": 65
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "530cabe9d1878c73",
-    "lastChanged": "2026-12-11",
+    "fingerprint": "fd048e5a3607a39f",
+    "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
     "rows": 340
   },
@@ -66,7 +66,7 @@
     "rows": 114
   },
   "DB1983": {
-    "fingerprint": "c7380a3111e150cb",
+    "fingerprint": "a47e68aec7ad8a38",
     "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
     "rows": 42
@@ -96,10 +96,10 @@
     "rows": 50
   },
   "Heuertime": {
-    "fingerprint": "a0acc6c39f441461",
-    "lastChanged": "2026-12-10",
+    "fingerprint": "ee0460f3413c5ddf",
+    "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
-    "rows": 19
+    "rows": 22
   },
   "Huntington Company": {
     "fingerprint": "c2c20503d9da5613",
@@ -438,9 +438,9 @@
     "rows": 132
   },
   "merged:listings": {
-    "fingerprint": "4390eacc7ee436c7",
+    "fingerprint": "fb3e5cb55f515b8f",
     "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
-    "rows": 14383
+    "rows": 14388
   }
 }
