@@ -1,66 +1,82 @@
 {
   "belmont": {
-    "misses": 2,
+    "misses": 3,
     "reason": "no CSV produced this run"
   },
   "bulangandsons": {
-    "misses": 1,
+    "misses": 2,
     "reason": "no CSV produced this run"
   },
   "ccny": {
-    "misses": 2,
+    "misses": 3,
     "reason": "no CSV produced this run"
   },
   "craftandtailored": {
-    "misses": 2,
+    "misses": 3,
     "reason": "no CSV produced this run"
   },
   "hairspring": {
-    "misses": 2,
+    "misses": 3,
     "reason": "no CSV produced this run"
   },
   "huntington": {
-    "misses": 1,
+    "misses": 2,
     "reason": "no CSV produced this run"
   },
   "maunderwatches": {
-    "misses": 227,
+    "misses": 228,
     "reason": "no CSV produced this run"
   },
   "mvvwatches": {
-    "misses": 2,
+    "misses": 3,
     "reason": "no CSV produced this run"
   },
   "oliverandclarke": {
-    "misses": 2,
+    "misses": 3,
     "reason": "no CSV produced this run"
   },
   "pascalkarp": {
-    "misses": 2,
+    "misses": 3,
     "reason": "no CSV produced this run"
   },
   "romainrea": {
-    "misses": 2,
+    "misses": 3,
+    "reason": "no CSV produced this run"
+  },
+  "saltvintagewatches": {
+    "misses": 1,
     "reason": "no CSV produced this run"
   },
   "somlo": {
-    "misses": 2,
+    "misses": 3,
+    "reason": "no CSV produced this run"
+  },
+  "ssongwatches": {
+    "misses": 1,
+    "reason": "no CSV produced this run"
+  },
+  "swisshours": {
+    "misses": 1,
     "reason": "no CSV produced this run"
   },
   "thevintagewatch": {
-    "misses": 1,
-    "reason": "no CSV produced this run"
-  },
-  "tokant": {
     "misses": 2,
     "reason": "no CSV produced this run"
   },
-  "vintagewatchfam": {
+  "tokant": {
+    "misses": 3,
+    "reason": "no CSV produced this run"
+  },
+  "tommyzhao": {
     "misses": 1,
     "reason": "no CSV produced this run"
   },
+  "vintagewatchfam": {
+    "misses": 2,
+    "reason": "no CSV produced this run"
+  },
   "watchcenter": {
-    "misses": 346,
+    "misses": 347,
     "reason": "no CSV produced this run"
   }
 }

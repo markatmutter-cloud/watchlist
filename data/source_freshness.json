@@ -6,10 +6,10 @@
     "rows": 65
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "fd048e5a3607a39f",
+    "fingerprint": "c9ee77afafabbfb7",
     "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
-    "rows": 340
+    "rows": 338
   },
   "Analog Shift": {
     "fingerprint": "d08a36c39e0b2ad0",
@@ -66,7 +66,7 @@
     "rows": 114
   },
   "DB1983": {
-    "fingerprint": "a47e68aec7ad8a38",
+    "fingerprint": "2dda2eab3cf80b18",
     "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
     "rows": 42
@@ -96,10 +96,10 @@
     "rows": 50
   },
   "Heuertime": {
-    "fingerprint": "ee0460f3413c5ddf",
+    "fingerprint": "0858ba26a770beb1",
     "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
-    "rows": 22
+    "rows": 20
   },
   "Huntington Company": {
     "fingerprint": "c2c20503d9da5613",
@@ -204,7 +204,7 @@
     "rows": 97
   },
   "Tropical Watch": {
-    "fingerprint": "cbe2ede5c0847042",
+    "fingerprint": "cba25576a3459359",
     "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
     "rows": 134
@@ -246,10 +246,10 @@
     "rows": 429
   },
   "Watch Club": {
-    "fingerprint": "ae4649b3769f07ff",
-    "lastChanged": "2026-12-11",
+    "fingerprint": "158b3e73ab921aa1",
+    "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
-    "rows": 53
+    "rows": 50
   },
   "Watches of Knightsbridge": {
     "fingerprint": "a1cb04febe73dde4",
@@ -438,9 +438,9 @@
     "rows": 132
   },
   "merged:listings": {
-    "fingerprint": "fb3e5cb55f515b8f",
+    "fingerprint": "e4e2bc78025056e5",
     "lastChanged": "2026-12-12",
     "lastSeen": "2026-12-12",
-    "rows": 14388
+    "rows": 14390
   }
 }
