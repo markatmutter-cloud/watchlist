@@ -1,7 +1,7 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "412453d643348385",
-    "lastChanged": "2026-12-11",
+    "fingerprint": "28391c942bdf8935",
+    "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
     "rows": 65
   },
@@ -12,7 +12,7 @@
     "rows": 338
   },
   "Analog Shift": {
-    "fingerprint": "8f9692e3cd5beef1",
+    "fingerprint": "5a66dce2049467f6",
     "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
     "rows": 664
@@ -96,10 +96,10 @@
     "rows": 51
   },
   "Heuertime": {
-    "fingerprint": "a0acc6c39f441461",
+    "fingerprint": "ee0460f3413c5ddf",
     "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
-    "rows": 19
+    "rows": 22
   },
   "Huntington Company": {
     "fingerprint": "d78732414190bb9c",
@@ -150,13 +150,13 @@
     "rows": 243
   },
   "S.Song Watches": {
-    "fingerprint": "3c2fe2526a6f3234",
-    "lastChanged": "2026-11-24",
+    "fingerprint": "54eff8fb5bdbcae4",
+    "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
-    "rows": 15
+    "rows": 13
   },
   "Salt Vintage Watches": {
-    "fingerprint": "3abf47bdf3fdc10f",
+    "fingerprint": "f44c4fdf919ba53f",
     "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
     "rows": 51
@@ -180,7 +180,7 @@
     "rows": 172
   },
   "Swiss Hours": {
-    "fingerprint": "bb26290c1b047aa0",
+    "fingerprint": "d3e4ed968719bc32",
     "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
     "rows": 76
@@ -192,7 +192,7 @@
     "rows": 33
   },
   "Tokant": {
-    "fingerprint": "f05e3d1b08c4cf66",
+    "fingerprint": "1c91122735ca00b2",
     "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
     "rows": 32
@@ -204,10 +204,10 @@
     "rows": 97
   },
   "Tropical Watch": {
-    "fingerprint": "888226149f97a974",
+    "fingerprint": "6edc15ede9f048b3",
     "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
-    "rows": 134
+    "rows": 133
   },
   "Vintage Watch Collective": {
     "fingerprint": "6ef59581530a89f9",
@@ -228,10 +228,10 @@
     "rows": 38
   },
   "Vision Vintage Watches": {
-    "fingerprint": "db4726142afe1e78",
-    "lastChanged": "2026-12-12",
+    "fingerprint": "fff89ae0cd330cab",
+    "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
-    "rows": 115
+    "rows": 116
   },
   "Watch Brothers London": {
     "fingerprint": "8e18861a22897811",
@@ -438,9 +438,9 @@
     "rows": 132
   },
   "merged:listings": {
-    "fingerprint": "1cf70fd94a6118e9",
+    "fingerprint": "723a2d4caa123f3c",
     "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
-    "rows": 14413
+    "rows": 14415
   }
 }

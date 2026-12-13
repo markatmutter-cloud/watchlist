@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13T09:00:18+00:00",
+  "updated_at": "2026-12-13T15:51:40+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 127,
@@ -32,24 +32,24 @@
     "Shuck the Oyster": 132,
     "Central Watch": 181,
     "Vintage Watch Collective": 48,
-    "Vision Vintage Watches": 91,
+    "Vision Vintage Watches": 92,
     "Watchurbia": 4,
     "Maunder Watches": 73,
     "Watch Club": 50,
     "Vintage Watch Shop": 38,
     "Watches of Lancashire": 53,
-    "Heuertime": 18,
+    "Heuertime": 21,
     "ClassicHeuer": 44,
     "Luna Royster": 34,
     "S.Song Watches": 15,
     "Swiss Hours": 73,
     "Watch Center": 261,
     "Amsterdam Watch Company": 327,
-    "Amsterdam Vintage Watches": 63,
+    "Amsterdam Vintage Watches": 65,
     "Salt Vintage Watches": 51,
     "Tommy Zhao": 95,
     "eBay": 35
   },
-  "total_listings": 4737,
+  "total_listings": 4743,
   "sources_tracked": 46
 }
