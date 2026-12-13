@@ -324,8 +324,8 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "9f731f656f6d6ccc",
-    "lastChanged": "2026-12-12",
+    "fingerprint": "fdf3f3edf4dfaf12",
+    "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
     "rows": 37
   },
@@ -438,8 +438,8 @@
     "rows": 132
   },
   "merged:listings": {
-    "fingerprint": "99040ea10097fd56",
-    "lastChanged": "2026-12-12",
+    "fingerprint": "abbb3f31c9a40f1f",
+    "lastChanged": "2026-12-13",
     "lastSeen": "2026-12-13",
     "rows": 14390
   }
