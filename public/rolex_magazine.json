@@ -100470,5 +100470,28 @@
     "updated_at": "2026-11-14",
     "url": "https://www.rolexmagazine.com/2026/11/weekend-watching-bernie-taupin.html",
     "word_count": 210
+  },
+  "https://www.rolexmagazine.com/2026/12/rolex-presents-national-geographic.html": {
+    "author": "Jake Ehrlich",
+    "brand": "Rolex",
+    "excerpt": "Rolex Presents The National Geographic Museum of Exploration",
+    "image": "https://img.youtube.com/vi/nPLJTXZPUKs/default.jpg",
+    "labels": [
+      "National Geographic",
+      "National Geographic & Rolex Form Global Exploration Partnership"
+    ],
+    "model": null,
+    "model_line": null,
+    "published_at": "2026-12-11",
+    "reference_no": null,
+    "scraped_at": "2026-12-12T23:46:23Z",
+    "slug": "rolex-presents-national-geographic",
+    "source": "rolex_magazine",
+    "source_type": "editorial_blog",
+    "sub_model": null,
+    "title": "Rolex Presents The National Geographic Museum of Exploration",
+    "updated_at": "2026-12-12",
+    "url": "https://www.rolexmagazine.com/2026/12/rolex-presents-national-geographic.html",
+    "word_count": 8
   }
 }
