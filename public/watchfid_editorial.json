@@ -4582,6 +4582,10 @@
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "reference_profile",
+      "brand_history"
+    ],
     "title": "POUR LES PASSIONNES by MONTRE HEROES",
     "updated_at": "2026-12-12",
     "url": "https://www.watchfid.com/pour-les-passionnes-by-montre-heroes/",
@@ -4757,6 +4761,10 @@
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "reference_profile",
+      "brand_history"
+    ],
     "title": "QUATRE OUVRAGES DE REFERENCE POUR LES AMATEURS DE MONTRES by L’EXPRESS",
     "updated_at": "2026-12-12",
     "url": "https://www.watchfid.com/quatre-ouvrages-de-reference-pour-les-amateurs-de-montres-by-lexpress/",

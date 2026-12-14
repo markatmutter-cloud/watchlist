@@ -100489,6 +100489,9 @@
     "source": "rolex_magazine",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "news"
+    ],
     "title": "Rolex Presents The National Geographic Museum of Exploration",
     "updated_at": "2026-12-12",
     "url": "https://www.rolexmagazine.com/2026/12/rolex-presents-national-geographic.html",

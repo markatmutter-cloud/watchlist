@@ -30177,6 +30177,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "news",
+      "design"
+    ],
     "title": "Introducing: The New A. Lange & Söhne Odysseus In Platinum",
     "updated_at": "2026-12-07",
     "url": "https://www.fratellowatches.com/introducing-the-new-a-lange-sohne-odysseus-in-platinum/",
@@ -33869,6 +33873,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "news",
+      "review"
+    ],
     "title": "Jorg’s Best Watches Of 2026: Featuring Rolex, AnOrdain, Toledano & Chan, And More",
     "updated_at": "2026-12-08",
     "url": "https://www.fratellowatches.com/jorgs-best-watches-of-2026/",
@@ -39773,6 +39781,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "news",
+      "vintage_care"
+    ],
     "title": "Omega Brings Back The Extract From The Archives Service",
     "updated_at": "2026-12-11",
     "url": "https://www.fratellowatches.com/omega-brings-back-the-extract-from-the-archives-service/",
@@ -60727,6 +60739,9 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "review"
+    ],
     "title": "Sunday Morning Showdown: Longines Conquest Chrono Ski Edition 2027 Vs. Gallet Multichron Pilot",
     "updated_at": "2026-12-13",
     "url": "https://www.fratellowatches.com/sunday-morning-showdown-longines-conquest-chrono-ski-edition-2027-vs-gallet-multichron-pilot/",
@@ -73499,6 +73514,9 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "design"
+    ],
     "title": "The David Candaux DC55 Takes Movement To The Extreme",
     "updated_at": "2026-12-08",
     "url": "https://www.fratellowatches.com/the-david-candaux-dc55-takes-movement-to-the-extreme/",
