@@ -1,14 +1,10 @@
 {
-  "lunaroyster": {
-    "misses": 1,
-    "reason": "no CSV produced this run"
-  },
   "maunderwatches": {
-    "misses": 234,
+    "misses": 235,
     "reason": "no CSV produced this run"
   },
   "watchcenter": {
-    "misses": 353,
+    "misses": 354,
     "reason": "no CSV produced this run"
   }
 }
