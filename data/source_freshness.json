@@ -1,21 +1,21 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "8f8993e0781bc506",
+    "fingerprint": "07fcf7e2bd7ae49c",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
     "rows": 68
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "590e7cb8cd4807b4",
+    "fingerprint": "572689d7e32893e8",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
-    "rows": 338
+    "rows": 336
   },
   "Analog Shift": {
-    "fingerprint": "5c82ad2f50bae756",
+    "fingerprint": "b3f2d8691521b11d",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
-    "rows": 647
+    "rows": 654
   },
   "Belmont Watches": {
     "fingerprint": "50e74d3f215335eb",
@@ -30,7 +30,7 @@
     "rows": 92
   },
   "Bulang & Sons": {
-    "fingerprint": "1ab48b6e4bc52570",
+    "fingerprint": "32d354492be99979",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
     "rows": 152
@@ -96,10 +96,10 @@
     "rows": 49
   },
   "Heuertime": {
-    "fingerprint": "2b8135ae971f734d",
+    "fingerprint": "298be00dcf43f833",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
-    "rows": 23
+    "rows": 20
   },
   "Huntington Company": {
     "fingerprint": "5b322a8d55d9a9f2",
@@ -138,7 +138,7 @@
     "rows": 109
   },
   "Pascal Karp": {
-    "fingerprint": "c2a67191b20458df",
+    "fingerprint": "c720e859ca4bd68e",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
     "rows": 106
@@ -198,38 +198,38 @@
     "rows": 31
   },
   "Tommy Zhao": {
-    "fingerprint": "43da2a65e80f4f94",
+    "fingerprint": "565ed2a7401e9cc9",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
-    "rows": 97
+    "rows": 96
   },
   "Tropical Watch": {
-    "fingerprint": "7bbe3cf89155bfaf",
+    "fingerprint": "aed79f8ca3901652",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
-    "rows": 142
+    "rows": 141
   },
   "Vintage Watch Collective": {
-    "fingerprint": "d9d13628d9f58b5d",
+    "fingerprint": "dbf84d1cd7e5136a",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
-    "rows": 55
+    "rows": 56
   },
   "Vintage Watch Fam": {
-    "fingerprint": "db778dc15fb0c824",
+    "fingerprint": "9145845500f20852",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
     "rows": 648
   },
   "Vintage Watch Shop": {
-    "fingerprint": "a751209939c80cf8",
-    "lastChanged": "2026-12-08",
+    "fingerprint": "cbe6c9bd695adcf2",
+    "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
-    "rows": 38
+    "rows": 39
   },
   "Vision Vintage Watches": {
-    "fingerprint": "fff89ae0cd330cab",
-    "lastChanged": "2026-12-13",
+    "fingerprint": "7b273c6fbb84ffbc",
+    "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
     "rows": 116
   },
@@ -264,22 +264,22 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "a2cd67897520d174",
+    "fingerprint": "08218e78034d5f50",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
-    "rows": 53
+    "rows": 52
   },
   "Watchurbia": {
-    "fingerprint": "844964782cc4b863",
-    "lastChanged": "2026-12-14",
-    "lastSeen": "2026-12-15",
-    "rows": 3
-  },
-  "Wind Vintage": {
-    "fingerprint": "1994ff2a00ab668b",
+    "fingerprint": "225ca0fa43b7b052",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
-    "rows": 179
+    "rows": 4
+  },
+  "Wind Vintage": {
+    "fingerprint": "cf38c1b559e58978",
+    "lastChanged": "2026-12-15",
+    "lastSeen": "2026-12-15",
+    "rows": 185
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -438,9 +438,9 @@
     "rows": 132
   },
   "merged:listings": {
-    "fingerprint": "e095e3405991cdc9",
+    "fingerprint": "65f0da459f543b6d",
     "lastChanged": "2026-12-15",
     "lastSeen": "2026-12-15",
-    "rows": 14483
+    "rows": 14499
   }
 }
