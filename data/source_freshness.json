@@ -12,16 +12,16 @@
     "rows": 335
   },
   "Analog Shift": {
-    "fingerprint": "37489edbdf68561c",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "e7986106bd65f6aa",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 663
+    "rows": 665
   },
   "Belmont Watches": {
-    "fingerprint": "51ffc822c151afea",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "2fadcf02d45069a9",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 36
+    "rows": 35
   },
   "Bob's Watches": {
     "fingerprint": "e8ec1f021774fec0",
@@ -54,16 +54,16 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "657137f329fd7c24",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "ca3c44af0b1518ea",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
     "rows": 106
   },
   "Craft & Tailored": {
-    "fingerprint": "ebe0c0837e120d08",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "2de9a47777c5f9fa",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 114
+    "rows": 112
   },
   "DB1983": {
     "fingerprint": "fc4a2838871c051a",
@@ -102,16 +102,16 @@
     "rows": 19
   },
   "Huntington Company": {
-    "fingerprint": "f171e788326ff1a1",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "535687edfd2d9392",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 96
+    "rows": 108
   },
   "Luna Royster": {
-    "fingerprint": "880b86368a29c859",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "e3e73e8af8ab8124",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 34
+    "rows": 33
   },
   "Maunder Watches": {
     "fingerprint": "1b40d0d8891c8323",
@@ -120,8 +120,8 @@
     "rows": 73
   },
   "Menta Watches": {
-    "fingerprint": "74b9c4c0c0f2fdd4",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "7a424f881913e327",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
     "rows": 67
   },
@@ -168,10 +168,10 @@
     "rows": 135
   },
   "Sierra Time Co": {
-    "fingerprint": "f4f0e357acc7d4a5",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "c95802bb3e66659c",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 39
+    "rows": 38
   },
   "Somlo": {
     "fingerprint": "d0a7f0fcbb19eeb0",
@@ -204,22 +204,22 @@
     "rows": 95
   },
   "Tropical Watch": {
-    "fingerprint": "72e701ab39dacb60",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "ab6c3d96b2b3432f",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 140
+    "rows": 151
   },
   "Vintage Watch Collective": {
-    "fingerprint": "0bad8fd4801f16a7",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "07389da1b9d44521",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 56
+    "rows": 55
   },
   "Vintage Watch Fam": {
-    "fingerprint": "6387794d38f9f809",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "9cc887fbdbf9cd4e",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 643
+    "rows": 642
   },
   "Vintage Watch Shop": {
     "fingerprint": "080803257aebf441",
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "a2cd67897520d174",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "fba3a42da5525e48",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
     "rows": 53
   },
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "3d29d8dfa21a62db",
+    "fingerprint": "ddff9c0886388399",
     "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 14534
+    "rows": 14562
   }
 }
