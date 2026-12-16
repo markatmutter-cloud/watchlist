@@ -1,9 +1,9 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "7c4536df301f63b9",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "e55c49e26ece00d5",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 66
+    "rows": 65
   },
   "Amsterdam Watch Company": {
     "fingerprint": "c54aa65d8658fa5e",
@@ -30,8 +30,8 @@
     "rows": 92
   },
   "Bulang & Sons": {
-    "fingerprint": "32d354492be99979",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "dd0c9ee278feb5d6",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
     "rows": 152
   },
@@ -96,10 +96,10 @@
     "rows": 49
   },
   "Heuertime": {
-    "fingerprint": "07c57ab04a105801",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "bf7873de7cdbdc24",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 19
+    "rows": 26
   },
   "Huntington Company": {
     "fingerprint": "535687edfd2d9392",
@@ -222,8 +222,8 @@
     "rows": 642
   },
   "Vintage Watch Shop": {
-    "fingerprint": "080803257aebf441",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "9b014900437f4f8c",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
     "rows": 40
   },
@@ -270,10 +270,10 @@
     "rows": 53
   },
   "Watchurbia": {
-    "fingerprint": "844964782cc4b863",
-    "lastChanged": "2026-12-15",
+    "fingerprint": "f628703f96418f00",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
-    "rows": 3
+    "rows": 2
   },
   "Wind Vintage": {
     "fingerprint": "cb482925d54c5eae",
@@ -438,7 +438,7 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "3c0ec8ec458e914a",
+    "fingerprint": "52fcfc50db631ede",
     "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-16",
     "rows": 14563
