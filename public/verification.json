@@ -1,11 +1,11 @@
 {
   "date": "2026-12-17",
-  "updated_at": "2026-12-17T01:54:33+00:00",
+  "updated_at": "2026-12-17T08:34:12+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 134,
     "Tropical Watch": 154,
-    "Menta Watches": 66,
+    "Menta Watches": 63,
     "Collectors Corner NY": 91,
     "Falco Watches": 5,
     "Pascal Karp": 106,
@@ -13,15 +13,15 @@
     "Romain R\u00e9a": 242,
     "Grey & Patina": 31,
     "Oliver & Clarke": 97,
-    "Craft & Tailored": 84,
+    "Craft & Tailored": 85,
     "Watch Brothers London": 4,
     "Sierra Time Co": 41,
     "DB1983": 41,
     "Hairspring": 36,
     "Somlo": 178,
-    "Analog Shift": 666,
+    "Analog Shift": 686,
     "Watches of Knightsbridge": 66,
-    "Belmont Watches": 35,
+    "Belmont Watches": 34,
     "Watchfid": 52,
     "Bulang & Sons": 151,
     "Moonphase": 21,
@@ -48,8 +48,8 @@
     "Amsterdam Vintage Watches": 64,
     "Salt Vintage Watches": 54,
     "Tommy Zhao": 93,
-    "eBay": 35
+    "eBay": 34
   },
-  "total_listings": 4796,
+  "total_listings": 4812,
   "sources_tracked": 46
 }
