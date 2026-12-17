@@ -1,16 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-12-03",
-      "counts": {
-        "Marteau & Co": 23,
-        "Antiquorum": 134,
-        "Christie's": 765,
-        "Phillips": 246,
-        "Sotheby's": 839
-      }
-    },
-    {
       "date": "2026-12-04",
       "counts": {
         "Marteau & Co": 23,
@@ -124,6 +114,15 @@
     },
     {
       "date": "2026-12-16",
+      "counts": {
+        "Antiquorum": 140,
+        "Christie's": 638,
+        "Phillips": 12,
+        "Sotheby's": 296
+      }
+    },
+    {
+      "date": "2026-12-17",
       "counts": {
         "Antiquorum": 140,
         "Christie's": 638,
