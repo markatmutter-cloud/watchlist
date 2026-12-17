@@ -12,16 +12,16 @@
     "rows": 331
   },
   "Analog Shift": {
-    "fingerprint": "7166db94a63049e0",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "bd0a75c47b42da05",
+    "lastChanged": "2026-12-17",
     "lastSeen": "2026-12-17",
-    "rows": 681
+    "rows": 689
   },
   "Belmont Watches": {
-    "fingerprint": "2fadcf02d45069a9",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "15374db21b64ceda",
+    "lastChanged": "2026-12-17",
     "lastSeen": "2026-12-17",
-    "rows": 35
+    "rows": 34
   },
   "Bob's Watches": {
     "fingerprint": "e8ec1f021774fec0",
@@ -120,10 +120,10 @@
     "rows": 73
   },
   "Menta Watches": {
-    "fingerprint": "7a424f881913e327",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "abc2d07caae6e25c",
+    "lastChanged": "2026-12-17",
     "lastSeen": "2026-12-17",
-    "rows": 67
+    "rows": 64
   },
   "Moonphase": {
     "fingerprint": "08613a235ac41d97",
@@ -168,10 +168,10 @@
     "rows": 135
   },
   "Sierra Time Co": {
-    "fingerprint": "d341c61ece053351",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "b6a9a618f5f173cd",
+    "lastChanged": "2026-12-17",
     "lastSeen": "2026-12-17",
-    "rows": 36
+    "rows": 41
   },
   "Somlo": {
     "fingerprint": "95327735cb851a3e",
@@ -204,10 +204,10 @@
     "rows": 94
   },
   "Tropical Watch": {
-    "fingerprint": "797489d14d9f9141",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "4503aafe4f14b99f",
+    "lastChanged": "2026-12-17",
     "lastSeen": "2026-12-17",
-    "rows": 151
+    "rows": 150
   },
   "Vintage Watch Collective": {
     "fingerprint": "07389da1b9d44521",
@@ -216,8 +216,8 @@
     "rows": 55
   },
   "Vintage Watch Fam": {
-    "fingerprint": "bd13efccd8be2c13",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "ee0db7c2502813c9",
+    "lastChanged": "2026-12-17",
     "lastSeen": "2026-12-17",
     "rows": 662
   },
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "82b25b4ad1eec977",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "e3159acefc51c514",
+    "lastChanged": "2026-12-17",
     "lastSeen": "2026-12-17",
     "rows": 52
   },
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "3ba01662e0730fc6",
-    "lastChanged": "2026-12-17",
+    "fingerprint": "4544658c564a023f",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-17",
     "rows": 8089
   },
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "29c2dd50cbd2ec67",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "854d31abe18965ba",
+    "lastChanged": "2026-12-17",
     "lastSeen": "2026-12-17",
-    "rows": 14633
+    "rows": 14651
   }
 }
