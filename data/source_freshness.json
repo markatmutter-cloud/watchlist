@@ -324,8 +324,8 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "ca121fdce6df1319",
-    "lastChanged": "2026-12-17",
+    "fingerprint": "610179dd106f30c7",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-17",
     "rows": 36
   },
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "4544658c564a023f",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "3ba01662e0730fc6",
+    "lastChanged": "2026-12-17",
     "lastSeen": "2026-12-17",
     "rows": 8089
   },
@@ -438,8 +438,8 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "db1ad06cbed1cefc",
-    "lastChanged": "2026-12-17",
+    "fingerprint": "29c2dd50cbd2ec67",
+    "lastChanged": "2026-12-16",
     "lastSeen": "2026-12-17",
     "rows": 14633
   }
