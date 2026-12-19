@@ -12,7 +12,7 @@
     "rows": 331
   },
   "Analog Shift": {
-    "fingerprint": "050823c3197f9d81",
+    "fingerprint": "90d275f84e5958fd",
     "lastChanged": "2026-12-19",
     "lastSeen": "2026-12-19",
     "rows": 736
@@ -60,10 +60,10 @@
     "rows": 97
   },
   "Craft & Tailored": {
-    "fingerprint": "8bfc30810d1f4660",
+    "fingerprint": "ae3e4b0667120213",
     "lastChanged": "2026-12-19",
     "lastSeen": "2026-12-19",
-    "rows": 108
+    "rows": 109
   },
   "DB1983": {
     "fingerprint": "886a7672052856c9",
@@ -84,10 +84,10 @@
     "rows": 5
   },
   "Grey & Patina": {
-    "fingerprint": "50a148988f5b6f02",
-    "lastChanged": "2026-12-17",
+    "fingerprint": "442954c06d3ab775",
+    "lastChanged": "2026-12-19",
     "lastSeen": "2026-12-19",
-    "rows": 30
+    "rows": 40
   },
   "Hairspring": {
     "fingerprint": "e64d04151f1b7ca7",
@@ -96,10 +96,10 @@
     "rows": 50
   },
   "Heuertime": {
-    "fingerprint": "07c57ab04a105801",
-    "lastChanged": "2026-12-17",
+    "fingerprint": "bf7873de7cdbdc24",
+    "lastChanged": "2026-12-19",
     "lastSeen": "2026-12-19",
-    "rows": 19
+    "rows": 26
   },
   "Huntington Company": {
     "fingerprint": "5f658d421a06b033",
@@ -108,10 +108,10 @@
     "rows": 107
   },
   "Luna Royster": {
-    "fingerprint": "12c90117a39b5edc",
+    "fingerprint": "31c4e0ad53756996",
     "lastChanged": "2026-12-19",
     "lastSeen": "2026-12-19",
-    "rows": 32
+    "rows": 35
   },
   "Maunder Watches": {
     "fingerprint": "1b40d0d8891c8323",
@@ -204,13 +204,13 @@
     "rows": 101
   },
   "Tropical Watch": {
-    "fingerprint": "1aca58ebe577bb61",
+    "fingerprint": "80cb5004f08146a0",
     "lastChanged": "2026-12-19",
     "lastSeen": "2026-12-19",
-    "rows": 153
+    "rows": 149
   },
   "Vintage Watch Collective": {
-    "fingerprint": "b24cfbe430fc2fd5",
+    "fingerprint": "2a9406e26820d0d1",
     "lastChanged": "2026-12-19",
     "lastSeen": "2026-12-19",
     "rows": 52
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "07e94c1df150c4fb",
-    "lastChanged": "2026-12-18",
+    "fingerprint": "736948211b87db41",
+    "lastChanged": "2026-12-19",
     "lastSeen": "2026-12-19",
     "rows": 51
   },
@@ -276,10 +276,10 @@
     "rows": 2
   },
   "Wind Vintage": {
-    "fingerprint": "8e5914d9a27c5e46",
+    "fingerprint": "7069c75c4bb8501b",
     "lastChanged": "2026-12-19",
     "lastSeen": "2026-12-19",
-    "rows": 177
+    "rows": 189
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "0134cebea35e98b4",
+    "fingerprint": "67a2172920d1f1b6",
     "lastChanged": "2026-12-19",
     "lastSeen": "2026-12-19",
-    "rows": 14789
+    "rows": 14806
   }
 }
