@@ -1,12 +1,12 @@
 {
   "date": "2026-12-20",
-  "updated_at": "2026-12-20T18:38:58+00:00",
+  "updated_at": "2026-12-20T23:41:33+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 135,
-    "Tropical Watch": 146,
+    "Tropical Watch": 143,
     "Menta Watches": 62,
-    "Collectors Corner NY": 88,
+    "Collectors Corner NY": 86,
     "Falco Watches": 5,
     "Pascal Karp": 109,
     "Tokant": 29,
@@ -19,7 +19,7 @@
     "DB1983": 41,
     "Hairspring": 38,
     "Somlo": 173,
-    "Analog Shift": 730,
+    "Analog Shift": 740,
     "Watches of Knightsbridge": 65,
     "Belmont Watches": 32,
     "Watchfid": 52,
@@ -38,18 +38,18 @@
     "Watch Club": 48,
     "Vintage Watch Shop": 40,
     "Watches of Lancashire": 53,
-    "Heuertime": 18,
+    "Heuertime": 19,
     "ClassicHeuer": 43,
     "Luna Royster": 35,
     "S.Song Watches": 13,
     "Swiss Hours": 74,
     "Watch Center": 261,
-    "Amsterdam Watch Company": 347,
+    "Amsterdam Watch Company": 329,
     "Amsterdam Vintage Watches": 64,
     "Salt Vintage Watches": 51,
     "Tommy Zhao": 98,
-    "eBay": 36
+    "eBay": 37
   },
-  "total_listings": 4858,
+  "total_listings": 4847,
   "sources_tracked": 46
 }

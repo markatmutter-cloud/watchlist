@@ -12,10 +12,10 @@
     "rows": 340
   },
   "Analog Shift": {
-    "fingerprint": "2214ff9b2aa91d47",
+    "fingerprint": "ba55d591d0e791c0",
     "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 755
+    "rows": 764
   },
   "Belmont Watches": {
     "fingerprint": "f066aeef6c21a38a",
@@ -96,10 +96,10 @@
     "rows": 51
   },
   "Heuertime": {
-    "fingerprint": "07c57ab04a105801",
-    "lastChanged": "2026-12-19",
+    "fingerprint": "298be00dcf43f833",
+    "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 19
+    "rows": 20
   },
   "Huntington Company": {
     "fingerprint": "01c54d2118602db8",
@@ -168,16 +168,16 @@
     "rows": 134
   },
   "Sierra Time Co": {
-    "fingerprint": "89d4f5bd337c50a6",
-    "lastChanged": "2026-12-19",
+    "fingerprint": "61d439780a32b3f4",
+    "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 46
+    "rows": 40
   },
   "Somlo": {
-    "fingerprint": "a2c4874d67dabd45",
-    "lastChanged": "2026-12-19",
+    "fingerprint": "71e70a12e9975da4",
+    "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 173
+    "rows": 172
   },
   "Swiss Hours": {
     "fingerprint": "49f73f1b177b4955",
@@ -264,10 +264,10 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "0488e0ac3c347046",
+    "fingerprint": "96bc9a76ba882ae0",
     "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 51
+    "rows": 52
   },
   "Watchurbia": {
     "fingerprint": "f628703f96418f00",
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "2d1902a3fbef7fca",
+    "fingerprint": "ead93abf957118c6",
     "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 14864
+    "rows": 14874
   }
 }
