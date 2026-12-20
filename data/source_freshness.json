@@ -1,21 +1,21 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "075620e756eae74e",
-    "lastChanged": "2026-12-19",
+    "fingerprint": "206b34b3c7c94546",
+    "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 67
+    "rows": 66
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "094bdc0ee6424f93",
-    "lastChanged": "2026-12-19",
+    "fingerprint": "70f4fdd064db3fe2",
+    "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
     "rows": 340
   },
   "Analog Shift": {
-    "fingerprint": "9f205407e053d288",
-    "lastChanged": "2026-12-19",
+    "fingerprint": "2214ff9b2aa91d47",
+    "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 742
+    "rows": 755
   },
   "Belmont Watches": {
     "fingerprint": "f066aeef6c21a38a",
@@ -54,10 +54,10 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "5bcbe4f65b566cab",
-    "lastChanged": "2026-12-19",
+    "fingerprint": "a7aad16dfd3798f9",
+    "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 97
+    "rows": 95
   },
   "Craft & Tailored": {
     "fingerprint": "72b45eeeb99ebeea",
@@ -90,10 +90,10 @@
     "rows": 38
   },
   "Hairspring": {
-    "fingerprint": "e64d04151f1b7ca7",
-    "lastChanged": "2026-12-18",
+    "fingerprint": "3ac843ced6e5d789",
+    "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 50
+    "rows": 51
   },
   "Heuertime": {
     "fingerprint": "07c57ab04a105801",
@@ -204,10 +204,10 @@
     "rows": 99
   },
   "Tropical Watch": {
-    "fingerprint": "220d471c0b3de582",
+    "fingerprint": "0c5b2dc1bcb1ade3",
     "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 147
+    "rows": 144
   },
   "Vintage Watch Collective": {
     "fingerprint": "2a9406e26820d0d1",
@@ -228,10 +228,10 @@
     "rows": 40
   },
   "Vision Vintage Watches": {
-    "fingerprint": "8a700e75a6e711ba",
-    "lastChanged": "2026-12-19",
+    "fingerprint": "1cf356d8e9950c32",
+    "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 116
+    "rows": 117
   },
   "Watch Brothers London": {
     "fingerprint": "8e18861a22897811",
@@ -264,7 +264,7 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "5025fa1fa803c174",
+    "fingerprint": "0488e0ac3c347046",
     "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
     "rows": 51
@@ -276,10 +276,10 @@
     "rows": 2
   },
   "Wind Vintage": {
-    "fingerprint": "0dd80b98f1602209",
-    "lastChanged": "2026-12-19",
+    "fingerprint": "278b677a862a6b85",
+    "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 189
+    "rows": 190
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "635a2ed3161f8cf5",
+    "fingerprint": "d86ad701857bca58",
     "lastChanged": "2026-12-20",
     "lastSeen": "2026-12-20",
-    "rows": 14831
+    "rows": 14864
   }
 }
