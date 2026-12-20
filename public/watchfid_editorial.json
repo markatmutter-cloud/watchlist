@@ -13,6 +13,10 @@
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "brand_history",
+      "racing"
+    ],
     "title": "10 LIBRI DI OROLOGERIA DA REGALARE A NATALE by PERPETUAL PASSION",
     "updated_at": "2026-12-19",
     "url": "https://www.watchfid.com/10-libri-di-orologeria-da-regalare-a-natale-by-perpetual-passion/",
@@ -1788,6 +1792,10 @@
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "aviation",
+      "celebrity"
+    ],
     "title": "AN OMEGA SPEEDMASTER IN ALWAYS",
     "updated_at": "2026-12-19",
     "url": "https://www.watchfid.com/an-omega-speedmaster-in-always/",
@@ -3152,6 +3160,10 @@
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "brand_history",
+      "racing"
+    ],
     "title": "JAEGER-LECOULTRE : 25 ANS D’AUDACE MECANIQUE by LA REVUE DES MONTRES",
     "updated_at": "2026-12-19",
     "url": "https://www.watchfid.com/jaeger-lecoultre-25-ans-daudace-mecanique-by-la-revue-des-montres/",
@@ -4344,6 +4356,10 @@
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "brand_history",
+      "vintage_care"
+    ],
     "title": "OMEGA EXTRACTS FROM THE ARCHIVES",
     "updated_at": "2026-12-20",
     "url": "https://www.watchfid.com/omega-extracts-from-the-archives-are-back/",

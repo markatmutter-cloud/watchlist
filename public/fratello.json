@@ -16939,6 +16939,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "market_commentary",
+      "collecting_philosophy"
+    ],
     "title": "Fratello On Air: Great Vintage Watches Under €1,000",
     "updated_at": "2026-12-15",
     "url": "https://www.fratellowatches.com/fratello-on-air-great-vintage-watches-under-e1000/",
@@ -26822,6 +26826,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "review",
+      "diving"
+    ],
     "title": "Henry’s Best Watches Of 2026: Featuring IWC, Doxa, Caravelle, And More",
     "updated_at": "2026-12-15",
     "url": "https://www.fratellowatches.com/henrys-best-watches-of-2026-featuring-iwc-doxa-caravelle-and-more/",
@@ -38158,6 +38166,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "news",
+      "review"
+    ],
     "title": "The New G-Shock 2500 Series Steps Into The Future By Going Back To The Start",
     "updated_at": "2026-12-17",
     "url": "https://www.fratellowatches.com/new-g-shock-2500-series/",
@@ -60208,6 +60220,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "review",
+      "complications"
+    ],
     "title": "Sunday Morning Showdown: A. Lange & Söhne Datograph Perpetual Vs. Patek Philippe Perpetual Calendar 5270P",
     "updated_at": "2026-12-20",
     "url": "https://www.fratellowatches.com/sunday-morning-showdown-a-lange-sohne-datograph-perpetual-vs-patek-philippe-perpetual-calendar-5270p/",
@@ -77136,6 +77152,10 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "community_ethics",
+      "vintage_care"
+    ],
     "title": "The Stolen Rolex That Wouldn’t Stay Lost",
     "updated_at": "2026-12-19",
     "url": "https://www.fratellowatches.com/the-stolen-rolex-that-wouldnt-stay-lost/",
@@ -77957,6 +77977,11 @@
     "source": "fratello",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "reference_profile",
+      "military",
+      "life_lessons"
+    ],
     "title": "The Watch And The Wearer: Dale Hildebrand’s Rolex 3525",
     "updated_at": "2026-12-17",
     "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-dale-hildebrands-rolex-3525/",
