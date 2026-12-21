@@ -2360,7 +2360,7 @@
     "model_line": null,
     "published_at": "2026-10-21",
     "reference_no": null,
-    "scraped_at": "2026-11-20T17:02:44Z",
+    "scraped_at": "2026-12-21T17:54:25Z",
     "slug": "charlotte-euvrard",
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
@@ -3704,7 +3704,7 @@
     "model_line": null,
     "published_at": "2026-11-20",
     "reference_no": null,
-    "scraped_at": "2026-11-20T17:02:44Z",
+    "scraped_at": "2026-12-21T17:54:25Z",
     "slug": "marco-mantovani",
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
@@ -3713,7 +3713,7 @@
       "brand_history"
     ],
     "title": "MARCO MANTOVANI",
-    "updated_at": "2026-11-20",
+    "updated_at": "2026-12-20",
     "url": "https://www.watchfid.com/marco-mantovani/",
     "word_count": 4487
   },
@@ -4592,6 +4592,25 @@
     "updated_at": "2026-11-19",
     "url": "https://www.watchfid.com/patek-philippe-3940-leternite-au-poignet-by-la-revue-des-montres/",
     "word_count": 41
+  },
+  "https://www.watchfid.com/paul-miquel/": {
+    "author": "Watchfid",
+    "brand": "",
+    "excerpt": "Paul Miquel Books author, journalist. Lire l’interview en français Paul Miquel Paul, you are a journalist, until recently Editor-in-Chief of *The Good Life* and soon to be at the helm of a new watch media platform. You are also a sports",
+    "image": "https://www.watchfid.com/wp-content/uploads/2026/12/d35b6ebc-61bd-4f77-882c-48438a096cf2.jpeg",
+    "model": null,
+    "model_line": null,
+    "published_at": "2026-12-20",
+    "reference_no": null,
+    "scraped_at": "2026-12-21T17:54:25Z",
+    "slug": "paul-miquel",
+    "source": "watchfid_editorial",
+    "source_type": "editorial_blog",
+    "sub_model": null,
+    "title": "PAUL MIQUEL",
+    "updated_at": "2026-12-21",
+    "url": "https://www.watchfid.com/paul-miquel/",
+    "word_count": 6387
   },
   "https://www.watchfid.com/photo-report-the-fourth-edition-of-the-dutch-speedmaster-gtg-leternite-au-poignet-by-fratello/": {
     "author": "Watchfid",
@@ -5952,13 +5971,13 @@
   "https://www.watchfid.com/the-story-of-the-omega-dynamic/": {
     "author": "Watchfid",
     "brand": "Omega",
-    "excerpt": "OMEGA Genève Dynamic The watch that began with the wrist Launched in 1968, the Omega Genève Dynamic brought together a Swiss designer, an Italian case maker and a synthetic material introduced by DuPont. The idea behind it was simple",
-    "image": "https://www.watchfid.com/wp-content/uploads/2026/11/Dynamic-Pub.jpeg",
+    "excerpt": "The watch that began with the wrist Launched in 1968, the OMEGA Dynamic Genève brought together a Swiss designer, an Italian case maker and a synthetic material introduced by DuPont. The idea behind it was simple: start with the wrist",
+    "image": "https://www.watchfid.com/wp-content/uploads/2026/11/02-front.jpeg",
     "model": null,
     "model_line": null,
     "published_at": "2026-11-21",
     "reference_no": null,
-    "scraped_at": "2026-11-21T16:13:11Z",
+    "scraped_at": "2026-12-21T17:54:25Z",
     "slug": "the-story-of-the-omega-dynamic",
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
@@ -5967,10 +5986,10 @@
       "design",
       "brand_history"
     ],
-    "title": "THE STORY OF THE OMEGA DYNAMIC",
-    "updated_at": "2026-11-21",
+    "title": "THE STORY OF THE OMEGA DYNAMIC GENEVE",
+    "updated_at": "2026-12-19",
     "url": "https://www.watchfid.com/the-story-of-the-omega-dynamic/",
-    "word_count": 4333
+    "word_count": 3387
   },
   "https://www.watchfid.com/the-third-edition-of-the-speedmaster-gtg-netherlands-by-fratellowatches/": {
     "author": "Watchfid",
