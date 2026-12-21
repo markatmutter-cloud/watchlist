@@ -1,14 +1,10 @@
 {
-  "classicheuer": {
-    "misses": 1,
-    "reason": "no CSV produced this run"
-  },
   "maunderwatches": {
-    "misses": 254,
+    "misses": 255,
     "reason": "no CSV produced this run"
   },
   "watchcenter": {
-    "misses": 373,
+    "misses": 374,
     "reason": "no CSV produced this run"
   }
 }
