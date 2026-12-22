@@ -12,10 +12,10 @@
     "rows": 340
   },
   "Analog Shift": {
-    "fingerprint": "b5ac1c44d28748db",
-    "lastChanged": "2026-12-21",
+    "fingerprint": "e3130c626dc8ec1e",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 751
+    "rows": 749
   },
   "Belmont Watches": {
     "fingerprint": "6b4752a0cc5d828f",
@@ -54,10 +54,10 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "a8dee77e3a08ce18",
-    "lastChanged": "2026-12-21",
+    "fingerprint": "df73920d3d3a5e69",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 100
+    "rows": 95
   },
   "Craft & Tailored": {
     "fingerprint": "da0f9dfc6fe02112",
@@ -84,10 +84,10 @@
     "rows": 5
   },
   "Grey & Patina": {
-    "fingerprint": "ecef60d5281d17d9",
-    "lastChanged": "2026-12-20",
+    "fingerprint": "2a70fb3ff43bc587",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 38
+    "rows": 37
   },
   "Hairspring": {
     "fingerprint": "3ac843ced6e5d789",
@@ -180,10 +180,10 @@
     "rows": 170
   },
   "Swiss Hours": {
-    "fingerprint": "49f73f1b177b4955",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "799cf676ddc08fa8",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 77
+    "rows": 74
   },
   "The Vintage Watch": {
     "fingerprint": "cc1c56c184831f26",
@@ -204,10 +204,10 @@
     "rows": 99
   },
   "Tropical Watch": {
-    "fingerprint": "7f7b14e5964688ef",
-    "lastChanged": "2026-12-21",
+    "fingerprint": "33c4111b9b341873",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 144
+    "rows": 148
   },
   "Vintage Watch Collective": {
     "fingerprint": "a33570e9e310f563",
@@ -216,8 +216,8 @@
     "rows": 52
   },
   "Vintage Watch Fam": {
-    "fingerprint": "9c9c0187053ccd22",
-    "lastChanged": "2026-12-21",
+    "fingerprint": "ecd3fbde6b3154e2",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
     "rows": 659
   },
@@ -264,10 +264,10 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "6e67c214b21bf5c8",
-    "lastChanged": "2026-12-21",
+    "fingerprint": "6141bb7d096713f6",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 52
+    "rows": 51
   },
   "Watchurbia": {
     "fingerprint": "f628703f96418f00",
@@ -276,10 +276,10 @@
     "rows": 2
   },
   "Wind Vintage": {
-    "fingerprint": "278b677a862a6b85",
-    "lastChanged": "2026-12-20",
+    "fingerprint": "c25456f55410b9f3",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 190
+    "rows": 188
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "d9355e7de7dcf869",
-    "lastChanged": "2026-12-22",
+    "fingerprint": "3c9bf7bc628df1ad",
+    "lastChanged": "2026-12-21",
     "lastSeen": "2026-12-22",
     "rows": 8089
   },
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "fea9e750920fd100",
-    "lastChanged": "2026-12-21",
+    "fingerprint": "000a43cf62a3e589",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 14931
+    "rows": 14938
   }
 }
