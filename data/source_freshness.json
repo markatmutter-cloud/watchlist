@@ -6,10 +6,10 @@
     "rows": 67
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "70f4fdd064db3fe2",
-    "lastChanged": "2026-12-20",
+    "fingerprint": "f3966b16497b4bb7",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 340
+    "rows": 339
   },
   "Analog Shift": {
     "fingerprint": "e3130c626dc8ec1e",
@@ -60,10 +60,10 @@
     "rows": 95
   },
   "Craft & Tailored": {
-    "fingerprint": "da0f9dfc6fe02112",
-    "lastChanged": "2026-12-21",
+    "fingerprint": "c9f0cc9016d3556e",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 107
+    "rows": 110
   },
   "DB1983": {
     "fingerprint": "886a7672052856c9",
@@ -90,8 +90,8 @@
     "rows": 37
   },
   "Hairspring": {
-    "fingerprint": "3ac843ced6e5d789",
-    "lastChanged": "2026-12-20",
+    "fingerprint": "951dd5d3159343b9",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
     "rows": 51
   },
@@ -132,10 +132,10 @@
     "rows": 21
   },
   "Oliver & Clarke": {
-    "fingerprint": "7e0cdd1cba90a0a6",
-    "lastChanged": "2026-12-21",
+    "fingerprint": "28dcc6ad579fe89a",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 115
+    "rows": 114
   },
   "Pascal Karp": {
     "fingerprint": "434e0861ee8d611a",
@@ -204,10 +204,10 @@
     "rows": 99
   },
   "Tropical Watch": {
-    "fingerprint": "33c4111b9b341873",
+    "fingerprint": "4472406e78f62fa1",
     "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 148
+    "rows": 152
   },
   "Vintage Watch Collective": {
     "fingerprint": "a33570e9e310f563",
@@ -264,10 +264,10 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "6141bb7d096713f6",
+    "fingerprint": "920d2306b84224de",
     "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 51
+    "rows": 52
   },
   "Watchurbia": {
     "fingerprint": "f628703f96418f00",
@@ -276,10 +276,10 @@
     "rows": 2
   },
   "Wind Vintage": {
-    "fingerprint": "c25456f55410b9f3",
+    "fingerprint": "3104adf521b7dc76",
     "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 188
+    "rows": 190
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -324,10 +324,10 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "d00d669300e919c2",
-    "lastChanged": "2026-12-21",
+    "fingerprint": "81946595e89028d9",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 38
+    "rows": 37
   },
   "editorial:acollectedman_journal": {
     "fingerprint": "5b2287a5ce9dddd2",
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "3c9bf7bc628df1ad",
-    "lastChanged": "2026-12-21",
+    "fingerprint": "d9355e7de7dcf869",
+    "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
     "rows": 8089
   },
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "000a43cf62a3e589",
+    "fingerprint": "46625541020443e2",
     "lastChanged": "2026-12-22",
     "lastSeen": "2026-12-22",
-    "rows": 14938
+    "rows": 14947
   }
 }
