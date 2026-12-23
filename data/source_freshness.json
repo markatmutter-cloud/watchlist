@@ -288,8 +288,8 @@
     "rows": 1
   },
   "calendar:christies": {
-    "fingerprint": "81a8e681f02b8ec0",
-    "lastChanged": "2026-12-22",
+    "fingerprint": "3ab1e33ddd18d6c1",
+    "lastChanged": "2026-12-23",
     "lastSeen": "2026-12-23",
     "rows": 3
   },
@@ -426,14 +426,14 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "9c222d92398a828d",
+    "fingerprint": "30707d0d023cd03e",
     "lastChanged": "2026-12-23",
     "lastSeen": "2026-12-23",
     "rows": 8090
   },
   "merged:auctions": {
-    "fingerprint": "cb390b58e4702141",
-    "lastChanged": "2026-12-22",
+    "fingerprint": "bbe1c8002fc3b965",
+    "lastChanged": "2026-12-23",
     "lastSeen": "2026-12-23",
     "rows": 133
   },
