@@ -24034,6 +24034,28 @@
     "url": "https://hairspring.com/blogs/finds/gilt-fat-font-1675-rolex-gmt-master",
     "word_count": 420
   },
+  "https://hairspring.com/blogs/finds/gilt-occ-dial-rolex-1675-gmt-master": {
+    "author": "Erik Gustafson",
+    "brand": "Rolex",
+    "case_size": "40mm",
+    "currency": "USD",
+    "excerpt": "Three words separate this GMT-Master from nearly every 1675 that followed: Officially Certified Chronometer. Collectors shorten it to OCC, and it marks the first dial fitted to the reference, right after the 6542. The window was tiny. Most",
+    "image": "https://hairspring.com/cdn/shop/articles/Rolex-1675-Gilt-OCC-Dial-42.jpg",
+    "model": "GMT-Master",
+    "model_line": "GMT-Master / GMT-Master II",
+    "published_at": "2026-12-23",
+    "reference_no": "1675",
+    "scraped_at": "2026-12-24T19:57:07Z",
+    "slug": "gilt-occ-dial-rolex-1675-gmt-master",
+    "sold_price_usd": 135000,
+    "source": "hairspring_finds",
+    "source_type": "editorial_finds",
+    "sub_model": null,
+    "title": "Gilt, OCC Dial Rolex 1675 GMT-Master",
+    "updated_at": "2026-12-24",
+    "url": "https://hairspring.com/blogs/finds/gilt-occ-dial-rolex-1675-gmt-master",
+    "word_count": 394
+  },
   "https://hairspring.com/blogs/finds/girard-perregaux-5368-triple-calendar": {
     "author": "Erik Gustafson",
     "brand": "",
@@ -41450,7 +41472,7 @@
     "model_line": null,
     "published_at": "2026-07-25",
     "reference_no": null,
-    "scraped_at": "2026-11-24T11:59:14Z",
+    "scraped_at": "2026-12-24T19:57:08Z",
     "slug": "vacheron-constantin-cornes-de-vache-for-hodinkee",
     "sold_price_usd": 68500,
     "source": "hairspring_finds",
@@ -41463,7 +41485,7 @@
     "title": "Vacheron Constantin Cornes de Vache for Hodinkee",
     "updated_at": "2026-08-08",
     "url": "https://hairspring.com/blogs/finds/vacheron-constantin-cornes-de-vache-for-hodinkee",
-    "word_count": 364
+    "word_count": 374
   },
   "https://hairspring.com/blogs/finds/vacheron-constantin-les-historiques-222": {
     "author": "Erik Gustafson",
