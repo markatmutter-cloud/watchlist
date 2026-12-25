@@ -1,7 +1,7 @@
 {
   "Amsterdam Vintage Watches": {
-    "fingerprint": "1904e39778926bd0",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "0a7ec717fa839395",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
     "rows": 66
   },
@@ -90,10 +90,10 @@
     "rows": 42
   },
   "Hairspring": {
-    "fingerprint": "ff6721e8364ae31a",
+    "fingerprint": "7c8a44081b3905dc",
     "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 52
+    "rows": 53
   },
   "Heuertime": {
     "fingerprint": "07c57ab04a105801",
@@ -108,8 +108,8 @@
     "rows": 106
   },
   "Luna Royster": {
-    "fingerprint": "1a39cd05a4807b47",
-    "lastChanged": "2026-12-23",
+    "fingerprint": "d1875bb32c316bf2",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
     "rows": 34
   },
@@ -132,10 +132,10 @@
     "rows": 21
   },
   "Oliver & Clarke": {
-    "fingerprint": "210337333bc96641",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "023f6914f07967e2",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 110
+    "rows": 108
   },
   "Pascal Karp": {
     "fingerprint": "e2eca79f4f1f678b",
@@ -162,10 +162,10 @@
     "rows": 52
   },
   "Shuck the Oyster": {
-    "fingerprint": "41a9ba34258e1410",
-    "lastChanged": "2026-12-19",
+    "fingerprint": "148ec3fbd56c88fa",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 134
+    "rows": 133
   },
   "Sierra Time Co": {
     "fingerprint": "902e43800a7f4d8d",
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "89c5a4c964dbdcab",
+    "fingerprint": "369e9d657c493a9d",
     "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 15106
+    "rows": 15108
   }
 }
