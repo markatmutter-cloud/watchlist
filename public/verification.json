@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T00:33:01+00:00",
+  "updated_at": "2026-12-25T09:01:40+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 149,
@@ -15,7 +15,7 @@
     "Oliver & Clarke": 98,
     "Craft & Tailored": 85,
     "Watch Brothers London": 4,
-    "Sierra Time Co": 37,
+    "Sierra Time Co": 36,
     "DB1983": 41,
     "Hairspring": 39,
     "Somlo": 170,
@@ -38,7 +38,7 @@
     "Watch Club": 48,
     "Vintage Watch Shop": 39,
     "Watches of Lancashire": 53,
-    "Heuertime": 24,
+    "Heuertime": 23,
     "ClassicHeuer": 43,
     "Luna Royster": 34,
     "S.Song Watches": 12,
@@ -50,6 +50,6 @@
     "Tommy Zhao": 95,
     "eBay": 39
   },
-  "total_listings": 4903,
+  "total_listings": 4901,
   "sources_tracked": 46
 }

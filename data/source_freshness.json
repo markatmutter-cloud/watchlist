@@ -66,8 +66,8 @@
     "rows": 113
   },
   "DB1983": {
-    "fingerprint": "886a7672052856c9",
-    "lastChanged": "2026-12-18",
+    "fingerprint": "be487263c6c144b2",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
     "rows": 41
   },
@@ -90,16 +90,16 @@
     "rows": 42
   },
   "Hairspring": {
-    "fingerprint": "2d7067b06e3ae846",
-    "lastChanged": "2026-12-22",
+    "fingerprint": "ff6721e8364ae31a",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
     "rows": 52
   },
   "Heuertime": {
-    "fingerprint": "b8bd8307fb07a584",
+    "fingerprint": "07c57ab04a105801",
     "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 24
+    "rows": 19
   },
   "Huntington Company": {
     "fingerprint": "ed924624e1c4e549",
@@ -204,8 +204,8 @@
     "rows": 96
   },
   "Tropical Watch": {
-    "fingerprint": "f2bc3c3f457f6f75",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "5a617288f1c88a33",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
     "rows": 146
   },
@@ -216,10 +216,10 @@
     "rows": 55
   },
   "Vintage Watch Fam": {
-    "fingerprint": "73a15635c4bde180",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "2a77bb378d4bb90f",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 677
+    "rows": 676
   },
   "Vintage Watch Shop": {
     "fingerprint": "71e25ee0134072d4",
@@ -228,7 +228,7 @@
     "rows": 39
   },
   "Vision Vintage Watches": {
-    "fingerprint": "1d412b3e28587316",
+    "fingerprint": "75af0f0c1b82a146",
     "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
     "rows": 117
@@ -324,10 +324,10 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "5457445fdedcdb89",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "7459493f61efe1e6",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 39
+    "rows": 38
   },
   "editorial:acollectedman_journal": {
     "fingerprint": "5b2287a5ce9dddd2",
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "e991e1dc8f8c34d0",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "082b8d8547ac7008",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
     "rows": 8090
   },
@@ -438,7 +438,7 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "cbc96a049f528961",
+    "fingerprint": "a1062c0664f37f67",
     "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
     "rows": 15106
