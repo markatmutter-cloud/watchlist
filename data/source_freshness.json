@@ -96,10 +96,10 @@
     "rows": 52
   },
   "Heuertime": {
-    "fingerprint": "298be00dcf43f833",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "b8bd8307fb07a584",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 20
+    "rows": 24
   },
   "Huntington Company": {
     "fingerprint": "ed924624e1c4e549",
@@ -168,10 +168,10 @@
     "rows": 134
   },
   "Sierra Time Co": {
-    "fingerprint": "f2b79c39358a1aaf",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "902e43800a7f4d8d",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 37
+    "rows": 36
   },
   "Somlo": {
     "fingerprint": "df20eb52651c4ef7",
@@ -228,10 +228,10 @@
     "rows": 39
   },
   "Vision Vintage Watches": {
-    "fingerprint": "7b38eba70d901601",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "1d412b3e28587316",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 116
+    "rows": 117
   },
   "Watch Brothers London": {
     "fingerprint": "8e18861a22897811",
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "c87fa95b6ee717c1",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "91db134f61826572",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
     "rows": 52
   },
@@ -276,10 +276,10 @@
     "rows": 2
   },
   "Wind Vintage": {
-    "fingerprint": "d18f159390dc2b92",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "9cc17c08238af0eb",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
-    "rows": 205
+    "rows": 206
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -324,10 +324,10 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "7459493f61efe1e6",
-    "lastChanged": "2026-12-25",
+    "fingerprint": "5457445fdedcdb89",
+    "lastChanged": "2026-12-24",
     "lastSeen": "2026-12-25",
-    "rows": 38
+    "rows": 39
   },
   "editorial:acollectedman_journal": {
     "fingerprint": "5b2287a5ce9dddd2",
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "082b8d8547ac7008",
-    "lastChanged": "2026-12-25",
+    "fingerprint": "e991e1dc8f8c34d0",
+    "lastChanged": "2026-12-24",
     "lastSeen": "2026-12-25",
     "rows": 8090
   },
@@ -438,7 +438,7 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "72485278117c76da",
+    "fingerprint": "cbc96a049f528961",
     "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-25",
     "rows": 15106
