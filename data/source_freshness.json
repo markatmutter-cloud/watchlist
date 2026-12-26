@@ -12,10 +12,10 @@
     "rows": 354
   },
   "Analog Shift": {
-    "fingerprint": "b0cf880567b29bac",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "b45dc0f2d88779b2",
+    "lastChanged": "2026-12-24",
     "lastSeen": "2026-12-26",
-    "rows": 739
+    "rows": 740
   },
   "Belmont Watches": {
     "fingerprint": "b20f19a2fdb5a4c1",
@@ -66,8 +66,8 @@
     "rows": 113
   },
   "DB1983": {
-    "fingerprint": "545e53b89642050f",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "be487263c6c144b2",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-26",
     "rows": 41
   },
@@ -102,8 +102,8 @@
     "rows": 19
   },
   "Huntington Company": {
-    "fingerprint": "24bc32884ae81fcc",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "ed924624e1c4e549",
+    "lastChanged": "2026-12-24",
     "lastSeen": "2026-12-26",
     "rows": 106
   },
@@ -168,10 +168,10 @@
     "rows": 133
   },
   "Sierra Time Co": {
-    "fingerprint": "597889eb8baf20a1",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "902e43800a7f4d8d",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-26",
-    "rows": 35
+    "rows": 36
   },
   "Somlo": {
     "fingerprint": "df20eb52651c4ef7",
@@ -204,14 +204,14 @@
     "rows": 96
   },
   "Tropical Watch": {
-    "fingerprint": "04c91ffcdc2837a6",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "5a617288f1c88a33",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-26",
-    "rows": 144
+    "rows": 146
   },
   "Vintage Watch Collective": {
-    "fingerprint": "e72bfe51faa3d6d9",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "29145e80b4882b78",
+    "lastChanged": "2026-12-24",
     "lastSeen": "2026-12-26",
     "rows": 55
   },
@@ -426,8 +426,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "c12b4dfdeb8d7c29",
-    "lastChanged": "2026-12-25",
+    "fingerprint": "69fb38a20255cc21",
+    "lastChanged": "2026-12-26",
     "lastSeen": "2026-12-26",
     "rows": 8090
   },
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "34514b68bfabf0b0",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "369e9d657c493a9d",
+    "lastChanged": "2026-12-25",
     "lastSeen": "2026-12-26",
-    "rows": 15116
+    "rows": 15108
   }
 }
