@@ -1,10 +1,10 @@
 {
   "date": "2026-12-26",
-  "updated_at": "2026-12-26T00:04:43+00:00",
+  "updated_at": "2026-12-26T08:28:37+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 149,
-    "Tropical Watch": 145,
+    "Tropical Watch": 143,
     "Menta Watches": 70,
     "Collectors Corner NY": 97,
     "Falco Watches": 5,
@@ -15,17 +15,17 @@
     "Oliver & Clarke": 96,
     "Craft & Tailored": 85,
     "Watch Brothers London": 4,
-    "Sierra Time Co": 36,
+    "Sierra Time Co": 35,
     "DB1983": 41,
     "Hairspring": 40,
     "Somlo": 170,
-    "Analog Shift": 715,
+    "Analog Shift": 714,
     "Watches of Knightsbridge": 64,
     "Belmont Watches": 32,
     "Watchfid": 52,
     "Bulang & Sons": 149,
     "Moonphase": 21,
-    "Huntington Company": 108,
+    "Huntington Company": 99,
     "The Vintage Watch": 31,
     "Chronoholic": 4,
     "Vintage Watch Fam": 661,
@@ -50,6 +50,6 @@
     "Tommy Zhao": 95,
     "eBay": 39
   },
-  "total_listings": 4899,
+  "total_listings": 4886,
   "sources_tracked": 46
 }

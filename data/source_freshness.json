@@ -18,10 +18,10 @@
     "rows": 739
   },
   "Belmont Watches": {
-    "fingerprint": "b20f19a2fdb5a4c1",
-    "lastChanged": "2026-12-23",
+    "fingerprint": "d7ec9632b07ed899",
+    "lastChanged": "2026-12-26",
     "lastSeen": "2026-12-26",
-    "rows": 32
+    "rows": 31
   },
   "Bob's Watches": {
     "fingerprint": "e8ec1f021774fec0",
@@ -60,8 +60,8 @@
     "rows": 106
   },
   "Craft & Tailored": {
-    "fingerprint": "23e744a2ed24fb91",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "47d56490d26a1606",
+    "lastChanged": "2026-12-26",
     "lastSeen": "2026-12-26",
     "rows": 113
   },
@@ -102,10 +102,10 @@
     "rows": 19
   },
   "Huntington Company": {
-    "fingerprint": "24bc32884ae81fcc",
+    "fingerprint": "ef8af8b01b180f88",
     "lastChanged": "2026-12-26",
     "lastSeen": "2026-12-26",
-    "rows": 106
+    "rows": 105
   },
   "Luna Royster": {
     "fingerprint": "d1875bb32c316bf2",
@@ -204,7 +204,7 @@
     "rows": 96
   },
   "Tropical Watch": {
-    "fingerprint": "04c91ffcdc2837a6",
+    "fingerprint": "57943a185ae250c1",
     "lastChanged": "2026-12-26",
     "lastSeen": "2026-12-26",
     "rows": 144
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "91db134f61826572",
-    "lastChanged": "2026-12-25",
+    "fingerprint": "ae00af1056bfe52f",
+    "lastChanged": "2026-12-26",
     "lastSeen": "2026-12-26",
     "rows": 52
   },
@@ -438,7 +438,7 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "496235f682a7d638",
+    "fingerprint": "127591e074fa1b03",
     "lastChanged": "2026-12-26",
     "lastSeen": "2026-12-26",
     "rows": 15116
