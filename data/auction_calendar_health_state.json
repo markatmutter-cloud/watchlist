@@ -1,6 +1,6 @@
 {
   "watchesofknightsbridge": {
-    "misses": 20,
+    "misses": 21,
     "reason": "CSV written but empty (0 sales parsed)"
   }
 }
