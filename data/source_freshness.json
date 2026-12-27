@@ -84,10 +84,10 @@
     "rows": 5
   },
   "Grey & Patina": {
-    "fingerprint": "acf6636eb7ff43c4",
+    "fingerprint": "4dafa379d319e885",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 40
+    "rows": 39
   },
   "Hairspring": {
     "fingerprint": "304bb444663179bb",
@@ -96,10 +96,10 @@
     "rows": 52
   },
   "Heuertime": {
-    "fingerprint": "bf7873de7cdbdc24",
+    "fingerprint": "298be00dcf43f833",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 26
+    "rows": 20
   },
   "Huntington Company": {
     "fingerprint": "ef8af8b01b180f88",
@@ -162,10 +162,10 @@
     "rows": 52
   },
   "Shuck the Oyster": {
-    "fingerprint": "360312860a867a3c",
+    "fingerprint": "6d172d476bba5910",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 20
+    "rows": 18
   },
   "Sierra Time Co": {
     "fingerprint": "2c731f3c23d5eb6c",
@@ -216,8 +216,8 @@
     "rows": 56
   },
   "Vintage Watch Fam": {
-    "fingerprint": "2a77bb378d4bb90f",
-    "lastChanged": "2026-12-25",
+    "fingerprint": "ccec60128e3b9183",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 676
   },
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "ae00af1056bfe52f",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "62d67a3c448959f9",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 52
   },
@@ -438,7 +438,7 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "a9aeb6e20180ebe0",
+    "fingerprint": "0634729765a398a0",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 15119

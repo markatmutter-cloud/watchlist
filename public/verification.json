@@ -1,7 +1,22 @@
 {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27T08:14:22+00:00",
-  "alerts": [],
+  "updated_at": "2026-12-27T19:05:52+00:00",
+  "alerts": [
+    {
+      "source": "Vintage Watch Shop",
+      "level": "ERROR",
+      "today": 0,
+      "previous": 39,
+      "note": "source absent from today's listings (was present yesterday)"
+    },
+    {
+      "source": "Shuck the Oyster",
+      "level": "WARN",
+      "today": 34,
+      "median": 128,
+      "note": "count is 27% of recent median (34 vs ~128)"
+    }
+  ],
   "counts": {
     "Wind Vintage": 148,
     "Tropical Watch": 142,
@@ -11,7 +26,7 @@
     "Pascal Karp": 103,
     "Tokant": 29,
     "Romain R\u00e9a": 237,
-    "Grey & Patina": 42,
+    "Grey & Patina": 40,
     "Oliver & Clarke": 96,
     "Craft & Tailored": 85,
     "Watch Brothers London": 4,
@@ -19,9 +34,9 @@
     "DB1983": 41,
     "Hairspring": 39,
     "Somlo": 170,
-    "Analog Shift": 706,
+    "Analog Shift": 703,
     "Watches of Knightsbridge": 64,
-    "Belmont Watches": 31,
+    "Belmont Watches": 29,
     "Watchfid": 52,
     "Bulang & Sons": 149,
     "Moonphase": 21,
@@ -29,7 +44,7 @@
     "The Vintage Watch": 31,
     "Chronoholic": 4,
     "Vintage Watch Fam": 661,
-    "Shuck the Oyster": 128,
+    "Shuck the Oyster": 34,
     "Central Watch": 199,
     "Vintage Watch Collective": 47,
     "Vision Vintage Watches": 89,
@@ -47,9 +62,8 @@
     "Amsterdam Vintage Watches": 63,
     "Salt Vintage Watches": 52,
     "Tommy Zhao": 95,
-    "eBay": 39,
-    "Vintage Watch Shop": 39
+    "eBay": 38
   },
-  "total_listings": 4875,
-  "sources_tracked": 46
+  "total_listings": 4734,
+  "sources_tracked": 45
 }
