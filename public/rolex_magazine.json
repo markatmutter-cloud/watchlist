@@ -100489,6 +100489,9 @@
     "source": "rolex_magazine",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "celebrity"
+    ],
     "title": "Catching Up with Macaulay Culkin",
     "updated_at": "2026-12-22",
     "url": "https://www.rolexmagazine.com/2026/12/catching-up-with-macaulay-culkin.html",
@@ -100515,6 +100518,10 @@
     "source": "rolex_magazine",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "news",
+      "design"
+    ],
     "title": "CHRONVALE TIMEPIECES",
     "updated_at": "2026-12-23",
     "url": "https://www.rolexmagazine.com/2026/12/chronvale-timepieces.html",
@@ -100538,6 +100545,10 @@
     "source": "rolex_magazine",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "celebrity",
+      "reference_profile"
+    ],
     "title": "Clint Eastwood Belongs To the Ages",
     "updated_at": "2026-12-22",
     "url": "https://www.rolexmagazine.com/2026/12/clint-eastwood-belongs-to-ages.html",
@@ -100563,6 +100574,9 @@
     "source": "rolex_magazine",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "celebrity"
+    ],
     "title": "Frankie Valli Belongs to the Ages 1934-2026",
     "updated_at": "2026-12-25",
     "url": "https://www.rolexmagazine.com/2026/12/frankie-valli-belongs-to-ages-1934-2026.html",
@@ -100591,6 +100605,9 @@
     "source": "rolex_magazine",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "brand_history"
+    ],
     "title": "MERRY ROLEXMAS",
     "updated_at": "2026-12-25",
     "url": "https://www.rolexmagazine.com/2026/12/merry-rolexmas.html",

@@ -3482,6 +3482,10 @@
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "reference_profile",
+      "brand_history"
+    ],
     "title": "LES 15 MEILLEURS LIVRES DE MONTRES A OFFRIR by GQ",
     "updated_at": "2026-12-22",
     "url": "https://www.watchfid.com/les-15-meilleurs-livres-de-montres-a-offrir-by-gq/",
@@ -4626,6 +4630,10 @@
     "source": "watchfid_editorial",
     "source_type": "editorial_blog",
     "sub_model": null,
+    "themes": [
+      "collecting_philosophy",
+      "community_ethics"
+    ],
     "title": "PAUL MIQUEL",
     "updated_at": "2026-12-21",
     "url": "https://www.watchfid.com/paul-miquel/",
