@@ -12,16 +12,16 @@
     "rows": 354
   },
   "Analog Shift": {
-    "fingerprint": "79e76fd711b73824",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "7263cc55611f40b1",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 732
+    "rows": 728
   },
   "Belmont Watches": {
-    "fingerprint": "d7ec9632b07ed899",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "8537a2ed067e37f3",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 31
+    "rows": 29
   },
   "Bob's Watches": {
     "fingerprint": "e8ec1f021774fec0",
@@ -84,22 +84,22 @@
     "rows": 5
   },
   "Grey & Patina": {
-    "fingerprint": "633e8c072edda7f1",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "acf6636eb7ff43c4",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 42
+    "rows": 40
   },
   "Hairspring": {
-    "fingerprint": "7c8a44081b3905dc",
-    "lastChanged": "2026-12-25",
+    "fingerprint": "304bb444663179bb",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 53
+    "rows": 52
   },
   "Heuertime": {
-    "fingerprint": "07c57ab04a105801",
-    "lastChanged": "2026-12-25",
+    "fingerprint": "bf7873de7cdbdc24",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 19
+    "rows": 26
   },
   "Huntington Company": {
     "fingerprint": "ef8af8b01b180f88",
@@ -138,10 +138,10 @@
     "rows": 108
   },
   "Pascal Karp": {
-    "fingerprint": "e2eca79f4f1f678b",
-    "lastChanged": "2026-12-24",
+    "fingerprint": "160d2e477a111a3a",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 105
+    "rows": 104
   },
   "Romain R\u00e9a": {
     "fingerprint": "d23bb40711cffd5c",
@@ -162,16 +162,16 @@
     "rows": 52
   },
   "Shuck the Oyster": {
-    "fingerprint": "148ec3fbd56c88fa",
-    "lastChanged": "2026-12-25",
+    "fingerprint": "360312860a867a3c",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 133
+    "rows": 20
   },
   "Sierra Time Co": {
     "fingerprint": "2c731f3c23d5eb6c",
     "lastChanged": "2026-12-26",
     "lastSeen": "2026-12-27",
-    "rows": 35
+    "rows": 34
   },
   "Somlo": {
     "fingerprint": "df20eb52651c4ef7",
@@ -204,10 +204,10 @@
     "rows": 96
   },
   "Tropical Watch": {
-    "fingerprint": "dba5dcb00fa2563b",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "543f29bdea37430e",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 144
+    "rows": 143
   },
   "Vintage Watch Collective": {
     "fingerprint": "cb153ec8fb1f6927",
@@ -327,7 +327,7 @@
     "fingerprint": "ed2e0eb51bb6eca5",
     "lastChanged": "2026-12-26",
     "lastSeen": "2026-12-27",
-    "rows": 38
+    "rows": 39
   },
   "editorial:acollectedman_journal": {
     "fingerprint": "5b2287a5ce9dddd2",
@@ -438,8 +438,8 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "f371973a73ffa010",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "94b005d6824da8e0",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 15118
   }

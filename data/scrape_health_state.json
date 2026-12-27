@@ -1,14 +1,26 @@
 {
+  "amsterdamvintagewatches": {
+    "misses": 1,
+    "reason": "no CSV produced this run"
+  },
   "lunaroyster": {
-    "misses": 4,
+    "misses": 5,
     "reason": "no CSV produced this run"
   },
   "maunderwatches": {
-    "misses": 272,
+    "misses": 273,
     "reason": "no CSV produced this run"
   },
   "watchcenter": {
-    "misses": 391,
+    "misses": 392,
+    "reason": "no CSV produced this run"
+  },
+  "watchfid": {
+    "misses": 1,
+    "reason": "no CSV produced this run"
+  },
+  "wok": {
+    "misses": 1,
     "reason": "no CSV produced this run"
   }
 }
