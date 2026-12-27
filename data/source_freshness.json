@@ -90,16 +90,16 @@
     "rows": 39
   },
   "Hairspring": {
-    "fingerprint": "304bb444663179bb",
+    "fingerprint": "225ddf2be82e9075",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 52
   },
   "Heuertime": {
-    "fingerprint": "298be00dcf43f833",
+    "fingerprint": "bf7873de7cdbdc24",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 20
+    "rows": 26
   },
   "Huntington Company": {
     "fingerprint": "ef8af8b01b180f88",
@@ -162,7 +162,7 @@
     "rows": 52
   },
   "Shuck the Oyster": {
-    "fingerprint": "6d172d476bba5910",
+    "fingerprint": "88e0d73e1d4fbb20",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 18
@@ -204,7 +204,7 @@
     "rows": 96
   },
   "Tropical Watch": {
-    "fingerprint": "543f29bdea37430e",
+    "fingerprint": "fab41f123da2c7fb",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 143
@@ -228,8 +228,8 @@
     "rows": 39
   },
   "Vision Vintage Watches": {
-    "fingerprint": "75af0f0c1b82a146",
-    "lastChanged": "2026-12-25",
+    "fingerprint": "1d412b3e28587316",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 117
   },
@@ -276,10 +276,10 @@
     "rows": 2
   },
   "Wind Vintage": {
-    "fingerprint": "41e18dcde2f85cf6",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "37490d879a761288",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 205
+    "rows": 204
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -354,7 +354,7 @@
     "rows": 25
   },
   "editorial:fratello": {
-    "fingerprint": "affff88fcf72452f",
+    "fingerprint": "ac0e55c4a9cfc4dd",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 3878
@@ -390,8 +390,8 @@
     "rows": 207
   },
   "editorial:rolex_magazine": {
-    "fingerprint": "e044169a94017d4c",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "2c0648e53f15385e",
+    "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 3766
   },
@@ -414,7 +414,7 @@
     "rows": 55
   },
   "editorial:watchfid_editorial": {
-    "fingerprint": "3f166048118a8209",
+    "fingerprint": "76988aabf5c5a783",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
     "rows": 317
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "0634729765a398a0",
+    "fingerprint": "4953eb17c82a20e9",
     "lastChanged": "2026-12-27",
     "lastSeen": "2026-12-27",
-    "rows": 15118
+    "rows": 15119
   }
 }

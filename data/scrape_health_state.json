@@ -1,26 +1,22 @@
 {
-  "Vintage Watch Shop": {
-    "misses": 1,
-    "reason": "verify_sources ERROR: source absent from today's listings (was present yesterday)"
-  },
   "amsterdamvintagewatches": {
-    "misses": 2,
+    "misses": 3,
     "reason": "no CSV produced this run"
   },
   "lunaroyster": {
-    "misses": 6,
+    "misses": 7,
     "reason": "no CSV produced this run"
   },
   "maunderwatches": {
-    "misses": 274,
+    "misses": 275,
     "reason": "no CSV produced this run"
   },
   "watchcenter": {
-    "misses": 393,
+    "misses": 394,
     "reason": "no CSV produced this run"
   },
   "wok": {
-    "misses": 2,
+    "misses": 3,
     "reason": "no CSV produced this run"
   }
 }
