@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-27",
-  "updated_at": "2026-12-27T23:50:26+00:00",
+  "date": "2026-12-28",
+  "updated_at": "2026-12-28T09:22:49+00:00",
   "alerts": [
     {
       "source": "Shuck the Oyster",
       "level": "WARN",
-      "today": 31,
+      "today": 27,
       "median": 128,
-      "note": "count is 24% of recent median (31 vs ~128)"
+      "note": "count is 21% of recent median (27 vs ~128)"
     }
   ],
   "counts": {
-    "Wind Vintage": 148,
+    "Wind Vintage": 149,
     "Tropical Watch": 142,
     "Menta Watches": 69,
     "Collectors Corner NY": 97,
@@ -37,13 +37,14 @@
     "The Vintage Watch": 31,
     "Chronoholic": 4,
     "Vintage Watch Fam": 661,
-    "Shuck the Oyster": 31,
+    "Shuck the Oyster": 27,
     "Central Watch": 199,
     "Vintage Watch Collective": 47,
-    "Vision Vintage Watches": 91,
+    "Vision Vintage Watches": 90,
     "Watchurbia": 2,
     "Maunder Watches": 73,
     "Watch Club": 48,
+    "Vintage Watch Shop": 39,
     "Watches of Lancashire": 53,
     "Heuertime": 25,
     "ClassicHeuer": 43,
@@ -57,6 +58,6 @@
     "Tommy Zhao": 95,
     "eBay": 40
   },
-  "total_listings": 4734,
-  "sources_tracked": 45
+  "total_listings": 4769,
+  "sources_tracked": 46
 }
