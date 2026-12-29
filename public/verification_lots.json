@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-28",
-  "updated_at": "2026-12-28T15:17:25+00:00",
+  "date": "2026-12-29",
+  "updated_at": "2026-12-29T14:24:40+00:00",
   "alerts": [],
   "counts": {
-    "Antiquorum": 140,
+    "Antiquorum": 69,
     "Christie's": 639,
     "Phillips": 12,
     "Sotheby's": 296
   },
-  "total_live_lots": 1087,
+  "total_live_lots": 1016,
   "houses_tracked": 4
 }
