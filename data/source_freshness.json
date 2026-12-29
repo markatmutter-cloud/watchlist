@@ -18,8 +18,8 @@
     "rows": 727
   },
   "Belmont Watches": {
-    "fingerprint": "8537a2ed067e37f3",
-    "lastChanged": "2026-12-27",
+    "fingerprint": "2aa17894dba38637",
+    "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-29",
     "rows": 29
   },
@@ -54,16 +54,16 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "ae86a59b288ed10a",
+    "fingerprint": "b5375ad8a2f588e0",
     "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-29",
     "rows": 101
   },
   "Craft & Tailored": {
-    "fingerprint": "47d56490d26a1606",
-    "lastChanged": "2026-12-26",
+    "fingerprint": "4ffe7fb7df855b79",
+    "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-29",
-    "rows": 113
+    "rows": 115
   },
   "DB1983": {
     "fingerprint": "545e53b89642050f",
@@ -162,10 +162,10 @@
     "rows": 52
   },
   "Shuck the Oyster": {
-    "fingerprint": "49051a5511585edb",
+    "fingerprint": "bc311b1af35402db",
     "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-29",
-    "rows": 10
+    "rows": 14
   },
   "Sierra Time Co": {
     "fingerprint": "597889eb8baf20a1",
@@ -204,16 +204,16 @@
     "rows": 96
   },
   "Tropical Watch": {
-    "fingerprint": "7f835e910f7d872b",
+    "fingerprint": "d7e03599ac9f1ebe",
     "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-29",
     "rows": 139
   },
   "Vintage Watch Collective": {
-    "fingerprint": "983d0aa552ea511b",
+    "fingerprint": "107aa8b192c0a346",
     "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-29",
-    "rows": 57
+    "rows": 56
   },
   "Vintage Watch Fam": {
     "fingerprint": "92c909121b34a274",
@@ -228,8 +228,8 @@
     "rows": 39
   },
   "Vision Vintage Watches": {
-    "fingerprint": "c84395d67f437f43",
-    "lastChanged": "2026-12-28",
+    "fingerprint": "75af0f0c1b82a146",
+    "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-29",
     "rows": 117
   },
@@ -264,10 +264,10 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "815c4d43661c3ca2",
-    "lastChanged": "2026-12-28",
+    "fingerprint": "0e3c82527090a91b",
+    "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-29",
-    "rows": 52
+    "rows": 51
   },
   "Watchurbia": {
     "fingerprint": "f628703f96418f00",
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "9afb4c7ad7af9ae4",
+    "fingerprint": "b54241825495ba6a",
     "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-29",
-    "rows": 15155
+    "rows": 15158
   }
 }
