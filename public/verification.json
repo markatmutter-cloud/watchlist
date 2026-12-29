@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T03:12:29+00:00",
+  "updated_at": "2026-12-29T09:24:57+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 135,
@@ -29,16 +29,16 @@
     "The Vintage Watch": 31,
     "Chronoholic": 4,
     "Vintage Watch Fam": 685,
-    "Shuck the Oyster": 20,
+    "Shuck the Oyster": 30,
     "Central Watch": 198,
-    "Vintage Watch Collective": 51,
+    "Vintage Watch Collective": 49,
     "Vision Vintage Watches": 89,
     "Watchurbia": 2,
     "Maunder Watches": 73,
     "Watch Club": 48,
     "Vintage Watch Shop": 39,
     "Watches of Lancashire": 53,
-    "Heuertime": 18,
+    "Heuertime": 19,
     "ClassicHeuer": 43,
     "Luna Royster": 35,
     "S.Song Watches": 12,
@@ -50,6 +50,6 @@
     "Tommy Zhao": 95,
     "eBay": 38
   },
-  "total_listings": 4752,
+  "total_listings": 4761,
   "sources_tracked": 46
 }
