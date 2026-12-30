@@ -36,10 +36,10 @@
     "rows": 141
   },
   "Central Watch": {
-    "fingerprint": "362cdf9c99c6e4c2",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "851dc8a7fd38d6a7",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 210
+    "rows": 211
   },
   "Chronoholic": {
     "fingerprint": "1e046eb43f7384b8",
@@ -54,16 +54,16 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "e4d02bc418ddb3ef",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "b7f7efcbcd9f2259",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
     "rows": 101
   },
   "Craft & Tailored": {
-    "fingerprint": "bb138f0092a1f6a4",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "a2845a1c021139c3",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 114
+    "rows": 105
   },
   "DB1983": {
     "fingerprint": "545e53b89642050f",
@@ -84,10 +84,10 @@
     "rows": 5
   },
   "Grey & Patina": {
-    "fingerprint": "cf24076960949366",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "8a0f5120a4e719e0",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 38
+    "rows": 37
   },
   "Hairspring": {
     "fingerprint": "c6c93e3ba8f8c14e",
@@ -96,10 +96,10 @@
     "rows": 54
   },
   "Heuertime": {
-    "fingerprint": "298be00dcf43f833",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "bf7873de7cdbdc24",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 20
+    "rows": 26
   },
   "Huntington Company": {
     "fingerprint": "6636324d05a36d87",
@@ -162,10 +162,10 @@
     "rows": 52
   },
   "Shuck the Oyster": {
-    "fingerprint": "6b66cbe177a21c5d",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "cd987a492a81128a",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 15
+    "rows": 20
   },
   "Sierra Time Co": {
     "fingerprint": "597889eb8baf20a1",
@@ -204,22 +204,22 @@
     "rows": 95
   },
   "Tropical Watch": {
-    "fingerprint": "bb940e4c9d6bb579",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "354b60e17fe25b06",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 137
+    "rows": 138
   },
   "Vintage Watch Collective": {
-    "fingerprint": "107aa8b192c0a346",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "c357eb260d3858eb",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 56
+    "rows": 57
   },
   "Vintage Watch Fam": {
-    "fingerprint": "980d34c6c289e93e",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "3eaca9159d398957",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 699
+    "rows": 695
   },
   "Vintage Watch Shop": {
     "fingerprint": "007f801eb7f54544",
@@ -264,8 +264,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "8e61cd26bb888c12",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "4a5751a478dbe1f9",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
     "rows": 52
   },
@@ -276,10 +276,10 @@
     "rows": 2
   },
   "Wind Vintage": {
-    "fingerprint": "1d1df804f4495cdf",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "f5832fba3f4f16a8",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 192
+    "rows": 195
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -324,10 +324,10 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "6598b560da70c3fc",
-    "lastChanged": "2026-12-30",
+    "fingerprint": "19ce124f9f138929",
+    "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-30",
-    "rows": 39
+    "rows": 40
   },
   "editorial:acollectedman_journal": {
     "fingerprint": "5b2287a5ce9dddd2",
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "57967764ffa8166f",
+    "fingerprint": "569754aa5c5e4989",
     "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 15183
+    "rows": 15188
   }
 }
