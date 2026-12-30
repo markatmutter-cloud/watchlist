@@ -17,6 +17,7 @@
 //    explore next → modern legacy (optional) → library → scope.
 //  - Page rule: teach the reader how to SEE the watch; no em-dashes in copy.
 
+import { fetchData } from "../dataFetch";
 import React, { useState, useEffect } from "react";
 import CardStrip from "./CardStrip";
 import { Card } from "./Card";
@@ -81,7 +82,7 @@ export function ReferencePage({
     const sn = node && node.synthesisNode;
     if (!sn || typeof fetch !== "function") { setSynthesis(null); return; }
     let alive = true;
-    fetch(`/reference_synthesis_${sn}.json`)
+    fetchData(`/reference_synthesis_${sn}.json`)
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => { if (alive) setSynthesis(d); })
       .catch(() => {});

@@ -16,15 +16,16 @@
  * handles. Preview bots stop after the head-scrape so they never see
  * the redirect — and humans land on the focused share surface.
  *
- * Listings.json is read from disk on each cold start and cached for
- * a minute; that's plenty for a 3×/day scrape cadence.
+ * The files deployed with the site are looked in first. Data no longer triggers
+ * a deploy, so a watch newer than the deploy is looked up in R2 instead.
  */
 
 const fs = require('fs');
 const path = require('path');
 
-let listingsCache = null;
-let listingsCacheTime = 0;
+let diskCache = null; // can't change while this deploy is running
+let freshCache = null;
+let freshCacheTime = 0;
 const CACHE_TTL_MS = 60 * 1000;
 
 // Mirrors `shortHash` in src/utils.js — keep in sync. FNV-style
@@ -50,12 +51,39 @@ function readJson(filePath) {
   catch (e) { return null; }
 }
 
-function loadListings() {
+const fromDisk = (fname) => readJson(path.join(process.cwd(), 'public', fname));
+
+// Same address as DATA_ORIGIN in src/dataFetch.js (share.test.js checks).
+const DATA_ORIGIN = 'https://pub-b71cbff49cc448ad9507e27a4253d6a3.r2.dev';
+
+// Only the two files that gain items through the day. A failure or a slow
+// answer means a generic preview card, never a broken link.
+async function loadFresh() {
   const now = Date.now();
-  if (listingsCache && now - listingsCacheTime < CACHE_TTL_MS) return listingsCache;
+  if (freshCache && now - freshCacheTime < CACHE_TTL_MS) return freshCache;
+  const blobs = {};
+  await Promise.all(['listings.json', 'auction_lots.json'].map(async (fname) => {
+    try {
+      const r = await fetch(`${DATA_ORIGIN}/${fname}`, { signal: AbortSignal.timeout(5000) });
+      if (r.ok) blobs[fname] = await r.json();
+    } catch (e) { /* generic card */ }
+  }));
+  const out = flatten((fname) => blobs[fname] || null);
+  if (out.length) { freshCache = out; freshCacheTime = now; }
+  return out;
+}
+
+async function findItem(id) {
+  if (!id) return null;
+  if (!diskCache) diskCache = flatten(fromDisk);
+  const hit = (list) => list.find((l) => l && l.id === id) || null;
+  return hit(diskCache) || hit(await loadFresh());
+}
+
+function flatten(read) {
   const out = [];
   // 1. Dealer feed (already array-shaped, has `id`).
-  const dealers = readJson(path.join(process.cwd(), 'public', 'listings.json'));
+  const dealers = read('listings.json');
   if (Array.isArray(dealers)) {
     for (const d of dealers) if (d) out.push(d);
   }
@@ -65,7 +93,7 @@ function loadListings() {
   //    uniformly. id is shortHash(url) to match the frontend's
   //    auctionLotItems projection in App.js.
   for (const fname of ['auction_lots.json', 'manual_archive_lots.json']) {
-    const blob = readJson(path.join(process.cwd(), 'public', fname));
+    const blob = read(fname);
     if (!blob || typeof blob !== 'object') continue;
     for (const url of Object.keys(blob)) {
       const data = blob[url] || {};
@@ -91,7 +119,7 @@ function loadListings() {
   //    shares of those listings fell through to the site-wide
   //    fallback OG card. Bug surfaced 2026-05-19.
   for (const fname of ['hairspring_finds.json', 'hodinkee_shop.json']) {
-    const blob = readJson(path.join(process.cwd(), 'public', fname));
+    const blob = read(fname);
     if (!blob || typeof blob !== 'object') continue;
     for (const url of Object.keys(blob)) {
       const data = blob[url] || {};
@@ -106,9 +134,7 @@ function loadListings() {
       });
     }
   }
-  listingsCache = out;
-  listingsCacheTime = now;
-  return listingsCache;
+  return out;
 }
 
 function escapeHtml(s) {
@@ -142,7 +168,7 @@ function resolveOgImage(rawUrl, siteUrl) {
   return rawUrl;
 }
 
-module.exports = function handler(req, res) {
+module.exports = async function handler(req, res) {
   const q = req.query || {};
   const id = (q.listing || q.id || '').toString();
   const siteUrl = 'https://the-watch-list.app';
@@ -188,8 +214,7 @@ module.exports = function handler(req, res) {
     redirectUrl = `${siteUrl}/?tab=learn&sub=references&ref=${encodeURIComponent(nodeId)}${fromName}`;
   } else {
     // ── Listing / auction lot / article (the original path) ────────
-    const listings = loadListings();
-    const item = id ? (listings.find((l) => l && l.id === id) || null) : null;
+    const item = await findItem(id);
     const img = (item && item.img) || metaImg;
     const title = (item && ([item.brand, item.ref].filter(Boolean).join(' ').trim() || item.title)) || metaTitle;
     if (item || metaTitle) {

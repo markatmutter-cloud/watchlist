@@ -1,3 +1,4 @@
+import { fetchData } from "./dataFetch";
 // Pure utility functions and constants. No React, no DOM access — safe
 // to import from anywhere including non-component code.
 
@@ -481,7 +482,7 @@ export function ageBucketFromDate(dateStr) {
 const _jsonFetchCache = new Map();
 export function fetchJsonCached(url) {
   if (!_jsonFetchCache.has(url)) {
-    const p = fetch(url)
+    const p = fetchData(url)
       .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json(); })
       .catch(err => { _jsonFetchCache.delete(url); throw err; });
     _jsonFetchCache.set(url, p);

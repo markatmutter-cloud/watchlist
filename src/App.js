@@ -75,13 +75,13 @@ import { ChromeTint, chromeIsLight } from "./chromeTint";
 import StyleSheet from "./ui/StyleSheet";
 import { PageShell, PageFrame, Button, Modal, AccountMenu, AccountMenuHead, AccountMenuSection, MenuItem } from "./ui";
 import ListsPage from "./components/ListsPage";
+import { fetchData } from "./dataFetch";
 import CatalogPage from "./components/CatalogPage";
 import { HeartIcon } from "./components/icons";
 
-// Same-origin paths — Vercel serves everything in /public at the
-// site root, so these resolve against the user's current host
-// (the-watch-list.app or a preview-deploy domain). 2026-05-10:
-// switched away from `raw.githubusercontent.com/<user>/<repo>/...`
+// Paths, not addresses: read them through `fetchData` (dataFetch.js), which
+// gets the fresh copy from R2 and falls back to the one in this deploy.
+// 2026-05-10: switched away from `raw.githubusercontent.com/<user>/<repo>/...`
 // to keep the GitHub repo identity off the production network tab.
 // Live/sold split (merge.py). We fetch listings_live.json eager — it's
 // the critical render path (Feed, Saved, all live-only views) — and
@@ -1348,8 +1348,8 @@ export default function Watchlist() {
     // for everyone. (2026-05-09 — Mark request to surface his
     // spreadsheet's URLs in the public sold archive.)
     Promise.all([
-      fetch(LISTINGS_LIVE_URL, fetchOpts).then(r => { if (!r.ok) throw new Error(); return r.json(); }),
-      fetch(MANUAL_HISTORICAL_LISTINGS_URL, fetchOpts).then(r => r.ok ? r.json() : { items: [] }).catch(() => ({ items: [] })),
+      fetchData(LISTINGS_LIVE_URL, fetchOpts).then(r => { if (!r.ok) throw new Error(); return r.json(); }),
+      fetchData(MANUAL_HISTORICAL_LISTINGS_URL, fetchOpts).then(r => r.ok ? r.json() : { items: [] }).catch(() => ({ items: [] })),
     ])
       .then(([live, manual]) => {
         const seen = new Set((live || []).map(i => i.id));
@@ -1364,7 +1364,7 @@ export default function Watchlist() {
         // deduping against ids already present (live + manual extras) so a
         // manual historical entry overlapping a scraped sold lot — rare by
         // design — isn't doubled. Silent no-op on failure.
-        fetch(LISTINGS_SOLD_URL, fetchOpts)
+        fetchData(LISTINGS_SOLD_URL, fetchOpts)
           .then(r => r.ok ? r.json() : [])
           .then(sold => {
             if (!Array.isArray(sold) || sold.length === 0) return;
@@ -1383,7 +1383,7 @@ export default function Watchlist() {
       .catch(() => { setLoadError(true); setLoading(false); });
     // Auctions load in parallel. Failing silently is fine — the Auctions tab
     // just won't have data, which we handle with an empty-state message.
-    fetch(AUCTIONS_URL, fetchOpts)
+    fetchData(AUCTIONS_URL, fetchOpts)
       .then(r => r.ok ? r.json() : [])
       .then(d => setAuctions(Array.isArray(d) ? d : []))
       .catch(() => {});
@@ -1391,7 +1391,7 @@ export default function Watchlist() {
     // object means no tracked-lot cards render, which is correct when the
     // file doesn't exist yet (first deployment, or Supabase env vars not
     // set in the Action).
-    fetch(TRACKED_LOTS_URL, fetchOpts)
+    fetchData(TRACKED_LOTS_URL, fetchOpts)
       .then(r => r.ok ? r.json() : {})
       .then(d => setTrackedLotsState(d && typeof d === "object" ? d : {}))
       .catch(() => {});
@@ -1406,49 +1406,49 @@ export default function Watchlist() {
       // Descriptions sidecar — only consumed by the hearted-item detail
       // sheet (handleWish), so it loads here at idle rather than competing
       // with the critical listings fetch on every page open.
-      fetch(LISTINGS_DESC_URL, fetchOpts)
+      fetchData(LISTINGS_DESC_URL, fetchOpts)
         .then(r => r.ok ? r.json() : {})
         .then(map => { if (map && typeof map === "object") setListingsDesc(map); })
         .catch(() => {});
       // Comprehensive auction-lot scrape — same shape as tracked_lots.json,
       // populated by a separate scraper that walks every active sale.
-      fetch(AUCTION_LOTS_URL, fetchOpts)
+      fetchData(AUCTION_LOTS_URL, fetchOpts)
         .then(r => r.ok ? r.json() : {})
         .then(d => setAuctionLotsState(d && typeof d === "object" ? d : {}))
         .catch(() => {});
       // Manual archive lots — Phase D historical-auction surface. Same shape
       // as auction_lots.json, merged into the same projection below.
-      fetch(MANUAL_ARCHIVE_LOTS_URL, fetchOpts)
+      fetchData(MANUAL_ARCHIVE_LOTS_URL, fetchOpts)
         .then(r => r.ok ? r.json() : {})
         .then(d => setManualArchiveLotsState(d && typeof d === "object" ? d : {}))
         .catch(() => {});
       // Bonhams auction lots — residential-scraped (B-24/B-25), same shape
       // as auction_lots.json, merged into the same projection below.
-      fetch(BONHAMS_LOTS_URL, fetchOpts)
+      fetchData(BONHAMS_LOTS_URL, fetchOpts)
         .then(r => r.ok ? r.json() : {})
         .then(d => setBonhamsLotsState(d && typeof d === "object" ? d : {}))
         .catch(() => {});
       // Chrono24 per-reference listings — residential-scraped, listing-shaped
       // projection below; folded into the main feed + reference filter.
-      fetch(CHRONO24_LOTS_URL, fetchOpts)
+      fetchData(CHRONO24_LOTS_URL, fetchOpts)
         .then(r => r.ok ? r.json() : {})
         .then(d => setChrono24LotsState(d && typeof d === "object" ? d : {}))
         .catch(() => {});
       // Loupe This auction lots — independent scraper, same shape.
-      fetch(LOUPETHIS_LOTS_URL, fetchOpts)
+      fetchData(LOUPETHIS_LOTS_URL, fetchOpts)
         .then(r => r.ok ? r.json() : {})
         .then(d => setLoupethisLotsState(d && typeof d === "object" ? d : {}))
         .catch(() => {});
       // Hairspring Finds — editorial corpus w/ sold-archive metadata, projected
       // into Listings > All sold (hairspring_finds_scraper.py, URL-keyed dict).
-      fetch(HAIRSPRING_FINDS_URL, fetchOpts)
+      fetchData(HAIRSPRING_FINDS_URL, fetchOpts)
         .then(r => r.ok ? r.json() : {})
         .then(d => setHairspringFindsState(d && typeof d === "object" ? d : {}))
         .catch(() => {});
       // Hodinkee Shop archive (frozen Feb 2023, ~2,346 sold products). Dual-track
       // like Hairspring Finds; the Editorial sub-tab also loads it lazily on its
       // own, but loading here lets the Sold-archive projection see the records.
-      fetch(HODINKEE_SHOP_URL, fetchOpts)
+      fetchData(HODINKEE_SHOP_URL, fetchOpts)
         .then(r => r.ok ? r.json() : {})
         .then(d => setHodinkeeShopState(d && typeof d === "object" ? d : {}))
         .catch(() => {});

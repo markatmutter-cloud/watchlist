@@ -1,3 +1,4 @@
+import { fetchData } from "../dataFetch";
 import React, { useEffect, useMemo, useState } from "react";
 import { SubTabs, Chip, Button, Input, FieldLabel, SectionHead, JumpNav } from "../ui";
 import { supabase } from "../supabase";
@@ -306,13 +307,13 @@ export function AdminTab({ watchItems, hiddenItems }) {
   useEffect(() => {
     let cancelled = false;
     Promise.all([
-      fetch("/verification.json").then((r) => r.ok ? r.json() : null).catch(() => null),
-      fetch("/verification_history.json").then((r) => r.ok ? r.json() : { history: [] }).catch(() => ({ history: [] })),
-      fetch("/listings.json").then((r) => r.ok ? r.json() : []).catch(() => []),
-      fetch("/auctions.json").then((r) => r.ok ? r.json() : []).catch(() => []),
-      fetch("/auction_lots.json").then((r) => r.ok ? r.json() : {}).catch(() => ({})),
-      fetch("/manual_archive_lots.json").then((r) => r.ok ? r.json() : {}).catch(() => ({})),
-      fetch("/verification_lots.json").then((r) => r.ok ? r.json() : null).catch(() => null),
+      fetchData("/verification.json").then((r) => r.ok ? r.json() : null).catch(() => null),
+      fetchData("/verification_history.json").then((r) => r.ok ? r.json() : { history: [] }).catch(() => ({ history: [] })),
+      fetchData("/listings.json").then((r) => r.ok ? r.json() : []).catch(() => []),
+      fetchData("/auctions.json").then((r) => r.ok ? r.json() : []).catch(() => []),
+      fetchData("/auction_lots.json").then((r) => r.ok ? r.json() : {}).catch(() => ({})),
+      fetchData("/manual_archive_lots.json").then((r) => r.ok ? r.json() : {}).catch(() => ({})),
+      fetchData("/verification_lots.json").then((r) => r.ok ? r.json() : null).catch(() => null),
     ]).then(([v, h, l, a, lots, archive, vl]) => {
       if (cancelled) return;
       setVerification(v);
