@@ -1107,3 +1107,5 @@ within each section roughly last.
   "View all" parked it last; the strip now mirrors the live feed's `!i.backfilled` rule so the two agree.
 - **2026-12-30 — More watches on a phone.** One-row filter bar, and the pinned header slides away while
   scrolling down: the first watch starts ~100px higher and scrolling hides ~240px of controls.
+- **2026-12-30 — App data moved to Cloudflare R2 (#1052–#1054).** Scrapes upload `public/*.json` there and the app reads it (Vercel
+  copy as backup), so data-only commits stop redeploying ~146 MB about 16 times a day, which had filled Vercel's free 10 GB.

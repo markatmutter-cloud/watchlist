@@ -106,7 +106,10 @@ the branch you'll create — branch before editing, never edit `main`.
 
 Python scrapers (GitHub Actions, 3×/day) write per-source CSVs; `merge.py`
 enriches into `public/listings.json` + `state.json` (cross-run memory via
-stable URL-hash IDs). Frontend is React (CRA, inline styles): `App.js`
+stable URL-hash IDs). `publish_data.py` uploads `public/*.json` to Cloudflare R2, where
+the app reads it: always through `fetchData` (`src/dataFetch.js`), never a bare `fetch`,
+and list any new workflow that commits `public/` in `publish-data.yml`. Data-only
+commits don't deploy (`scripts/vercel_ignore.sh`). Frontend is React (CRA, inline styles): `App.js`
 orchestrates state + builds JSX; every page is `src/ui`'s `PageShell` +
 `PageFrame` around the content App builds (Home keeps its own masthead).
 Per-user data (watchlist, hidden,

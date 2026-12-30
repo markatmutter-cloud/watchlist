@@ -79,8 +79,9 @@ Plus:
   └───────────────────────────┼─────────────────────────────────┘
                               ▼
   ┌─────────────────────────────────────────────────────────────┐
-  │                Vercel (auto-deploy on push)                 │
-  │   React bundle + listings.json/auctions.json (static)       │
+  │  Cloudflare R2: public/*.json, uploaded after every scrape  │
+  │  Vercel: the site itself + a backup copy of the data        │
+  │  (deploys on code changes; data-only at most once a day)    │
   └─────────────────────────────────────────────────────────────┘
                               │
             ┌─────────────────┴────────────────┐
@@ -201,7 +202,8 @@ This means the pipeline is **self-healing**: if a single run misses listings (sc
 - **Frontend:** React (Create React App), inline styles plus one shared stylesheet, no UI libraries. `App.js` is the orchestrator (the largest file by far — owns state and JSX consts) and renders one page at a time, every page through `src/ui` (`PageShell` for the header, overlays and modals; `PageFrame` for sub-tabs · filter bar · content): `MagazineWatches` (Watches), `EditorialView`/`ReferenceBrowse` (Articles, Guides), `ListsPage`, `CatalogPage` (one auction sale, with its own title bar as the page header), a generic page for Watchbox / admin / the tools / share receivers / cross-tab search, and Home, which brings its own masthead (`MagazineHome` + `MagazineChrome`, the one place the app loads its three display faces). The shared pieces (pill, search field, sub-tabs, filter bar, chips, price range, buttons, dialogs, the heart and ⋯ on an image with their menu, the account menu, the phone filter sheet, the Lumé dot and chat) are classes in `src/ui/ui.css`, shown live at `?view=styleguide`. The browser tint is paper except over the catalog's green bar (`src/chromeTint.js`). The search / filter bar / phone sheet that Watches, a drilled-in list and the catalog share is `ListingsFilters.js`. Domain-state hooks live under `src/hooks/` (`useTrackModal`, `useFavSearchModal`, `useViewSettings`, `useFilters`, …); shared style tokens in `src/styles.js`. Pure helpers in `src/utils.js`.
 - **Image delivery + persistence:** Display images route through **wsrv.nl** (a free resize CDN) in `imgSrc()` — served at ~720px WebP so the page never pulls multi-MB dealer originals (Phillips/Monaco use their own CDN resize; hot-link-protected, Cloudflare-blocked (Bonhams), and tiny-source (Tropical Watch) hosts serve direct). Hearted/tracked items also get their image cached to **Vercel Blob** by `cache_watchlist_images.mjs` (daily, in the auctions workflow) at **thumbnail** size, so favorited cards survive a dealer deleting the original. Blob *storage* is cheap (~1 GB free); *transfer/egress* is the metered cost — never cache or serve full-res.
 - **Auth + per-user data:** [Supabase](https://supabase.com) — Postgres with row-level security, Google OAuth provider. Free tier; no backend code of my own.
-- **Hosting:** Vercel free tier, auto-deploy from `main`.
+- **Hosting:** Vercel free tier, auto-deploy from `main`. Commits that only change data are skipped (`scripts/vercel_ignore.sh`), except about once a day to refresh the backup copy.
+- **Data files:** Cloudflare R2 (bucket `watchlist-data`, free tier). `publish-data.yml` uploads `public/*.json` after each scrape; the app reads them through `src/dataFetch.js`, which falls back to the copy on Vercel.
 - **Static data:** JSON committed to the repo. At current scale (~1,800 listings, ~2 MB) keeping this in git is cheaper and simpler than running a database for it. Per-user data (which actually needs writes) lives in Supabase.
 
 ---
@@ -359,7 +361,7 @@ pytest
 
 **Actions** tab → **Scrape watch listings** → **Run workflow**.
 
-The pushed `state.json` / `auctions_state.json` will be updated on completion and Vercel redeploys automatically.
+The pushed `state.json` / `auctions_state.json` will be updated on completion, and the new data is uploaded to R2, where the app reads it. No deploy is needed.
 
 ---
 
