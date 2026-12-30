@@ -241,6 +241,11 @@ install/decision tails remaining.*
 - **Detail:** we scrape the ATG bidding platform (`auctions.watchesofknightsbridge.com/auctions`), which only creates a sale card once the catalogue publishes. Their marketing calendar (`watchesofknightsbridge.com/auctions/auction-calendar/`) already announces **5 December 2026** (Michelin House; consignment deadline 26 Oct, catalogue 10 Nov), so we show nothing upcoming for ~5 weeks longer than we need to. Parse the marketing calendar for date-only future sales with `has_catalog=False`.
 - **Second half:** they hold **two** sales a year (May/June + Nov/Dec), so the 30-day calendar content budget in `source_freshness.py` will page every inter-sale gap for ever. Give `calendar:watchesofknightsbridge` a ~180-day budget via `BUDGET_CHANGED_BY_SOURCE`, the same mechanism B-98 used. The scraper itself is healthy (25 cards parse).
 
+### B-108 — Single-day Phillips sales have no end date, so their lots sit undated at the top of Sold
+- **Reported** 2026-12-29 (found while filtering KYŌBAI) · **Severity** 2 · **Surface** Watches ▸ Sold · **Status** Open
+- **Detail** KYŌBAI (HK010826) came through with `auction_start` but `auction_end: null`. Its sold lots land in "Older sold" above "Today sold", and its unsold lots stay `active` forever because the ended-check needs an end date.
+- **Hypothesis** `_phillips_extract_lots` caller reads `auctionEndDateTime` only; fall back to the start date when it is null.
+
 ### B-99 — Watches of Lancashire dead since the day B-81 "fixed" it: relocating cannot beat a JS challenge
 - **Reported:** 2026-09-16 (freshness gate, 23d stale) · **Type:** Scrape defect · **Severity:** 2 · **Surface:** `watchesoflancashire_scraper.py`, `cf_clearance.py`, `scripts/bonhams_residential_scrape.sh` · **Status:** Fix written 2026-09-18 (browser escalation) — **unverified until the laptop agent runs it**.
 - **Confirmed by Mark 2026-09-16:** the dealer's site is up with **61 listings**. Our feed served the same **54 rows since 2026-08-24**, so the stock moved and we missed all of it.

@@ -115,7 +115,8 @@ def test_watch_only_filter_scope():
     assert a.needs_watch_only_filter("Sotheby's", "Important Watches") is False
     assert a.needs_watch_only_filter("Christie's", "Rare Watches including Watches for ELA") is False
     assert a.needs_watch_only_filter("Marteau & Co", "The Blueprint") is False
-    assert a.needs_watch_only_filter("Phillips", "Decade One") is False
+    assert a.needs_watch_only_filter("Phillips", "KYŌBAI: THE JAPAN EDIT") is True
+    assert a.needs_watch_only_filter("Phillips", "The New York Watch Auction: XV") is False
     # Unknown sale title: don't guess.
     assert a.needs_watch_only_filter("Christie's", "") is False
 
@@ -135,6 +136,22 @@ def test_watch_only_filter_keeps_watches_drops_the_rest():
     kept, dropped = a.drop_non_watch_lots(lots, "Christie's", "Luxury Evening Sale")
     assert dropped == 5
     assert len(kept) == 4
+
+
+def test_phillips_mixed_sale_keeps_only_its_watches():
+    lots = _lots(
+        "Yoshitomo Nara Dog",
+        "Mikimoto Keshi pearl, malachite and diamond necklace",
+        "Yayoi Kusama Pumpkin (R) (K. 152)",
+        "Mikimoto Diamond bracelet watch",
+        "Otsuka Lotec A “brand-new” and attractive stainless steel wristwatch with jumping hours",
+    )
+    kept, dropped = a.drop_non_watch_lots(lots, "Phillips", "KYŌBAI: THE JAPAN EDIT")
+    assert dropped == 3
+    assert len(kept) == 2
+    # Themed watch sale: name says nothing about watches, lot titles do.
+    themed = _lots("Patek Philippe A very fine and rare yellow gold wristwatch")
+    assert a.drop_non_watch_lots(themed, "Phillips", "Decade One") == (themed, 0)
 
 
 def test_non_watch_sales_are_blocklisted():
