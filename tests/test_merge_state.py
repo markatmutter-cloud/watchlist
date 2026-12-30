@@ -717,3 +717,24 @@ def test_pure_jewels_sales_stay_blocked():
     assert merge.is_excluded_catalog("Magnificent Jewels", "") is True
     assert merge.is_excluded_catalog("Fine Jewelry", "") is True
     assert merge.is_excluded_catalog("Noble & Private Collections", "") is True
+
+
+def test_retiring_a_dealer_drops_its_stock_and_keeps_its_real_sales(at_date):
+    """Without this, everything it had for sale would be recorded as sold."""
+    state = {
+        "forsale": {"lastSource": "Gone Co", "lastTitle": "Rolex 5513", "active": True, "lastSeen": "2026-04-01"},
+        "sold-listed": {"lastSource": "Gone Co", "lastTitle": "Rolex 1016", "active": True, "soldAt": "2026-03-01"},
+        "sold-gone": {"lastSource": "Gone Co", "lastTitle": "Heuer 2447", "active": False, "soldAt": "2026-02-01"},
+        "other": {"lastSource": "Still Here", "lastTitle": "Omega 2915", "active": True, "lastSeen": "2026-04-01"},
+    }
+    at_date("2026-04-02")
+    merge.retire_dealers(state, {"Gone Co"})
+    rows = {e["id"]: e for e in merge.update_state([], state)}
+    assert "forsale" not in rows and "forsale" not in state
+    assert rows["sold-listed"]["sold"] and rows["sold-listed"]["soldAt"] == "2026-03-01"
+    assert rows["sold-gone"]["soldAt"] == "2026-02-01"
+    assert rows["other"]["sold"] is False
+
+
+def test_no_retired_dealer_is_still_scraped():
+    assert not merge.RETIRED_DEALERS & {name for _p, name, _c in merge.LISTING_SOURCES}

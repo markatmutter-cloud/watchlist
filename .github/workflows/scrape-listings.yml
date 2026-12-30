@@ -27,9 +27,7 @@ jobs:
 
       - name: Install dependencies
         # -auctions.txt adds curl-cffi for Chrome-TLS impersonation, used by
-        # watchcenter_scraper.py (B-58: CI-only block on watchcenter.ch needed
-        # browser-fingerprinted TLS) and available to any future site that
-        # needs the same treatment.
+        # scrapers whose site blocks CI without a browser TLS fingerprint.
         run: pip install -r requirements.txt -r requirements-auctions.txt
 
       # Every scraper step uses `continue-on-error: true` so one failing
@@ -190,20 +188,6 @@ jobs:
         continue-on-error: true
         run: python watchurbia_scraper.py
 
-      - name: Run Maunder Watches scraper (WooCommerce Store API, offset pagination)
-        # UK dealer; Store API ignores `page` parameter so the scraper
-        # walks via `offset` instead. Long Chrome UAs return 403 from
-        # their bot-protection — short Mozilla/5.0 UA is fine.
-        continue-on-error: true
-        run: python maunderwatches_scraper.py
-
-      - name: Run Watch Center scraper (WooCommerce Store API, CHF)
-        # Swiss dealer (Mendrisio, Ticino). Standard WC Store API at
-        # /wp-json/wc/store/v1/products with page-based pagination.
-        # currency_minor_unit=0 (whole-franc display, no cents).
-        continue-on-error: true
-        run: python watchcenter_scraper.py
-
       - name: Run Watch Club scraper (TaffyDB JSON catalog)
         # UK dealer (Cardiff). Entire catalogue in a single 5MB JS file
         # at /upload/js/watches2018_bis.js wrapped as TAFFY([...]). No
@@ -340,8 +324,6 @@ jobs:
           [ -f vintagewatchcollective_listings.csv ] && mv vintagewatchcollective_listings.csv data/vintagewatchcollective.csv || echo "vintagewatchcollective missing"
           [ -f visionvintagewatches_listings.csv ] && mv visionvintagewatches_listings.csv data/visionvintagewatches.csv || echo "visionvintagewatches missing"
           [ -f watchurbia_listings.csv ]          && mv watchurbia_listings.csv          data/watchurbia.csv          || echo "watchurbia missing"
-          [ -f maunderwatches_listings.csv ]      && mv maunderwatches_listings.csv      data/maunderwatches.csv      || echo "maunderwatches missing"
-          [ -f watchcenter_listings.csv ]         && mv watchcenter_listings.csv         data/watchcenter.csv         || echo "watchcenter missing"
           [ -f watchclub_listings.csv ]           && mv watchclub_listings.csv           data/watchclub.csv           || echo "watchclub missing"
           [ -f vintagewatchshop_listings.csv ]    && mv vintagewatchshop_listings.csv    data/vintagewatchshop.csv    || echo "vintagewatchshop missing"
                     [ -f heuertime_listings.csv ]           && mv heuertime_listings.csv           data/heuertime.csv           || echo "heuertime missing"

@@ -73,8 +73,8 @@ def test_probe_target_resolves_the_api_fstring_not_just_the_homepage():
     Probing BASE instead would report a healthy front page while the
     data endpoint is the thing serving an interstitial.
     """
-    url = probe_target("maunderwatches")
-    assert url == "https://www.maunderwatches.co.uk/wp-json/wc/store/v1/products"
+    url = probe_target("lunaroyster")
+    assert url == "https://lunaroyster.com/wp-json/wc/store/v1/products"
 
 
 # The two REAL probe responses, captured from a CI runner 2026-09-08.
@@ -157,8 +157,14 @@ def test_429_is_ours():
     assert ours is True
 
 
-def test_triage_reports_each_source_with_a_verdict():
+def test_triage_reports_each_source_with_a_verdict(tmp_path):
     calls = []
+    # Maunder's scraper is gone (retired 2026-12-30); its real captcha is still
+    # the best example of "not ours", so give it a stand-in file.
+    for name, base in (("maunderwatches", "https://www.maunderwatches.co.uk"),
+                       ("watchesofknightsbridge", "https://watchesofknightsbridge.com")):
+        (tmp_path / f"{name}_scraper.py").write_text(
+            f'BASE = "{base}"\nAPI = f"{{BASE}}/wp-json/wc/store/v1/products"\n')
 
     def fake_fetch(url):
         calls.append(url)
@@ -166,7 +172,7 @@ def test_triage_reports_each_source_with_a_verdict():
             return 202, MAUNDER_BODY, "", MAUNDER_HEADERS
         return 200, WOK_BODY, "", WOK_HEADERS
 
-    out = triage(GATE_LOG, fake_fetch, WORKFLOW_SNIPPET, REPO)
+    out = triage(GATE_LOG, fake_fetch, WORKFLOW_SNIPPET, tmp_path)
     assert len(calls) == 2
     assert "maunderwatches" in out and "wok" in out
     assert "not ours" in out

@@ -444,6 +444,26 @@ def save_state(state):
         json.dump(state, f, separators=(',', ':'), sort_keys=True)
 
 
+# Dealers we stopped following. Just dropping one from LISTING_SOURCES would make
+# its whole stock "disappear", which update_state records as sold.
+RETIRED_DEALERS = {
+    'Maunder Watches',  # 2026-12-30: site behind a captcha since September
+    'Watch Center',     # 2026-12-30: site down since August
+}
+
+
+def retire_dealers(state, retired=RETIRED_DEALERS):
+    """Forget a retired dealer's for-sale listings; keep what it really sold."""
+    for sid, entry in list(state.items()):
+        if entry.get('lastSource') not in retired:
+            continue
+        if entry.get('active') and not entry.get('soldAt'):
+            del state[sid]
+        else:
+            entry['active'] = False
+            entry.pop('missCount', None)
+
+
 def split_live_sold(enriched):
     """Partition the enriched listings into (live, sold) by the `sold` flag.
     The frontend fetches live eager and sold lazy; concatenating the two
@@ -906,7 +926,6 @@ LISTING_SOURCES = [
     ('data/vintagewatchcollective.csv','Vintage Watch Collective','EUR'),
     ('data/visionvintagewatches.csv', 'Vision Vintage Watches', 'GBP'),
     ('data/watchurbia.csv',           'Watchurbia',            'EUR'),
-    ('data/maunderwatches.csv',       'Maunder Watches',       'GBP'),
     ('data/watchclub.csv',            'Watch Club',            'GBP'),
     ('data/vintagewatchshop.csv',     'Vintage Watch Shop',    'GBP'),
     ('data/watchesoflancashire.csv',  'Watches of Lancashire', 'GBP'),
@@ -915,7 +934,6 @@ LISTING_SOURCES = [
     ('data/lunaroyster.csv',          'Luna Royster',          'USD'),
     ('data/ssongwatches.csv',         'S.Song Watches',        'USD'),
     ('data/swisshours.csv',           'Swiss Hours',           'HKD'),
-    ('data/watchcenter.csv',          'Watch Center',          'CHF'),
     # Both Amsterdam dealers: Store API currency_code is EUR on every row.
     ('data/awco.csv',                 'Amsterdam Watch Company', 'EUR'),
     ('data/amsterdamvintagewatches.csv', 'Amsterdam Vintage Watches', 'EUR'),
@@ -939,6 +957,7 @@ def process_listings():
     sources = LISTING_SOURCES
 
     state = load_state()
+    retire_dealers(state)
     state_size_before = len(state)
 
     all_items = []
