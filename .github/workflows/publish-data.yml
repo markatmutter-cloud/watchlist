@@ -11,12 +11,17 @@ name: Publish data to R2
 on:
   workflow_run:
     workflows:
-      - "Scrape listings"
-      - "Scrape auctions"
+      - "Index editorial corpus topics"
+      - "Mine watch lexicon (phase 2)"
+      - "Reference intelligence pipeline"
       - "Scrape auction lots (frequent)"
+      - "Scrape auctions"
       - "Scrape eBay"
       - "Scrape editorial corpus"
-      - "Index editorial corpus topics"
+      - "Scrape listings (matrix, manual)"
+      - "Scrape listings"
+      - "Scrape single source (manual)"
+      - "Synthesise saved-watch nodes"
     types: [completed]
   push:
     branches: [main]
