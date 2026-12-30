@@ -1,5 +1,5 @@
 import React from "react";
-import { render, screen } from "@testing-library/react";
+import { render, screen, act } from "@testing-library/react";
 import { PageShell, HeaderSearch } from "./PageShell";
 
 // The page every src/ui tab sits in. The shell tests render MOCK content, so this is the
@@ -96,5 +96,40 @@ describe("PageShell", () => {
         </PageShell>);
       expect(container.querySelector("input[aria-label='Own']")).not.toBeNull();
     });
+  });
+});
+
+describe("the phone's pinned chrome tucks away on scroll", () => {
+  const to = (y) => act(() => { window.scrollY = y; window.dispatchEvent(new Event("scroll")); });
+  beforeEach(() => {
+    window.scrollTo = () => {};
+    window.scrollY = 0;
+    Object.defineProperty(document.documentElement, "scrollHeight", { configurable: true, value: 5000 });
+  });
+  const tucked = (c) => c.querySelector(".ui-page").classList.contains("ui-page--tucked");
+
+  it("hides scrolling down, comes back scrolling up, and always shows near the top", () => {
+    const { container } = render(<PageShell {...base} isMobile><p>body</p></PageShell>);
+    to(100); expect(tucked(container)).toBe(false);
+    to(400); expect(tucked(container)).toBe(true);
+    to(395); expect(tucked(container)).toBe(true);   // a wobble is not a scroll up
+    to(380); expect(tucked(container)).toBe(false);
+    to(600); expect(tucked(container)).toBe(true);
+    to(20); expect(tucked(container)).toBe(false);
+  });
+
+  it("stays put while the search is being typed in", () => {
+    const { container } = render(
+      <PageShell {...base} isMobile searchJSX={<input type="search" aria-label="s" />}><p>body</p></PageShell>);
+    screen.getByLabelText("s").focus();
+    to(400); expect(tucked(container)).toBe(false);
+  });
+
+  it("never applies on a desktop or under a page's own header", () => {
+    const d = render(<PageShell {...base}><p>body</p></PageShell>);
+    to(400); expect(tucked(d.container)).toBe(false);
+    d.unmount(); window.scrollY = 0;
+    const h = render(<PageShell {...base} isMobile header={<div>Sale</div>}><p>body</p></PageShell>);
+    to(400); expect(tucked(h.container)).toBe(false);
   });
 });

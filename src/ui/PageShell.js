@@ -42,6 +42,46 @@ export function HeaderSearch({ children }) {
   return ctx.slotEl ? createPortal(children, ctx.slotEl) : null;
 }
 
+// On a phone the pinned chrome gets out of the way: scroll down and the tabs, the search and the
+// filter bar slide up off the screen; scroll up a little and they are back (Mark, 2026-12-30: "in
+// portrait on some phones there is only room to view say 4 watches because of all the chrome").
+// Direction needs a few px of travel so a resting thumb does not flicker it. It never hides near
+// the top (the bars are still in normal flow there) or while a field in them has focus.
+const TUCK_AFTER = 160;
+const TUCK_DOWN = 24;
+const TUCK_UP = 12;
+
+export function useTuckedChrome(enabled, root) {
+  const [tucked, setTucked] = useState(false);
+  useEffect(() => {
+    if (!enabled) { setTucked(false); return undefined; }
+    const at = () => {
+      const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+      const y = window.scrollY || 0;
+      // iOS rubber-bands past both ends; clamped, a bounce is not a change of direction.
+      return Math.min(Math.max(0, y), max || y);
+    };
+    let turn = at();      // where the current direction started
+    let last = turn;
+    let down = false;
+    const onScroll = () => {
+      const y = at();
+      if (y !== last && (y > last) !== down) { down = y > last; turn = last; }
+      last = y;
+      const el = root.current;
+      const typing = !!(el && document.activeElement
+        && document.activeElement.closest(".ui-page-stick, .ui-filterzone")
+        && /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName));
+      if (y < TUCK_AFTER || typing) setTucked(false);
+      else if (down && y - turn > TUCK_DOWN) setTucked(true);
+      else if (!down && turn - y > TUCK_UP) setTucked(false);
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [enabled, root]);
+  return enabled && tucked;
+}
+
 export function PageShell({
   isMobile, baseStyle, tabs, authJSX, user, onHome, goToSaved, searchJSX,
   overlaysJSX, aboutModalOpen, setAboutModalOpen, signInPromptOpen, setSignInPromptOpen,
@@ -54,6 +94,7 @@ export function PageShell({
   const slotCtx = useMemo(() => ({ slotEl, setWanted }), [slotEl]);
   // The page's own search element wins (Watches, a list); otherwise the slot, if a child asked.
   const searchEl = searchJSX || (wanted ? <div className="ui-search-slot" ref={setSlotEl} /> : null);
+  const tucked = useTuckedChrome(!!isMobile && !header && !bare, root);
   // A window-scrolled page opens at the top. The shells scrolled an inner pane that
   // reset itself; the window keeps whatever offset the previous tab had.
   useEffect(() => { try { window.scrollTo(0, 0); } catch { /* jsdom */ } }, []);
@@ -76,7 +117,7 @@ export function PageShell({
   }, [header]);
   return (
     <div ref={root}
-         className={`ui-page${isMobile ? " ui-page--phone" : ""}${isMobile && searchEl && !header && !bare ? " ui-page--phone-search" : ""}`}
+         className={`ui-page${isMobile ? " ui-page--phone" : ""}${isMobile && searchEl && !header && !bare ? " ui-page--phone-search" : ""}${tucked ? " ui-page--tucked" : ""}`}
          style={baseStyle}>
       {bare ? null : header ? (
         <div ref={pinned} className="ui-page-stick">{header}</div>
