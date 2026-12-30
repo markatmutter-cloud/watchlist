@@ -268,15 +268,21 @@ def drop_jewellery_lots(lots, sale_title):
 # catches necklaces and rings; it lets bracelets, evening bags, cigarette
 # cases, loose stones, sculpture and cars straight through.
 #
-# So on these two houses, any sale whose title does NOT read as a pure watch
+# So on these houses, any sale whose title does NOT read as a pure watch
 # sale (no watch word, or a jewellery-and-watches mix) keeps only lots that
 # read as a watch. Their lot titles are formulaic ("… | A yellow gold
 # wristwatch", "ROLEX. A STAINLESS STEEL … WRISTWATCH"), so a watch word or a
 # reference number is reliable. Watch-titled sales are untouched, and the
-# specialist houses (Phillips, Antiquorum, Monaco Legend, Marteau) are exempt:
-# their sale names ("The Blueprint", "Materiality") never say "watch" and
-# their lot titles often don't either.
-WATCH_ONLY_FILTER_HOUSES = {"Christie's", "Sotheby's"}
+# specialist houses (Antiquorum, Monaco Legend, Marteau) are exempt: their
+# sale names ("The Blueprint") never say "watch" and their lot titles often
+# don't either.
+#
+# Phillips joined the list 2026-12-29: "KYŌBAI: The Japan Edit" (HK010826) put
+# 46 prints, ceramics and pearl lots into Sold alongside 6 watches. Phillips
+# also runs themed watch sales whose names don't say "watch" ("Decade One"),
+# but their lot titles always do ("... stainless steel wristwatch with ..."),
+# so those sales keep their watches.
+WATCH_ONLY_FILTER_HOUSES = {"Christie's", "Sotheby's", "Phillips"}
 _WATCH_ONLY_KEEP_RE = re.compile(
     r"\b(?:watch|watches|wristwatch|wristwatches|timepiece|timepieces"
     r"|chronograph|chronometer|montre|montres|armbanduhr|horolog"
@@ -293,8 +299,8 @@ def is_watch_lot_title(title):
 def needs_watch_only_filter(house, sale_title):
     """True iff this sale's lots should be cut down to watches only.
 
-    Applies to Christie's and Sotheby's sales whose title is not a pure
-    watch sale. An unknown (blank) title is left alone rather than guessed.
+    Applies to Christie's, Sotheby's and Phillips sales whose title is not a
+    pure watch sale. An unknown (blank) title is left alone rather than guessed.
     """
     if house not in WATCH_ONLY_FILTER_HOUSES:
         return False
@@ -2949,7 +2955,8 @@ def main():
         lots, n_jewellery = drop_jewellery_lots(lots, sale.get("title"))
         if n_jewellery:
             print(f"  {n_jewellery} jewellery lot(s) dropped (mixed sale)")
-        # Christie's / Sotheby's non-watch-titled sales keep watches only.
+        # Christie's / Sotheby's / Phillips non-watch-titled sales keep
+        # watches only.
         lots, n_nonwatch = drop_non_watch_lots(lots, house, sale.get("title"))
         if n_nonwatch:
             print(f"  {n_nonwatch} non-watch lot(s) dropped (watch-only filter)")
