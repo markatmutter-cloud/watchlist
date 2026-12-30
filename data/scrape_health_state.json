@@ -1,22 +1,10 @@
 {
-  "Chronoholic": {
-    "misses": 1,
-    "reason": "verify_sources ERROR: source absent from today's listings (was present yesterday)"
-  },
-  "amsterdamvintagewatches": {
-    "misses": 1,
-    "reason": "no CSV produced this run"
-  },
   "maunderwatches": {
-    "misses": 281,
+    "misses": 282,
     "reason": "no CSV produced this run"
   },
   "watchcenter": {
-    "misses": 400,
-    "reason": "no CSV produced this run"
-  },
-  "wok": {
-    "misses": 1,
+    "misses": 401,
     "reason": "no CSV produced this run"
   }
 }

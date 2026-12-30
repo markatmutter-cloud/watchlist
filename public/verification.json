@@ -1,27 +1,19 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T01:30:37+00:00",
-  "alerts": [
-    {
-      "source": "Chronoholic",
-      "level": "ERROR",
-      "today": 0,
-      "previous": 119,
-      "note": "source absent from today's listings (was present yesterday)"
-    }
-  ],
+  "updated_at": "2026-12-30T09:18:02+00:00",
+  "alerts": [],
   "counts": {
     "Wind Vintage": 139,
-    "Tropical Watch": 137,
+    "Tropical Watch": 138,
     "Menta Watches": 69,
     "Collectors Corner NY": 92,
     "Falco Watches": 5,
     "Pascal Karp": 103,
     "Tokant": 32,
     "Romain R\u00e9a": 237,
-    "Grey & Patina": 38,
+    "Grey & Patina": 37,
     "Oliver & Clarke": 94,
-    "Craft & Tailored": 86,
+    "Craft & Tailored": 77,
     "Watch Brothers London": 4,
     "Sierra Time Co": 35,
     "DB1983": 41,
@@ -35,14 +27,16 @@
     "Moonphase": 21,
     "Huntington Company": 96,
     "The Vintage Watch": 31,
-    "Vintage Watch Fam": 684,
-    "Shuck the Oyster": 32,
+    "Chronoholic": 4,
+    "Vintage Watch Fam": 680,
+    "Shuck the Oyster": 29,
     "Central Watch": 204,
     "Vintage Watch Collective": 49,
     "Vision Vintage Watches": 91,
     "Watchurbia": 2,
     "Maunder Watches": 73,
     "Watch Club": 49,
+    "Vintage Watch Shop": 40,
     "Watches of Lancashire": 53,
     "Heuertime": 25,
     "ClassicHeuer": 43,
@@ -54,9 +48,8 @@
     "Amsterdam Vintage Watches": 63,
     "Salt Vintage Watches": 52,
     "Tommy Zhao": 94,
-    "eBay": 39,
-    "Vintage Watch Shop": 40
+    "eBay": 39
   },
-  "total_listings": 4768,
-  "sources_tracked": 45
+  "total_listings": 4756,
+  "sources_tracked": 46
 }
