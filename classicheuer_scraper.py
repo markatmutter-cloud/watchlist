@@ -35,12 +35,13 @@ time on cron). Acceptable for a dealer this size; runs 3×/day.
 Run: python3 classicheuer_scraper.py
 Output: classicheuer_listings.csv
 """
-import csv
 import html as htmlmod
 import re
 import time
 
 import requests
+
+from scraper_lib import fetch_store_page, walk_pages, write_listings
 
 BASE = "https://www.classicheuer.de"
 API = f"{BASE}/wp-json/wc/store/v1/products"
@@ -129,40 +130,12 @@ def strip_html(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
-def fetch_page(page, per_page):
-    last_err = None
-    for attempt in range(3):
-        try:
-            r = SESSION.get(API, params={
-                "per_page": per_page,
-                "page": page,
-                "status": "publish",
-            }, timeout=30)
-            if r.status_code == 200:
-                return r.json()
-            last_err = f"HTTP {r.status_code}"
-        except requests.RequestException as e:
-            last_err = str(e)
-        time.sleep(2 ** attempt)
-    raise RuntimeError(f"page {page} failed after 3 attempts: {last_err}")
+def fetch_page(page):
+    return fetch_store_page(SESSION, API, {"per_page": 100, "page": page, "status": "publish"}, timeout=30)
 
 
 def get_all_listings():
-    all_items = []
-    page = 1
-    per_page = 100
-    while True:
-        print(f"Fetching page={page}...")
-        items = fetch_page(page, per_page)
-        if not items:
-            break
-        all_items.extend(items)
-        print(f"  Got {len(items)} items (total: {len(all_items)})")
-        if len(items) < per_page:
-            break
-        page += 1
-        time.sleep(0.5)
-    return all_items
+    return walk_pages(fetch_page, per_page=100)
 
 
 def english_url(api_permalink):
@@ -248,7 +221,7 @@ def parse_item(item, detail_html):
 
 def main():
     print("Fetching ClassicHeuer inventory (WooCommerce Store API)...")
-    raw = get_all_listings()
+    raw, complete = get_all_listings()
     print(f"\nTotal raw items: {len(raw)}")
 
     print(f"\nFetching detail pages for SOLD detection ({len(raw)} pages)...")
@@ -273,14 +246,12 @@ def main():
 
     # No price floor — keep POR rows. merge.py honours `priceOnRequest`.
     out_file = "classicheuer_listings.csv"
-    with open(out_file, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(
-            f,
-            fieldnames=["title", "brand", "price", "priceOnRequest", "url", "img",
-                        "description", "source", "sold"],
-        )
-        writer.writeheader()
-        writer.writerows(results)
+    if not write_listings(
+            out_file, results, prior="data/classicheuer.csv", complete=complete,
+            fields=["title", "brand", "price", "priceOnRequest", "url", "img",
+                    "description", "source", "sold"],
+            seen_urls={english_url(it.get("permalink", "")) for it in raw}):
+        return
 
     if results:
         priced = [r["price"] for r in results if r["price"] > 0]

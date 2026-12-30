@@ -14,11 +14,9 @@ Run: python3 lunaroyster_scraper.py
 Output: lunaroyster_listings.csv
 """
 import requests
-import csv
-import os
 import re
-import sys
-import time
+
+from scraper_lib import fetch_store_page, walk_pages, write_listings
 
 BASE = "https://lunaroyster.com"
 API = f"{BASE}/wp-json/wc/store/v1/products"
@@ -33,21 +31,9 @@ HEADERS = {
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 
-PRIOR_CSV_PATH = "data/lunaroyster.csv"
-# Partial-walk guard (B-79). LR's catalog runs ~19 pages at per_page=100
-# and the host intermittently 502s a single deep page under that load;
-# on 2026-08-28 page 19 failed three times and the RuntimeError threw
-# away the 18 pages already in hand, so no CSV was written at all and
-# the source paged the scrape-health gate three runs running.
-#
-# A dropped page is a truncation, not a failure — so treat it like every
-# other truncation in this repo (watchclub B-59, CLAUDE.md "Resilience"):
-# keep what we fetched, and only skip the CSV write when the result is
-# BOTH below half the prior run's count AND under the absolute floor.
-# Below that bar merge.py keeps prior state rather than false-flagging
-# the missing items as sold.
-MIN_HEALTHY_RATIO = 0.5
-ABSOLUTE_FLOOR = 25
+# LR's catalog runs ~19 pages and the host intermittently 502s a single deep
+# page under that load (B-79). walk_pages keeps the pages in hand and
+# write_listings carries the rest over from the prior run.
 
 # Brand detection. LR's catalog is heavy on independent + neo-vintage
 # (F.P. Journe, MB&F, etc.) so the list runs longer than a typical
@@ -86,54 +72,18 @@ def strip_html(text):
     return re.sub(r'\s+', ' ', text).strip()
 
 
-def fetch_page(page, per_page):
-    last_err = None
-    for attempt in range(3):
-        try:
-            r = SESSION.get(API, params={
-                'per_page': per_page,
-                'page': page,
-                'status': 'publish',
-            }, timeout=20)
-            if r.status_code == 200:
-                return r.json()
-            last_err = f"HTTP {r.status_code}"
-            time.sleep(2 ** attempt)
-        except requests.RequestException as e:
-            last_err = str(e)
-            time.sleep(2 ** attempt)
-    print(f"  ! page {page} failed after 3 attempts: {last_err}")
-    return None
+def fetch_page(page):
+    return fetch_store_page(SESSION, API, {'per_page': 100, 'page': page, 'status': 'publish'}, timeout=20)
 
 
 def get_all_listings():
-    all_items = []
-    page = 1
-    per_page = 100
+    # Warm the session with a homepage GET so Cloudflare hands us a __cf_bm
+    # cookie before the API. A failure is fine: every page has its own retry.
     try:
         SESSION.get(BASE + "/", timeout=20)
     except requests.RequestException:
         pass
-
-    while True:
-        print(f"Fetching page {page}...")
-        items = fetch_page(page, per_page)
-        if items is None:
-            # Transient upstream error mid-walk. Stop here and keep the
-            # pages already fetched — main()'s truncation guard decides
-            # whether the partial snapshot is healthy enough to write.
-            print(f"  stopping walk at page {page}; keeping {len(all_items)} items already fetched")
-            break
-        if not items:
-            break
-        all_items.extend(items)
-        print(f"  Got {len(items)} items (total so far: {len(all_items)})")
-        if len(items) < per_page:
-            break
-        page += 1
-        time.sleep(0.5)
-
-    return all_items
+    return walk_pages(fetch_page, per_page=100)
 
 
 def parse_item(item):
@@ -176,20 +126,9 @@ def parse_item(item):
     }
 
 
-def prior_count():
-    """Count rows in the previous-run CSV; 0 if unreadable / missing."""
-    if not os.path.exists(PRIOR_CSV_PATH):
-        return 0
-    try:
-        with open(PRIOR_CSV_PATH, encoding="utf-8") as f:
-            return sum(1 for _ in csv.DictReader(f))
-    except (OSError, csv.Error):
-        return 0
-
-
 def main():
     print("Fetching Luna Royster inventory (WooCommerce Store API)...")
-    raw = get_all_listings()
+    raw, complete = get_all_listings()
     print(f"\nTotal raw items: {len(raw)}")
 
     results = []
@@ -208,22 +147,11 @@ def main():
 
     print(f"\nSkipped: {skipped_sold} sold, {skipped_placeholder} placeholder/POR")
 
-    prev = prior_count()
-    if prev and len(results) < ABSOLUTE_FLOOR and len(results) < prev * MIN_HEALTHY_RATIO:
-        print(
-            f"\n⚠ Aborting write: {len(results)} active items is below "
-            f"{int(MIN_HEALTHY_RATIO * 100)}% of prior {prev} and under the "
-            f"{ABSOLUTE_FLOOR}-item floor. Snapshot likely truncated by a "
-            f"dropped page — keeping previous {PRIOR_CSV_PATH} so merge.py "
-            f"doesn't false-flag the missing items as sold."
-        )
-        sys.exit(0)
-
     output = 'lunaroyster_listings.csv'
-    with open(output, 'w', newline='', encoding='utf-8') as f:
-        writer = csv.DictWriter(f, fieldnames=['title','brand','price','url','img','description','source','sold'])
-        writer.writeheader()
-        writer.writerows(results)
+    if not write_listings(
+            output, results, prior="data/lunaroyster.csv", complete=complete,
+            seen_urls={it.get('permalink', '') for it in raw}):
+        return
 
     if results:
         prices = [r['price'] for r in results]

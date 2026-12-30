@@ -19,10 +19,8 @@ no longer suspicious, so the old short-UA 403 workaround is unneeded.
 Run: python3 maunderwatches_scraper.py
 Output: maunderwatches_listings.csv
 """
-import csv
 import re
 import sys
-import time
 
 try:
     from curl_cffi import requests as cc
@@ -30,6 +28,9 @@ except ImportError:
     sys.exit("curl-cffi not installed — `pip install -r requirements-auctions.txt`")
 
 IMPERSONATE = "chrome"
+
+from scraper_lib import fetch_store_page, walk_pages, write_listings
+
 BASE = "https://www.maunderwatches.co.uk"
 API = f"{BASE}/wp-json/wc/store/v1/products"
 HEADERS = {
@@ -74,46 +75,18 @@ def strip_html(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
-def fetch_chunk(offset, per_page):
-    """Maunder's Store API ignores the standard `page` parameter — every
-    `page=N` query returns the same first window. We have to use `offset`
-    for pagination. (Their inventory's small enough — ~146 items — that
-    we'd happily pull everything in one call, but per_page is capped
-    around 100, so we walk in two chunks.)"""
-    last_err = None
-    for attempt in range(3):
-        try:
-            r = SESSION.get(API, params={
-                "per_page": per_page,
-                "offset": offset,
-                "status": "publish",
-            }, timeout=30)
-            if r.status_code == 200:
-                return r.json()
-            last_err = f"HTTP {r.status_code}"
-            time.sleep(2 ** attempt)
-        except Exception as e:  # curl_cffi raises curl_cffi.requests.errors.RequestsError
-            last_err = str(e)
-            time.sleep(2 ** attempt)
-    raise RuntimeError(f"offset {offset} failed after 3 attempts: {last_err}")
+PER_PAGE = 100
+
+
+def fetch_page(page):
+    """Maunder's Store API ignores the standard `page` parameter (every
+    `page=N` returns the same first window), so this pages by `offset`."""
+    return fetch_store_page(SESSION, API, {
+        "per_page": PER_PAGE, "offset": (page - 1) * PER_PAGE, "status": "publish"}, timeout=30)
 
 
 def get_all_listings():
-    all_items = []
-    offset = 0
-    per_page = 100
-    while True:
-        print(f"Fetching offset={offset}...")
-        items = fetch_chunk(offset, per_page)
-        if not items:
-            break
-        all_items.extend(items)
-        print(f"  Got {len(items)} items (total: {len(all_items)})")
-        if len(items) < per_page:
-            break
-        offset += per_page
-        time.sleep(0.5)
-    return all_items
+    return walk_pages(fetch_page, per_page=PER_PAGE)
 
 
 def parse_item(item):
@@ -142,7 +115,7 @@ def parse_item(item):
 
 def main():
     print("Fetching Maunder Watches inventory (WooCommerce Store API)...")
-    raw = get_all_listings()
+    raw, complete = get_all_listings()
     print(f"\nTotal raw items: {len(raw)}")
 
     results = [parse_item(it) for it in raw]
@@ -152,13 +125,10 @@ def main():
         print(f"Skipped {skipped} items with no price")
 
     out_file = "maunderwatches_listings.csv"
-    with open(out_file, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(
-            f,
-            fieldnames=["title", "brand", "price", "url", "img", "description", "source", "sold"],
-        )
-        writer.writeheader()
-        writer.writerows(results)
+    if not write_listings(
+            out_file, results, prior="data/maunderwatches.csv", complete=complete,
+            seen_urls={it.get("permalink", "") for it in raw}):
+        return
 
     if results:
         prices = [r["price"] for r in results]

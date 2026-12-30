@@ -10,11 +10,11 @@ Same pattern as Menta and Grey & Patina.
 Run: python3 watchurbia_scraper.py
 Output: watchurbia_listings.csv
 """
-import csv
 import re
-import time
 
 import requests
+
+from scraper_lib import fetch_store_page, walk_pages, write_listings
 
 BASE = "https://watchurbia.com"
 API = f"{BASE}/wp-json/wc/store/v1/products"
@@ -67,49 +67,17 @@ def strip_html(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
-def fetch_page(page, per_page):
-    """Filter at the API level to the "Watches in Stock" category — that's
-    the slug behind Mark's source URL (/product-category/watches-in-stock/).
-    Without the filter the API returns ~138 products including the sold
-    archive; with it we get just the live inventory (~7 items right now).
-    Sold items still get tracked over time via merge.py's state — the
-    cross-run memory promotes them to the Archive view automatically when
-    they drop out of subsequent scrapes."""
-    last_err = None
-    for attempt in range(3):
-        try:
-            r = SESSION.get(API, params={
-                "per_page": per_page,
-                "page": page,
-                "status": "publish",
-                "category": "watches-in-stock",
-            }, timeout=20)
-            if r.status_code == 200:
-                return r.json()
-            last_err = f"HTTP {r.status_code}"
-            time.sleep(2 ** attempt)
-        except requests.RequestException as e:
-            last_err = str(e)
-            time.sleep(2 ** attempt)
-    raise RuntimeError(f"page {page} failed after 3 attempts: {last_err}")
+def fetch_page(page):
+    """Filter at the API level to "Watches in Stock", the slug behind Mark's
+    source URL (/product-category/watches-in-stock/). Without it the API also
+    returns the sold archive (~138 products against a handful live). Sold items
+    are still tracked by merge.py's state when they drop out of the scrape."""
+    return fetch_store_page(SESSION, API, {
+        "per_page": 100, "page": page, "status": "publish", "category": "watches-in-stock"}, timeout=20)
 
 
 def get_all_listings():
-    all_items = []
-    page = 1
-    per_page = 100
-    while True:
-        print(f"Fetching page {page}...")
-        items = fetch_page(page, per_page)
-        if not items:
-            break
-        all_items.extend(items)
-        print(f"  Got {len(items)} items (total: {len(all_items)})")
-        if len(items) < per_page:
-            break
-        page += 1
-        time.sleep(0.4)
-    return all_items
+    return walk_pages(fetch_page, per_page=100)
 
 
 def parse_item(item):
@@ -140,7 +108,7 @@ def parse_item(item):
 
 def main():
     print("Fetching Watchurbia inventory (WooCommerce Store API)...")
-    raw = get_all_listings()
+    raw, complete = get_all_listings()
     print(f"\nTotal raw items: {len(raw)}")
 
     results = [parse_item(it) for it in raw]
@@ -151,13 +119,10 @@ def main():
         print(f"Skipped {skipped} items with no price")
 
     out_file = "watchurbia_listings.csv"
-    with open(out_file, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(
-            f,
-            fieldnames=["title", "brand", "price", "url", "img", "description", "source", "sold"],
-        )
-        writer.writeheader()
-        writer.writerows(results)
+    if not write_listings(
+            out_file, results, prior="data/watchurbia.csv", complete=complete,
+            seen_urls={it.get("permalink", "") for it in raw}):
+        return
 
     if results:
         prices = [r["price"] for r in results]

@@ -296,7 +296,7 @@ install/decision tails remaining.*
 - **Fix:** one line — match the listings workflow's install step.
 
 ### B-83 — Watches of Knightsbridge: same all-or-nothing pagination as B-79
-- **Reported:** 2026-08-30 (found while chasing a fresh gate miss) · **Type:** Tech debt (latent scrape defect) · **Severity:** 3 · **Surface:** `watchesofknightsbridge_scraper.py` `get_all_listings` / `main` · **Status:** Open.
+- **Reported:** 2026-08-30 (found while chasing a fresh gate miss) · **Type:** Tech debt (latent scrape defect) · **Severity:** 3 · **Surface:** `watchesofknightsbridge_scraper.py` `get_all_listings` / `main` · **Status:** ✅ Fixed 2026-12-30 — shared `walk_pages` / `write_listings`, all ten WooCommerce dealers.
 - **Detail:** The page loop calls `r.raise_for_status()` inline, so one bad page raises and discards every page already fetched — the exact shape B-79 fixed in Luna Royster. There is also no truncation guard before the write, so a partial catalog can be written whole. `wok` sits at **1 consecutive miss** as of run 402 (2026-08-30 17:51 UTC), below the paging threshold; it also flapped at 1 miss during the B-79 investigation with an HTTP 202 interstitial, so this is a recurring intermittent, not a one-off.
 - **Fix:** port the B-79 shape — `fetch_page` returns `None`, the walk stops and keeps what it has, and `main()` gates the write on the standard guard (<50% of prior AND <25 absolute).
 - **Note:** the site went behind Cloudflare TLS/JA3 fingerprinting in 2026-08 and was fixed with `impersonate="chrome"` on the **floating** alias (`chrome124` was 403 in the same probe). If the streak reaches 3 and the block is the cause rather than a flap, the answer is the residential host (B-25/B-72/B-81), not a new impersonation guess.

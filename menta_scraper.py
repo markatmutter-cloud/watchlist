@@ -7,10 +7,9 @@ Output: menta_listings.csv
 """
 
 import requests
-import json
-import csv
 import re
-import time
+
+from scraper_lib import fetch_store_page, walk_pages, write_listings
 
 BASE = "https://mentawatches.com"
 API = f"{BASE}/wp-json/wc/store/v1/products"
@@ -36,34 +35,12 @@ def strip_html(text):
     text = re.sub(r'&#[0-9]+;', '', text)
     return re.sub(r'\s+', ' ', text).strip()
 
+def fetch_page(page):
+    return fetch_store_page(requests, API, {'per_page': 100, 'page': page, 'status': 'publish'}, headers=HEADERS, timeout=20)
+
+
 def get_all_listings():
-    all_items = []
-    page = 1
-    per_page = 100
-
-    while True:
-        print(f"Fetching page {page}...")
-        r = requests.get(API, headers=HEADERS, params={
-            'per_page': per_page,
-            'page': page,
-            'status': 'publish'
-        }, timeout=20)
-        r.raise_for_status()
-        items = r.json()
-
-        if not items:
-            break
-
-        all_items.extend(items)
-        print(f"  Got {len(items)} items (total so far: {len(all_items)})")
-
-        if len(items) < per_page:
-            break
-
-        page += 1
-        time.sleep(0.5)
-
-    return all_items
+    return walk_pages(fetch_page, per_page=100)
 
 def parse_item(item):
     title = item.get('name', '')
@@ -114,7 +91,7 @@ def parse_item(item):
 
 def main():
     print("Fetching Menta Watches inventory...")
-    raw = get_all_listings()
+    raw, complete = get_all_listings()
     print(f"\nTotal raw items: {len(raw)}")
 
     results = []
@@ -137,10 +114,10 @@ def main():
 
     # Save CSV
     output = 'menta_listings.csv'
-    with open(output, 'w', newline='', encoding='utf-8') as f:
-        writer = csv.DictWriter(f, fieldnames=['title','brand','price','url','img','description','source','sold'])
-        writer.writeheader()
-        writer.writerows(results)
+    if not write_listings(
+            output, results, prior="data/menta.csv", complete=complete,
+            seen_urls={it.get('permalink', '') for it in raw}):
+        return
 
     prices = [r['price'] for r in results]
     print(f"\n✓ Saved {len(results)} listings to {output}")

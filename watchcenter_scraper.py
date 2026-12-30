@@ -25,10 +25,8 @@ Run: python3 watchcenter_scraper.py
 Requires: pip install -r requirements-auctions.txt   (curl-cffi)
 Output: watchcenter_listings.csv
 """
-import csv
 import re
 import sys
-import time
 from html import unescape
 
 try:
@@ -37,6 +35,9 @@ except ImportError:
     sys.exit("curl-cffi not installed — `pip install -r requirements-auctions.txt`")
 
 IMPERSONATE = "chrome"
+
+from scraper_lib import fetch_store_page, walk_pages, write_listings
+
 BASE = "https://watchcenter.ch"
 API = f"{BASE}/wp-json/wc/store/v1/products"
 HEADERS = {
@@ -84,40 +85,12 @@ def strip_html(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
-def fetch_chunk(page, per_page):
-    last_err = None
-    for attempt in range(3):
-        try:
-            r = SESSION.get(API, params={
-                "per_page": per_page,
-                "page": page,
-            }, timeout=30)
-            if r.status_code == 200:
-                return r.json()
-            last_err = f"HTTP {r.status_code}"
-            time.sleep(2 ** attempt)
-        except Exception as e:  # curl_cffi raises curl_cffi.requests.errors.RequestsError
-            last_err = str(e)
-            time.sleep(2 ** attempt)
-    raise RuntimeError(f"page {page} failed after 3 attempts: {last_err}")
+def fetch_page(page):
+    return fetch_store_page(SESSION, API, {"per_page": 50, "page": page}, timeout=30)
 
 
 def get_all_listings():
-    all_items = []
-    page = 1
-    per_page = 50
-    while True:
-        print(f"Fetching page {page}...")
-        items = fetch_chunk(page, per_page)
-        if not items:
-            break
-        all_items.extend(items)
-        print(f"  Got {len(items)} items (total: {len(all_items)})")
-        if len(items) < per_page:
-            break
-        page += 1
-        time.sleep(0.5)
-    return all_items
+    return walk_pages(fetch_page, per_page=50)
 
 
 def parse_item(item):
@@ -148,7 +121,7 @@ def parse_item(item):
 
 def main():
     print("Fetching Watch Center inventory (WooCommerce Store API)...")
-    raw = get_all_listings()
+    raw, complete = get_all_listings()
     print(f"\nTotal raw items: {len(raw)}")
 
     results = [parse_item(it) for it in raw]
@@ -158,13 +131,10 @@ def main():
         print(f"Skipped {skipped} items with no price")
 
     out_file = "watchcenter_listings.csv"
-    with open(out_file, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(
-            f,
-            fieldnames=["title", "brand", "price", "url", "img", "description", "source", "sold"],
-        )
-        writer.writeheader()
-        writer.writerows(results)
+    if not write_listings(
+            out_file, results, prior="data/watchcenter.csv", complete=complete,
+            seen_urls={it.get("permalink", "") for it in raw}):
+        return
 
     if results:
         prices = [r["price"] for r in results]

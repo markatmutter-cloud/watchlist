@@ -25,17 +25,13 @@ fills it consistently), falling back to a title match.
 Run: python3 awco_scraper.py
 Output: awco_listings.csv
 """
-import csv
 import html
-import os
 import re
-import sys
-import time
 from collections import Counter
 
 import requests
 
-from scraper_lib import fetch_json_with_retry
+from scraper_lib import fetch_store_page, walk_pages, write_listings
 
 BASE = "https://awco.nl"
 API = f"{BASE}/wp-json/wc/store/v1/products"
@@ -56,8 +52,6 @@ PRIOR_CSV_PATH = "data/awco.csv"
 # Truncation guard (CLAUDE.md "Resilience"): skip the write only when the
 # result is BOTH under half the prior run AND under the absolute floor,
 # so merge.py keeps prior state instead of false-flagging items as sold.
-MIN_HEALTHY_RATIO = 0.5
-ABSOLUTE_FLOOR = 25
 
 BRANDS = [
     "Rolex", "Omega", "Patek Philippe", "Tudor", "Breitling", "IWC",
@@ -97,38 +91,19 @@ def strip_html(text):
 
 
 def get_category(category):
-    items = []
-    page = 1
-    per_page = 100
-    while True:
-        print(f"Fetching {category} page {page}...")
-        try:
-            batch = fetch_json_with_retry(API, params={
-                "per_page": per_page,
-                "page": page,
-                "category": category,
-            }, headers=HEADERS, timeout=30)
-        except requests.RequestException as e:
-            # A dropped page is a truncation, not a failure: keep what we
-            # have and let main()'s guard decide whether it's healthy.
-            print(f"  ! page {page} failed ({e}); keeping {len(items)} items already fetched")
-            break
-        if not batch:
-            break
-        items.extend(batch)
-        print(f"  Got {len(batch)} items (total so far: {len(items)})")
-        if len(batch) < per_page:
-            break
-        page += 1
-        time.sleep(0.5)
-    return items
+    print(f"Category: {category}")
+    return walk_pages(lambda page: fetch_store_page(
+        requests, API, {"per_page": 100, "page": page, "category": category},
+        headers=HEADERS, timeout=30))
 
 
 def get_all_listings():
-    items = []
+    items, complete = [], True
     for category in CATEGORIES:
-        items.extend(get_category(category))
-    return items
+        batch, whole = get_category(category)
+        items.extend(batch)
+        complete = complete and whole
+    return items, complete
 
 
 def parse_item(item):
@@ -153,19 +128,9 @@ def parse_item(item):
     }
 
 
-def prior_count():
-    if not os.path.exists(PRIOR_CSV_PATH):
-        return 0
-    try:
-        with open(PRIOR_CSV_PATH, encoding="utf-8") as f:
-            return sum(1 for _ in csv.DictReader(f))
-    except (OSError, csv.Error):
-        return 0
-
-
 def main():
     print(f"Fetching {SOURCE} inventory (WooCommerce Store API, categories={', '.join(CATEGORIES)})...")
-    raw = get_all_listings()
+    raw, complete = get_all_listings()
     print(f"\nTotal raw items: {len(raw)}")
 
     results = []
@@ -192,22 +157,10 @@ def main():
     if skipped:
         print("Skipped: " + ", ".join(f"{n} {k}" for k, n in skipped.items()))
 
-    if not results:
-        # CLAUDE.md: a scrape that parsed nothing must exit non-zero.
-        print("✗ No live listings parsed — failing so the health gate sees it.")
-        sys.exit(1)
-
-    prev = prior_count()
-    if prev and len(results) < ABSOLUTE_FLOOR and len(results) < prev * MIN_HEALTHY_RATIO:
-        print(f"\n⚠ Aborting write: {len(results)} items is below half of prior "
-              f"{prev} and under {ABSOLUTE_FLOOR}. Keeping {PRIOR_CSV_PATH}.")
-        sys.exit(0)
-
-    with open(OUTPUT, "w", newline="", encoding="utf-8") as f:
-        writer = csv.DictWriter(
-            f, fieldnames=["title", "brand", "price", "url", "img", "description", "source", "sold"])
-        writer.writeheader()
-        writer.writerows(results)
+    if not write_listings(
+            OUTPUT, results, prior=PRIOR_CSV_PATH, complete=complete,
+            seen_urls={it.get("permalink", "") for it in raw}):
+        return
 
     prices = [r["price"] for r in results]
     print(f"\n✓ Saved {len(results)} listings to {OUTPUT} (EUR)")
