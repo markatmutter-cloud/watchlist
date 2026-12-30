@@ -1,15 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-12-16",
-      "counts": {
-        "Antiquorum": 140,
-        "Christie's": 638,
-        "Phillips": 12,
-        "Sotheby's": 296
-      }
-    },
-    {
       "date": "2026-12-17",
       "counts": {
         "Antiquorum": 140,
@@ -123,6 +114,14 @@
         "Antiquorum": 69,
         "Christie's": 639,
         "Phillips": 12,
+        "Sotheby's": 296
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "counts": {
+        "Antiquorum": 69,
+        "Christie's": 639,
         "Sotheby's": 296
       }
     }
