@@ -60,8 +60,6 @@ jobs:
           - { scraper: vintagewatchcollective }
           - { scraper: visionvintagewatches }
           - { scraper: watchurbia }
-          - { scraper: maunderwatches }
-          - { scraper: watchcenter }
           - { scraper: watchclub }
           - { scraper: vintagewatchshop }
           - { scraper: watchesoflancashire }

@@ -143,7 +143,6 @@ All scrapers hit each dealer's existing public endpoint — no credential-protec
 | European Watch | Next.js (RSC) | Inline `__next_f.push` chunks, regex-extracted product objects; **pre-2000 filter** via `Circa. YYYY` in model | USD |
 | Vintage Watch Collective | Wix | `productsWithMetaData.list[]` JSON embedded in HTML (same as Chronoholic) | EUR |
 | Watchurbia | WooCommerce | Store API; filtered to `category=watches-in-stock` so the sold archive doesn't surface | EUR |
-| Maunder Watches | WooCommerce | Store API; uses `offset` (not `page`) since their build ignores `page` | GBP |
 | Watch Club | Custom (TaffyDB) | Single 5MB JS catalog at `/upload/js/watches2018_bis.js` wrapped as `TAFFY([…])`; status="1" filter for active items | GBP |
 | Vintage Watch Shop | WordPress (custom CPT) | `/watches-accessories/` index walk + per-item detail page for "Our price: £NNNN" | GBP |
 | Watches of Lancashire | WooCommerce | Store API; `category=watches`; images proxied via `/api/img` (Cloudflare hot-link protection) | GBP |

@@ -293,6 +293,8 @@ within each section roughly last.
   categories (gifts dropped) and checks stock in code because its `stock_status` filter double-counts.
 - **2026-12-30 — One page walk for the ten WooCommerce dealers.** A page that fails late no longer loses
   the run (B-83), and watches on an unread page carry over instead of reading as sold.
+- **2026-12-30 — Maunder Watches and Watch Center retired.** Both had been unreachable for months; 334 stale for-sale
+  listings dropped, 252 sold ones kept. `RETIRED_DEALERS` in `merge.py` stops a retired dealer's stock reading as sold.
 
 ## Epic 2 — Auction houses
 
