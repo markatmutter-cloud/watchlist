@@ -445,7 +445,7 @@ Serves **job #6**. The reflective layer over "watches I own / have owned / am
 thinking about" — where Watchlist becomes a thinking-tool, not just a browsing
 tool.
 
-- **Watch Challenges** — constrained hypothetical collections. Shipped. Open:
+- **Watch Challenges (RETIRED 2026-12-30, Mark)** — constrained hypothetical collections. Shipped. Open:
   should completed challenges be editable (v1 says no, for share-stability)?
   "Save someone's complete-share back" as a child challenge (`parent_challenge_id`
   exists; the receive-side UI doesn't).
@@ -755,16 +755,19 @@ saved things*. Restructure:
 
 ## Epic 10: Lumé — the AI spine
 
+> **RETIRED 2026-12-30 (Mark).** The chat and its endpoint are removed; the notes below are
+> history, not pending work.
+
 The AI concierge of OUR corpus (grounded, cite-or-don't), not a general watch
 oracle. **All AI work lives here as ONE list** — recommender included (it's
 pillar 5; Epic 7 holds the recommender *substrate/strategy*, this epic the
 *conversational surface*). 2026-06-03 (Mark): the separate build doc
 `docs/LUME_ROADMAP.md` is **retired and folded in below** — splitting the AI
 direction out is what made this roadmap go stale. Companions that remain:
-[LUME_UX_PRINCIPLES.md](docs/LUME_UX_PRINCIPLES.md) (the design bible) ·
-[LUME_TONE_GUIDANCE.md](docs/LUME_TONE_GUIDANCE.md) (tone + behaviour + recommendation rules) ·
+[LUME_UX_PRINCIPLES.md](docs/retired/LUME_UX_PRINCIPLES.md) (the design bible) ·
+[LUME_TONE_GUIDANCE.md](docs/retired/LUME_TONE_GUIDANCE.md) (tone + behaviour + recommendation rules) ·
 [RECOMMENDER_STRATEGY.md](docs/RECOMMENDER_STRATEGY.md) (Epic 7 detail) ·
-[LUME_CONFIG_REQUESTS.md](docs/LUME_CONFIG_REQUESTS.md) (prompt-tune intake) ·
+[LUME_CONFIG_REQUESTS.md](docs/retired/LUME_CONFIG_REQUESTS.md) (prompt-tune intake) ·
 [REFERENCE_INTELLIGENCE.md](docs/REFERENCE_INTELLIGENCE.md) (the corpus).
 
 **North star:** get a collector into the rabbit hole they want, and help them
@@ -835,7 +838,7 @@ dashboard + chat rail, so it was reshaped into ONE `START HERE` lead with **visi
 with **grounded reason chips** + **demoted counts** → a **contextual session-guide rail** ("Ask Lumé
 about this view", no greeting repeat). **End-state placement:** a full-screen, full-bleed takeover
 summoned from the bottom-left launcher (supersedes the "default landing tab" idea). Design bible:
-**docs/LUME_LANDING_DESIGN.md**. *Queued:* search over **articles + reference guides** ·
+**docs/retired/LUME_LANDING_DESIGN.md**. *Queued:* search over **articles + reference guides** ·
 conversational **dossier/compare** panels · new-data journeys (**saved-search deltas**, curated
 **auctions-of-note**) · durable usage profile (pillar 4) → LLM-personalised opener. *Diagnosed
 chat-quality levers (deferred):* prompt trim + chat-renders-cards-not-link-lists; weak feel is

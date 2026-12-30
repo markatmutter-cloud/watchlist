@@ -1,6 +1,6 @@
 // Which "shared with you" surface the URL asks for, read synchronously.
 //
-// The receivers (ShareReceiver, ListReceiver, ChallengeReceiver,
+// The receivers (ShareReceiver, ListReceiver,
 // CatalogReceiver) detect their intent in an effect and only then flip App's
 // one-bit `*ShareActive` flags. But App only MOUNTS the receivers inside the
 // generic page, which it shows only once a flag is already on. On a cold load
@@ -14,9 +14,6 @@ export function receiveIntentFromUrl(search) {
   return {
     share: shared && !!p.get("listing"),
     list: shared && !!p.get("list"),
-    challenge: (p.get("newchallenge") === "1"
-      && parseInt(p.get("n") || "0", 10) > 0 && parseInt(p.get("b") || "0", 10) > 0)
-      || (shared && !!p.get("challenge")),
     catalog: shared && !!p.get("catalog"),
   };
 }

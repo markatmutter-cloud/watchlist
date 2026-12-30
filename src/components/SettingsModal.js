@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from "react";
 import { Modal, ModalLabel, SubTabs, Button } from "../ui";
-import { LumeMemorySettings } from "./LumeMemorySettings";
 
 // Settings — cross-device user preferences (currency) plus per-device
 // display chrome (theme, column count) and the About entry. Theme +
@@ -106,8 +105,6 @@ export function SettingsModal({
             </div>
           </>
         )}
-
-        <LumeMemorySettings />
 
         <div style={{ marginTop: 20 }}>
           <Button block small onClick={() => { onClose(); setAboutModalOpen(true); }}>About Watchlist</Button>

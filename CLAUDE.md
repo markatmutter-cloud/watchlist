@@ -10,7 +10,7 @@ shipped (SHIPPED).
 |---|---|---|
 | **CLAUDE.md** | Working conventions / rules | Every session start |
 | **README.md** | What it is + architecture + data model + stack + folder layout | Onboarding; architecture questions |
-| **ROADMAP.md** | Direction: north star, jobs, epics 0–10 (incl. **Lumé/AI = Epic 10**), feature-threads, NOW/NEXT/LATER, explicitly-NOT | Every session start (NOW/NEXT) + scoping |
+| **ROADMAP.md** | Direction: north star, jobs, epics 0–10, feature-threads, NOW/NEXT/LATER, explicitly-NOT | Every session start (NOW/NEXT) + scoping |
 | **SHIPPED.md** | The changelog (two-line entries by epic) | "When/what shipped?" |
 | **BUGS.md** | Defect + tech-debt backlog (enriched, ID'd); feature-threads route to ROADMAP | Every session start; on any `Bug:` |
 | **docs/audits/** | Cold audit reports (dated) + routing index | After an audit; tracking findings |
@@ -307,10 +307,10 @@ UI labels diverge from internals on purpose — don't "fix" casually.
   fails if a tab is re-added). Internal keys stay `listings` · `references` and
   `?tab=…` URLs are unchanged; Articles/Reference Guides are two top pills over
   the same internal `references` container (sub `editorial` / `references`).
-  Lists + Tools (Size compare · Challenges) live in the account ("M") menu;
+  Lists + Tools (Size compare) live in the account ("M") menu;
   Links parked.
 - **DB `collections` ↔ UI "Lists"** (the account-menu entry) — `collections`
-  is the umbrella for Lists, Wishlist, Owned, Sold, Challenges, shared inbox.
+  is the umbrella for Lists, Wishlist, Owned, Sold, shared inbox (old `type='challenge'` rows stay in the DB, hidden).
 - **Internal `watchlist` tab = the Lists page (Lists · Searches)** — hook
   `useWatchlist`, table `watchlist_items`; no top tab; the account menu's Lists
   opens it. `?sub=` is always written, because a bare `?tab=saved` (and the old
@@ -349,15 +349,13 @@ Two suites, CI on every push + PR:
   in them.** Editing a render path you can't run locally → give that component a
   direct render test (pattern: `CardShell.test.jsx`); a Vercel build compiles but
   never executes, so a ReferenceError ships green without one.
-- **Test the real path, not the plumbing (Lumé/AI especially).** A green unit
+- **Test the real path, not the plumbing.** A green unit
   test on the data layer, or a render test that MOCKS the dependency under test,
   proves nothing about user-facing behaviour — both shipped broken Lumé this way
   (find_missed unit-green but the conversation was bad; the in-app resolver's
   render test mocked the resolver while the real one hashed URLs wrong and sent
   every link to the dealer). For a conversation feature, RUN the real multi-turn
-  conversation (subagents on the real prompt + real tool data, or
-  `tools/lume_probe.py` via the API) and read the answers; for a resolver, test
-  the real lookup. Don't mock the thing you're verifying.
+  conversation and read the answers; for a resolver, test the real lookup. Don't mock the thing you're verifying.
 
 ## Things to never do
 
@@ -375,6 +373,8 @@ Cross-file / process rules (single-site rules live as comments in their files):
   tri-state pill + blend sort, the EndingSoon strip, the Status segment, the
   colored identity band, the top-level Share tab, the `_isTrackedLot` heart
   guard, the Home bottom bleed band (Watchbox/guides callout).
+- **Don't rebuild Lumé (the AI chat) or Watch Challenges** (removed 2026-12-30, Mark):
+  no chat endpoint, no `ANTHROPIC_API_KEY` in Vercel. Design notes: `docs/retired/`.
 - **Don't rebuild the retired reaction/screening/auction-catalog systems**
   (removed 2026-05-26, table dropped): the `collection_item_reactions` substrate
   (emoji reactions, To-review/Loved/Liked/Passed buckets, per-card 👍/❌ rating,

@@ -275,10 +275,8 @@ watchlist/
 │       ├─ MagazineChrome.js      # the landing chrome: masthead, tabs, search, account row
 │       ├─ MagazineWatches.js     # the Watches tab, built from src/ui (no styles of its own)
 │       ├─ SiteFooter.js          # the site footer (About / Privacy / Terms)
-│       ├─ WatchlistTab.js         # Watchlists tab body (Lists / Searches / Challenges sub-tabs)
-│       ├─ CollectionsTab.js       # Lists / Wishlist / My collection / Challenges drill-in surface
-│       ├─ ChallengesView.js       # Challenges list view + drill-in to ChallengeFlow
-│       ├─ ChallengeFlow.js        # Watch Challenges multi-stage flow (Set / Pick / Share)
+│       ├─ WatchlistTab.js         # Watchlists tab body (Lists / Searches sub-tabs)
+│       ├─ CollectionsTab.js       # Lists / Wishlist / My collection drill-in surface
 │       ├─ ReferencesTab.js        # Collecting tab landing — print-to-scale + curated links
 │       ├─ AdminTab.js             # ?tab=admin dashboard (gated by REACT_APP_ADMIN_EMAILS)
 │       ├─ AuctionCalendar.js      # month-banded auction calendar (View / Add / Review per row)
@@ -296,7 +294,6 @@ watchlist/
 │       ├─ ManageListSheet.js      # collaborator + member-roster panel for shared lists
 │       ├─ ShareReceiver.js        # hook-isolated mount for single-listing share-receive
 │       ├─ ListReceiver.js         #   shared-list receive flow
-│       ├─ ChallengeReceiver.js    #   shared-challenge receive flow
 │       ├─ ListingPickerModal.js   # picker for adding listings to a collection
 │       ├─ CollectionPickerModal.js # picker for adding a listing to a collection
 │       ├─ CollectionEditModal.js  # create + rename collections

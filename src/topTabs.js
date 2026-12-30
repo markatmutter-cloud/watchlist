@@ -8,7 +8,7 @@
 // Collecting container (`tab="references"`) now hosts TWO top pills —
 // Articles (sub "editorial") and Reference Guides (sub "references") — so a
 // pill's active state keys off (tab, referencesSubTab), not tab alone. The
-// tools family (size / links / challenges, launched from the account menu)
+// tools family (size / links, launched from the account menu)
 // highlights neither pill. URL keys (?tab=learn&sub=…) are untouched; old
 // deep links resolve exactly as before.
 export const TOP_TABS = [
