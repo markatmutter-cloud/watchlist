@@ -17,11 +17,11 @@ confirmed plain requests 403s while `impersonate="chrome"` returns 200
 with full data from the same runner. Use the floating "chrome" alias,
 not a pinned one — "chrome124" was 403 in the same probe.
 """
-import csv
 import re
-import time
 
 from curl_cffi import requests as cf_requests
+
+from scraper_lib import fetch_store_page, walk_pages, write_listings
 
 BASE = "https://watchesofknightsbridge.com"
 API = f"{BASE}/wp-json/wc/store/v1/products"
@@ -52,28 +52,15 @@ def strip_html(text):
     return re.sub(r'\s+', ' ', text).strip()
 
 
+def fetch_page(page):
+    """50 a page, not 100: a single product takes this origin about a second,
+    and at 100 it plausibly outran Cloudflare's timeout and came back as an
+    HTML page with a 2xx (B-97)."""
+    return fetch_store_page(cf_requests, API, {'per_page': 50, 'page': page, 'status': 'publish'}, headers=HEADERS, timeout=60, impersonate="chrome")
+
+
 def get_all_listings():
-    all_items = []
-    page = 1
-    per_page = 100
-    while True:
-        print(f"Fetching page {page}...")
-        r = cf_requests.get(API, headers=HEADERS, params={
-            'per_page': per_page,
-            'page': page,
-            'status': 'publish',
-        }, timeout=60, impersonate="chrome")
-        r.raise_for_status()
-        items = r.json()
-        if not items:
-            break
-        all_items.extend(items)
-        print(f"  Got {len(items)} items (total so far: {len(all_items)})")
-        if len(items) < per_page:
-            break
-        page += 1
-        time.sleep(0.5)
-    return all_items
+    return walk_pages(fetch_page, per_page=50)
 
 
 def parse_item(item):
@@ -129,7 +116,7 @@ def parse_item(item):
 
 def main():
     print("Fetching Watches of Knightsbridge inventory (WooCommerce)...")
-    raw = get_all_listings()
+    raw, complete = get_all_listings()
     print(f"\nTotal raw items: {len(raw)}")
 
     results = []
@@ -145,10 +132,10 @@ def main():
     print(f"\nSkipped: {skipped_sold} sold, {skipped_no_price} no price")
 
     output = 'watchesofknightsbridge_listings.csv'
-    with open(output, 'w', newline='', encoding='utf-8') as f:
-        writer = csv.DictWriter(f, fieldnames=['title','brand','price','url','img','description','source','sold'])
-        writer.writeheader()
-        writer.writerows(results)
+    if not write_listings(
+            output, results, prior="data/watchesofknightsbridge.csv", complete=complete,
+            seen_urls={it.get('permalink', '') for it in raw}):
+        return
 
     if results:
         prices = [r['price'] for r in results]

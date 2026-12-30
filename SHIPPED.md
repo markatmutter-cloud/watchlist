@@ -291,6 +291,8 @@ within each section roughly last.
 - **2026-10-04 — Two Amsterdam dealers: Amsterdam Watch Company + Amsterdam Vintage Watches (#988).**
   Both WooCommerce Store API, EUR (~275 + ~74 live). AWCo walks vintage, new and special-editions
   categories (gifts dropped) and checks stock in code because its `stock_status` filter double-counts.
+- **2026-12-30 — One page walk for the ten WooCommerce dealers.** A page that fails late no longer loses
+  the run (B-83), and watches on an unread page carry over instead of reading as sold.
 
 ## Epic 2 — Auction houses
 

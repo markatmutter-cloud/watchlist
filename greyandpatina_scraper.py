@@ -10,9 +10,9 @@ public Store API at /wp-json/wc/store/v1/products — no auth needed, returns
 full inventory with prices, availability, images, and dates.
 """
 import requests
-import csv
 import re
-import time
+
+from scraper_lib import fetch_store_page, walk_pages, write_listings
 
 BASE = "https://greyandpatina.com"
 API = f"{BASE}/wp-json/wc/store/v1/products"
@@ -57,54 +57,18 @@ def strip_html(text):
     return re.sub(r'\s+', ' ', text).strip()
 
 
-def fetch_page(page, per_page):
-    """One paginated request with retry-on-transient-failure. Cloudflare
-    returns 401/403 occasionally to fresh sessions; a short backoff
-    usually clears it because the __cf_bm cookie has been issued by then."""
-    last_err = None
-    for attempt in range(3):
-        try:
-            r = SESSION.get(API, params={
-                'per_page': per_page,
-                'page': page,
-                'status': 'publish',
-            }, timeout=20)
-            if r.status_code == 200:
-                return r.json()
-            # 401/403/429/5xx → backoff and retry
-            last_err = f"HTTP {r.status_code}"
-            time.sleep(2 ** attempt)
-        except requests.RequestException as e:
-            last_err = str(e)
-            time.sleep(2 ** attempt)
-    raise RuntimeError(f"page {page} failed after 3 attempts: {last_err}")
+def fetch_page(page):
+    return fetch_store_page(SESSION, API, {'per_page': 100, 'page': page, 'status': 'publish'}, timeout=20)
 
 
 def get_all_listings():
-    all_items = []
-    page = 1
-    per_page = 100
-    # Warm the session with a homepage GET so Cloudflare hands us a
-    # __cf_bm cookie before we hit the API. Skips silently if it fails;
-    # the API call below has its own retry.
+    # Warm the session with a homepage GET so Cloudflare hands us a __cf_bm
+    # cookie before the API. A failure is fine: every page has its own retry.
     try:
         SESSION.get(BASE + "/", timeout=20)
     except requests.RequestException:
         pass
-
-    while True:
-        print(f"Fetching page {page}...")
-        items = fetch_page(page, per_page)
-        if not items:
-            break
-        all_items.extend(items)
-        print(f"  Got {len(items)} items (total so far: {len(all_items)})")
-        if len(items) < per_page:
-            break
-        page += 1
-        time.sleep(0.5)
-
-    return all_items
+    return walk_pages(fetch_page, per_page=100)
 
 
 def parse_item(item):
@@ -153,7 +117,7 @@ def parse_item(item):
 
 def main():
     print("Fetching Grey & Patina inventory (WooCommerce Store API)...")
-    raw = get_all_listings()
+    raw, complete = get_all_listings()
     print(f"\nTotal raw items: {len(raw)}")
 
     results = []
@@ -173,10 +137,10 @@ def main():
     print(f"\nSkipped: {skipped_sold} sold, {skipped_no_price} no price")
 
     output = 'greyandpatina_listings.csv'
-    with open(output, 'w', newline='', encoding='utf-8') as f:
-        writer = csv.DictWriter(f, fieldnames=['title','brand','price','url','img','description','source','sold'])
-        writer.writeheader()
-        writer.writerows(results)
+    if not write_listings(
+            output, results, prior="data/greyandpatina.csv", complete=complete,
+            seen_urls={it.get('permalink', '') for it in raw}):
+        return
 
     if results:
         prices = [r['price'] for r in results]

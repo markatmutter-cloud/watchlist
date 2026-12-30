@@ -141,7 +141,8 @@ diagram, data model, and folder layout.
 
 - **Per-source files are the rule** (one breaking site = one file to debug).
   Shared helpers in `scraper_lib.py` are **opt-in only** for genuinely
-  identical boilerplate (e.g. `fetch_json_with_retry`). Never a config-driven
+  identical boilerplate (`fetch_json_with_retry`; for a paged catalog, `walk_pages`
+  + `write_listings`, which keep a late failed page from losing the run). Never a config-driven
   driver for "all Shopify dealers" — per-dealer quirks justify per-dealer files.
 - **Every workflow scrape step needs `continue-on-error: true`** so one
   failing source can't kill the batch. Wrap external `fetch` in a timeout.
