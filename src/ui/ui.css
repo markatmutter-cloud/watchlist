@@ -56,6 +56,16 @@
 .ui-page-search { box-sizing: border-box; height: var(--ui-searchrow-h); padding: 6px 16px 8px;
                   border-bottom: .5px solid var(--border); background: var(--bg); }
 .ui-page--phone-search { --ui-header-h: calc(var(--ui-tabrow-h) + var(--ui-searchrow-h)); }
+/* Scrolling down on a phone slides the pinned chrome away (useTuckedChrome in PageShell). A
+   transform, not a new `top`, so the bars keep their pinned place and nothing re-measures; the
+   dividers move up to the screen's edge (!important: a sticky FilterBar sets --sticky-top inline). */
+.ui-page--phone .ui-page-stick, .ui-page--phone .ui-filterzone.is-sticky { transition: transform .22s ease; }
+.ui-page--tucked { --sticky-top: 0px !important; }
+.ui-page--tucked .ui-page-stick { transform: translateY(-100%); }
+.ui-page--tucked .ui-filterzone.is-sticky { transform: translateY(calc(-100% - var(--ui-header-h))); }
+@media (prefers-reduced-motion: reduce) {
+  .ui-page--phone .ui-page-stick, .ui-page--phone .ui-filterzone.is-sticky { transition: none; }
+}
 
 a.ui-pill { text-decoration: none; }
 a.ui-pill:hover { text-decoration: none; }
@@ -399,8 +409,7 @@ a.ui-btn { text-decoration: none; display: inline-block; }
 /* ---------- filter bar --------------------------------------------------- */
 /* pills left · search centred · the right-hand controls and the COUNT at the far right. The
    count is the same on every page (Watches, Articles, Guides, a list, the catalog): the last
-   thing on the bar's right on a desktop, and on a phone its own line under the controls with
-   space above it, never squeezed beside them. The search never moves when the pill count
+   thing on the bar's right, on a desktop and on a phone alike. The search never moves when the pill count
    changes (it sits in its own grid column). */
 
 /* The zone = the bar plus any open options panel; THIS is what sticks. */
@@ -435,22 +444,25 @@ a.ui-btn { text-decoration: none; display: inline-block; }
   .ui-filterbar:not(.ui-filterbar--nosearch) .ui-filterbar-tail { grid-row: 2; }
 }
 @container ui-frame (max-width: 640px) {
-  /* Phone: (search,) the controls, then the count on its own line with space above it. A count
-     squeezed beside three pills wrapped the last pill onto a new row on a 375px phone, and a count
-     tight under them read as part of them. The tail dissolves so its controls and its count
-     become rows of the bar. */
-  .ui-filterbar { row-gap: 8px; padding: 8px 0 10px; }
-  .ui-filterbar-pills { grid-column: 1 / -1; }
-  .ui-filterbar:not(.ui-filterbar--nosearch) .ui-filterbar-pills { grid-row: 2; }
-  .ui-filterbar-tail { display: contents; }
-  .ui-filterbar-end { grid-column: 1 / -1; justify-content: flex-start; }
-  .ui-filterbar-count { grid-column: 1 / -1; justify-content: flex-start; padding-top: 6px; }
+  /* Phone: (search,) then ONE row: the pills, the sort, the count at the far right. It never
+     wraps: more than fits (Auction calendar, Clear all) scrolls sideways. It was three rows, which
+     with the header left a small phone one row of watches (Mark, 2026-12-30). */
+  .ui-filterbar, .ui-filterbar--nosearch { display: flex; flex-wrap: wrap; gap: 8px 6px; padding: 6px 0; }
+  .ui-filterbar-search { flex: 1 0 100%; order: -1; max-width: none; }
+  .ui-filterbar--nosearch { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .ui-filterbar--nosearch::-webkit-scrollbar { display: none; }
+  .ui-filterbar-pills, .ui-filterbar-end { flex: none; flex-wrap: nowrap; gap: 6px; }
+  .ui-filterbar-tail { flex: 1 0 auto; flex-wrap: nowrap; justify-content: space-between; column-gap: 8px; }
+  .ui-filterbar .ui-pill:not(.ui-pill--icon) { padding: 0 12px; letter-spacing: .06em; }
+  .ui-filterbar-count { margin-left: auto; line-height: 1; }
+  .ui-filterbar-count .ui-count { letter-spacing: .02em; }
+  .ui-content { padding-top: 6px; }
   .ui-frame-in { padding: 0 16px; }
   .ui-frame-in { --ui-control-h: 40px; --ui-search-h: 40px; }
   .ui-chip { height: 34px; }
   .ui-disc { width: 40px; height: 40px; }
   /* the sub-tabs row is just the tabs now (the count lives on the filter bar) */
-  .ui-tabs-row { padding: 8px 0 6px; }
+  .ui-tabs-row { padding: 6px 0 4px; }
 }
 
 /* ---------- shared with you (SharedReceiveFrame) -------------------------- */

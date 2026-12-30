@@ -1103,3 +1103,5 @@ within each section roughly last.
 - **2026-06-18 — Home "Recently added" excludes backfilled (#907).** A newly-onboarded source (Menta)
   lands its whole back-catalog flagged `backfilled` with firstSeen=today, flooding the strip while
   "View all" parked it last; the strip now mirrors the live feed's `!i.backfilled` rule so the two agree.
+- **2026-12-30 — More watches on a phone.** One-row filter bar, and the pinned header slides away while
+  scrolling down: the first watch starts ~100px higher and scrolling hides ~240px of controls.

@@ -179,6 +179,9 @@ the sub-tab's active segment, a dismissable filter); a quiet "present but not ch
 
 ## Page chrome — `src/ui` (2026-10-17)
 
+**On a phone** (2026-12-30): the filter bar is ONE row that scrolls sideways, never a stack, and the
+pinned chrome slides away scrolling down and returns scrolling up (`useTuckedChrome` in `PageShell`).
+
 The one frame for every page, defined in `src/ui/ui.css` and shown live at `?view=styleguide`.
 `ui-guard` and `chrome-guard` fail the build on drift. (The 2026-06-03 standard library
 `StandardFilterBar` / `StandardSearchInput` / `SubTabBar` and the `DesktopShell` / `MobileShell`
