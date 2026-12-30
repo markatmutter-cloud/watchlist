@@ -42,6 +42,8 @@ on:
       - "Index editorial corpus topics"
       - "Health report"
       - "Calendar canary"
+      # Not a cron: it follows the scrapes. If it dies, the app shows old data.
+      - "Publish data to R2"
       # Not a cron — but a red `main` is the failure Mark actually sees
       # most often, and GitHub's built-in email for it says only "Tests:
       # All jobs have failed". A date-rotted fixture in

@@ -1,0 +1,52 @@
+name: Publish data to R2
+
+# Copies public/*.json to Cloudflare R2 after anything changes it.
+#
+# Two triggers, because a push made with a workflow's own GITHUB_TOKEN does not
+# start other workflows: `workflow_run` covers the scrapers here, `push` covers
+# the residential host and people.
+#
+# `if: always`-style on purpose: a scrape can commit good data and THEN go red
+# at its health gate, so its conclusion says nothing about whether to publish.
+on:
+  workflow_run:
+    workflows:
+      - "Scrape listings"
+      - "Scrape auctions"
+      - "Scrape auction lots (frequent)"
+      - "Scrape eBay"
+      - "Scrape editorial corpus"
+      - "Index editorial corpus topics"
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["public/*.json"]
+  workflow_dispatch:
+
+# One at a time, so an older run can't finish last and put back older data.
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main   # the newest data, not the commit the scrape started from
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements-publish.txt
+      - run: python3 publish_data.py
+      - name: Confirm the copy matches
+        run: python3 publish_data.py --check

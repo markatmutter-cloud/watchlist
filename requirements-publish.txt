@@ -1,0 +1,4 @@
+# publish_data.py (publish-data.yml): uploads public/*.json to Cloudflare R2,
+# which speaks the S3 API. Kept out of the scrape requirements: no scraper
+# needs it, and the job that installs it holds the R2 keys.
+boto3==1.45.11
