@@ -36,10 +36,10 @@
     "rows": 141
   },
   "Central Watch": {
-    "fingerprint": "3aa4f8cbc12f3c1b",
+    "fingerprint": "7f4d91d8e48c6e76",
     "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 214
+    "rows": 212
   },
   "Chronoholic": {
     "fingerprint": "1e046eb43f7384b8",
@@ -162,10 +162,10 @@
     "rows": 52
   },
   "Shuck the Oyster": {
-    "fingerprint": "6f9892977bdd78ec",
+    "fingerprint": "7a30c2b9c5be2c61",
     "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 20
+    "rows": 24
   },
   "Sierra Time Co": {
     "fingerprint": "597889eb8baf20a1",
@@ -204,22 +204,22 @@
     "rows": 95
   },
   "Tropical Watch": {
-    "fingerprint": "691ae8030aa11698",
+    "fingerprint": "dd9dee84ccd8974a",
     "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 123
+    "rows": 121
   },
   "Vintage Watch Collective": {
-    "fingerprint": "c357eb260d3858eb",
+    "fingerprint": "32126fec1b06dde9",
     "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
     "rows": 57
   },
   "Vintage Watch Fam": {
-    "fingerprint": "91dd418ec389b231",
+    "fingerprint": "830fe86ce0f08117",
     "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 693
+    "rows": 690
   },
   "Vintage Watch Shop": {
     "fingerprint": "007f801eb7f54544",
@@ -276,10 +276,10 @@
     "rows": 2
   },
   "Wind Vintage": {
-    "fingerprint": "b8e9c6dffd36fdbf",
+    "fingerprint": "d438013335404dcf",
     "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 204
+    "rows": 205
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -438,9 +438,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "07e4e69333b07174",
+    "fingerprint": "91cdec3c8b9d6957",
     "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-30",
-    "rows": 15206
+    "rows": 15207
   }
 }
