@@ -4,8 +4,8 @@ title,brand,price,url,img,description,source,sold
 2004 Patek Philippe Annual Calendar 5035J,Patek Philippe,32500,https://centralwatch.com/shop/pre-owned/patek-philippe-annual-calendar-6028,https://centralwatch.com/images/products/prod_2153_9176_medium.png,,Central Watch,False
 2000's Jaeger LeCoultre Grand Reverso Duo 240.2.18,Jaeger LeCoultre,25500,https://centralwatch.com/shop/pre-owned/jaeger-lecoultre-grand-reverso-duo-6032,https://centralwatch.com/images/products/prod_2137_9018_medium.png,,Central Watch,False
 2000 Jaeger LeCoultre Reverso Classique 250.1.86,Jaeger LeCoultre,9750,https://centralwatch.com/shop/pre-owned/jaeger-lecoultre-reverso-classique-2987,https://centralwatch.com/images/products/prod_2129_8954_medium.png,,Central Watch,False
-2010's IWC Big Pilot Top Gun IW502902,IWC,19500,https://centralwatch.com/shop/pre-owned/iwc-big-pilot-top-gun,https://centralwatch.com/images/products/prod_2151_9161_medium.png,,Central Watch,False
 2007 Glashutte Original Senator 100-02-11-01-04,Glashutte,16500,https://centralwatch.com/shop/pre-owned/glashutte-original-senator-2997,https://centralwatch.com/images/products/prod_2132_8982_medium.png,,Central Watch,False
+1960's Girard Perregaux 'Playboy' Lunar Dot Dial 9034 FH,Girard Perregaux,5995,https://centralwatch.com/shop/pre-owned/girard-perregaux-playboy-lunar-dot-dial-4228,https://centralwatch.com/images/products/prod_2164_9262_medium.png,,Central Watch,False
 EARLY 2000's Parmigiani Fleurier Kalpa PFC124,Other,12500,https://centralwatch.com/shop/pre-owned/parmigiani-fleurier-kalpa-6025,https://centralwatch.com/images/products/prod_2139_9036_medium.png,,Central Watch,False
 2022 Rolex Submariner Date 126610LV,Rolex,16995,https://centralwatch.com/shop/pre-owned/rolex-submariner-dategreenbezel,https://centralwatch.com/images/products/prod_1734_6044_medium.png,,Central Watch,False
 1971 Rolex Submariner Date 1680,Rolex,22500,https://centralwatch.com/shop/pre-owned/rolex-submariner-date-2875,https://centralwatch.com/images/products/prod_1918_7509_medium.png,,Central Watch,False
@@ -36,6 +36,7 @@ EARLY 2000's Parmigiani Fleurier Kalpa PFC124,Other,12500,https://centralwatch.c
 1984 Rolex Lady-Datejust 68240,Rolex,24995,https://centralwatch.com/shop/pre-owned/rolex-lady-datejust-1758,https://centralwatch.com/images/products/prod_1849_6971_medium.png,,Central Watch,False
 1984 Rolex Lady-Date 69160,Rolex,3995,https://centralwatch.com/shop/pre-owned/rolex-lady-date,https://centralwatch.com/images/products/prod_2098_8787_medium.png,,Central Watch,False
 1981 Rolex Oyster Perpetual Date 15038,Rolex,15500,https://centralwatch.com/shop/pre-owned/rolex-oyster-perpetual-date-2844,https://centralwatch.com/images/products/prod_1843_6891_medium.png,,Central Watch,False
+1992 Rolex Oyster Perpetual Date 15238,Rolex,16750,https://centralwatch.com/shop/pre-owned/rolex-oyster-perpetual-date-3912,https://centralwatch.com/images/products/prod_2165_9270_medium.png,,Central Watch,False
 1997 Rolex Oyster Perpetual Date 1503/8,Rolex,6995,https://centralwatch.com/shop/pre-owned/rolex-oyster-perpetual-date-2871,https://centralwatch.com/images/products/prod_1892_7341_medium.png,,Central Watch,False
 1968 Rolex Ladies Oyster Perpetual Date 1503,Rolex,11500,https://centralwatch.com/shop/pre-owned/rolex-ladies-oyster-perpetual-date-1503,https://centralwatch.com/images/products/prod_1503_4679_medium.png,,Central Watch,False
 1958 Rolex Oyster Perpetual 'Bombay' 6590,Rolex,9995,https://centralwatch.com/shop/pre-owned/rolex-oyster-perpetual-bombay-,https://centralwatch.com/images/products/prod_1598_4993_medium.png,,Central Watch,False
@@ -111,7 +112,6 @@ LATE 2000's Breitling Navitimer 8 AB3521,Breitling,4500,https://centralwatch.com
 2000's Hublot Classic Fusion Rose Gold 1915.8,Hublot,11500,https://centralwatch.com/shop/pre-owned/hublot-classic-fusion-rose-gold,https://centralwatch.com/images/products/prod_1560_4693_medium.png,,Central Watch,False
 2000 Hublot HDM Geneve Classic 1550.127.2,Hublot,2500,https://centralwatch.com/shop/pre-owned/hublot-hdm-geneve-classic,https://centralwatch.com/images/products/prod_1601_5009_medium.png,,Central Watch,False
 1991 Blancpain Villeret 5495,Blancpain,27500,https://centralwatch.com/shop/pre-owned/blancpain-villeret,https://centralwatch.com/images/products/prod_1815_6691_medium.png,,Central Watch,False
-1990's Blancpain Villeret Ultra-Slim N/A,Blancpain,5995,https://centralwatch.com/shop/pre-owned/blancpain-villeret-ultra-slim,https://centralwatch.com/images/products/prod_2094_8757_medium.png,,Central Watch,False
 1950's Tudor Oyster Prince 7909,Tudor,3750,https://centralwatch.com/shop/pre-owned/tudor-oyster-prince,https://centralwatch.com/images/products/prod_1207_3371_medium.png,,Central Watch,False
 1990 Tudor Submariner 75090,Tudor,6500,https://centralwatch.com/shop/pre-owned/tudor-submariner-6062,https://centralwatch.com/images/products/prod_2147_9125_medium.png,,Central Watch,False
 1970's Heuer Autavia GMT 2446C,Heuer,12500,https://centralwatch.com/shop/pre-owned/heuer-autavia-gmt,https://centralwatch.com/images/products/prod_1376_4030_medium.png,,Central Watch,False
@@ -122,12 +122,14 @@ LATE 2000's Breitling Navitimer 8 AB3521,Breitling,4500,https://centralwatch.com
 2000's Tag Heuer Ladies Professional WT131B,Tag Heuer,1495,https://centralwatch.com/shop/pre-owned/tag-heuer-ladies-professional,https://centralwatch.com/images/products/prod_1546_4600_medium.png,,Central Watch,False
 2010's IWC Portofino Chronograph IW391008,IWC,5500,https://centralwatch.com/shop/pre-owned/iwc-portofino-chronograph,https://centralwatch.com/images/products/prod_1465_4344_medium.png,,Central Watch,False
 1960's IWC Schaffhausen Swiss 18K Gold 1994387,IWC,4750,https://centralwatch.com/shop/pre-owned/iwc-schaffhausen-swiss-18k-gold,https://centralwatch.com/images/products/prod_1112_4429_medium.png,,Central Watch,False
+2010's IWC Big Pilot Top Gun IW502902,IWC,19500,https://centralwatch.com/shop/pre-owned/iwc-big-pilot-top-gun,https://centralwatch.com/images/products/prod_2151_9161_medium.png,,Central Watch,False
 LATE 2000's IWC Timezoner Chronograph IW395001,IWC,7250,https://centralwatch.com/shop/pre-owned/iwc-timezoner-chronograph-3036,https://centralwatch.com/images/products/prod_2119_8879_medium.png,,Central Watch,False
 2022 IWC Pilot Timezoner IW395503-6389,IWC,7250,https://centralwatch.com/shop/pre-owned/iwc-pilot-timezoner-6034,https://centralwatch.com/images/products/prod_2096_8772_medium.png,,Central Watch,False
 2016 IWC Portofino Chronograph IW391007,IWC,5500,https://centralwatch.com/shop/pre-owned/iwc-portofino-chronograph-,https://centralwatch.com/images/products/prod_1530_4513_medium.png,,Central Watch,False
 2023 IWC Big Pilot’s Watch 43 Spitfire IW329702,IWC,6750,https://centralwatch.com/shop/pre-owned/iwc-big-pilot-s-watch-43-spitfire,https://centralwatch.com/images/products/prod_1755_6193_medium.png,,Central Watch,False
 2023 IWC Pilot's Watch Chronograph 41 IW388109,IWC,8350,https://centralwatch.com/shop/pre-owned/iwc-pilot-s-watch-chronograph-41,https://centralwatch.com/images/products/prod_1756_6201_medium.png,,Central Watch,False
 2022 IWC Pilot Mark IW327016,IWC,4995,https://centralwatch.com/shop/pre-owned/iwc-pilot-mark-2932,https://centralwatch.com/images/products/prod_2014_8246_medium.png,,Central Watch,False
+EARLY 2000's IWC Pilot Mark XV 325302,IWC,6500,https://centralwatch.com/shop/pre-owned/iwc-pilot-mark-xv-6083,https://centralwatch.com/images/products/prod_2163_9253_medium.png,,Central Watch,False
 1960's IWC Vintage Wristwatch 818AD,IWC,2995,https://centralwatch.com/shop/pre-owned/iwc-vintage-wristwatch-2962,https://centralwatch.com/images/products/prod_2063_8555_medium.png,,Central Watch,False
 1990 IWC Novecento Perpetual Annual Calendar Gold 3545,IWC,12500,https://centralwatch.com/shop/pre-owned/iwc-novecento-perpetual-annual-calendar-gold,https://centralwatch.com/images/products/prod_1505_4441_medium.png,,Central Watch,False
 2000's Tiffany & Co Mark Round Diamond 17940538,Tiffany & Co,9995,https://centralwatch.com/shop/pre-owned/tiffany-co-mark-round-diamond,https://centralwatch.com/images/products/prod_1266_3647_medium.png,,Central Watch,False
@@ -196,6 +198,7 @@ LATE 2000's Longines Conquest Classic Moonphase L2.798.5,Longines,2995,https://c
 1950's Glycine Airman Special,Other,3995,https://centralwatch.com/shop/pre-owned/glycine-airman-special,https://centralwatch.com/images/products/prod_1337_3877_medium.png,,Central Watch,False
 Tissot Square Bumper 2345976,Tissot,4995,https://centralwatch.com/shop/pre-owned/tissot-square-bumper,https://centralwatch.com/images/products/prod_1445_4289_medium.png,,Central Watch,False
 1967 Bulova Accutron Railroad Approved D998,Bulova,2500,https://centralwatch.com/shop/pre-owned/bulova-accutron-railroad-approved,https://centralwatch.com/images/products/prod_1386_4064_medium.jpg,,Central Watch,False
+1980's San Francisco Vintage Chronograph Triple Date Moonphase 136,Other,7995,https://centralwatch.com/shop/pre-owned/san-francisco-vintage-chronograph-triple-date-moonphase,https://centralwatch.com/images/products/prod_1271_3662_medium.png,,Central Watch,False
 2000's Chrono Sport Chronograph Triple Date Moon,Other,3500,https://centralwatch.com/shop/pre-owned/chrono-sport-chronograph-triple-date-moon,https://centralwatch.com/images/products/prod_1088_2736_medium.jpg,,Central Watch,False
 1980's Concord Quartz 390099,Other,2500,https://centralwatch.com/shop/pre-owned/concord-quartz,https://centralwatch.com/images/products/prod_1817_6705_medium.png,,Central Watch,False
 1980 Concord Tank 20 986 36,Other,2995,https://centralwatch.com/shop/pre-owned/concord-tank,https://centralwatch.com/images/products/prod_1839_6850_medium.png,,Central Watch,False
