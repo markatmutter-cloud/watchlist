@@ -11,7 +11,6 @@ import {
   referenceUpdatedAt,
   referenceAsListing,
 } from "../data/referencePages";
-import { askLumeAbout } from "./LumeBus";
 
 // Reference browse surface (Collecting ▸ Reference guides).
 //
@@ -233,7 +232,7 @@ export function ReferenceBrowse(props) {
 
 // Article-style guide card: hero on top, brand·model kicker, serif reference
 // name. Carries the same heart + ⋯ actions as article cards (Mark 2026-06-02)
-// — save / add to list / share / Ask Lumé — via referenceAsListing(node).
+// — save / add to list / share — via referenceAsListing(node).
 function RefGuideCard({ node, isMobile, onClick, watchlist, handleWish, openCollectionPicker, handleShare, user }) {
   const coming = !isLiveNode(node);
   const title = node.group || (node.refs || []).join(" / ");
@@ -292,7 +291,6 @@ function RefGuideCard({ node, isMobile, onClick, watchlist, handleWish, openColl
                   {handleShare && (
                     <MenuItem onClick={() => { close(); handleShare(asListing); }}>Share</MenuItem>
                   )}
-                  <MenuItem onClick={() => { close(); askLumeAbout(asListing); }}>Ask Lumé</MenuItem>
                 </>
               )}
             </OverlayMenu>

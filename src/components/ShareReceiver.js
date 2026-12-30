@@ -24,14 +24,8 @@ export function ShareReceiver({
   onClickListing,
   setTab,
   resetTick,
-  openTick,
-  openListingId,
   openCollectionPicker,
   handleShare,
-  // Report the active shared item up so the floating Lumé launcher can open
-  // SEEDED with it (Mark 2026-06-01 — "Ask Lumé" pops out of the floating icon
-  // on shared listings, not a button on the card).
-  onSeedItem,
 }) {
   // Seeded synchronously from the URL (see receiveIntent.js); the mount
   // effect below re-reads it and adds the sender / kind.
@@ -69,13 +63,6 @@ export function ShareReceiver({
     if (resetTick && resetTick > 0) setShareIntent(null);
   }, [resetTick]);
 
-  useEffect(() => {
-    if (openTick && openTick > 0 && openListingId) {
-      setShareIntent({ id: openListingId, from: "", k: "" });
-      setImgAttempt(0);
-    }
-  }, [openTick, openListingId]);
-
   const sharedItem = useMemo(() => {
     if (!shareIntent || !shareIntent.id) return null;
     if (!Array.isArray(items) || items.length === 0) return null;
@@ -108,13 +95,6 @@ export function ShareReceiver({
     // button flips to "♥ Saved" and the recipient stays on the page; the
     // top tabs / Browse CTA are the exits.
   }, [sharedItem, user, watchlist, toggleWatchlist, addToSharedInbox, clearIntent]);
-
-  // Tell App which item the floating Lumé launcher should seed with (null when
-  // no share surface is active). Cleared on unmount.
-  useEffect(() => {
-    if (typeof onSeedItem === "function") onSeedItem(sharedItem || null);
-    return () => { if (typeof onSeedItem === "function") onSeedItem(null); };
-  }, [sharedItem, onSeedItem]);
 
   if (!shareIntent) return null;
   if (!Array.isArray(items) || items.length === 0) return null;

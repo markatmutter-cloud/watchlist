@@ -2,19 +2,17 @@ import React, { useState } from "react";
 import { SizeCompare } from "./SizeCompare";
 import { Links } from "./Links";
 import { EditorialView } from "./EditorialView";
-import { ChallengesView } from "./ChallengesView";
 import { ReferenceBrowse } from "./ReferenceBrowse";
 import { SubTabs } from "../ui";
 
-// Tools — bundles the utility surfaces (size comparison · links · challenges)
+// Tools — bundles the utility surfaces (size comparison · links)
 // under one Collecting sub-tab (Mark 2026-06-01), with an inner toggle to pick
 // between them. Own useState (component-level, #310-safe).
-function ToolsView({ initialTool = "size", challengeProps }) {
-  const [tool, setTool] = useState(["size", "links", "challenges"].includes(initialTool) ? initialTool : "size");
+function ToolsView({ initialTool = "size", allListings }) {
+  const [tool, setTool] = useState(["size", "links"].includes(initialTool) ? initialTool : "size");
   const OPTS = [
     { key: "size", label: "Size comparison" },
     { key: "links", label: "Links" },
-    { key: "challenges", label: "Challenges" },
   ];
   return (
     <div>
@@ -23,9 +21,7 @@ function ToolsView({ initialTool = "size", challengeProps }) {
         <SubTabs ariaLabel="Tools" tabs={OPTS} activeKey={tool} onSelect={setTool} />
       </div>
       {tool === "links" ? (
-        <Links allListings={challengeProps.allListings || []} onBack={null} />
-      ) : tool === "challenges" ? (
-        <ChallengesView {...challengeProps} />
+        <Links allListings={allListings || []} onBack={null} />
       ) : (
         <SizeCompare onBack={null} />
       )}
@@ -50,16 +46,11 @@ function ToolsView({ initialTool = "size", challengeProps }) {
 // component is now a thin dispatch.
 //
 // History:
-// 2026-05-04: Watch Challenges moved here from a Watchlist sub-tab.
-// 2026-05-06 (PR #86): Watch Challenges moved OUT of here into the
-// new top-level Collections tab.
 // 2026-05-18: Editorial sub-tab added (the editorial corpus surface);
 // resource-list landing replaced by a real sub-tab strip.
 
 export function ReferencesTab({
   user,
-  isAuthConfigured,
-  signInWithGoogle,
   allListings,
   // Bumped when the user re-taps the active Reference Guides top pill;
   // forwarded to ReferenceBrowse to exit a drilled-in guide (P-15).
@@ -87,14 +78,8 @@ export function ReferencesTab({
   isAdmin,
   adminHidden,
   onAdminRemoveArticle,
-  // Challenges plumbing (PR 2026-05-22, moved from Watchlists →
-  // Collecting). Same props ChallengesView consumed when it lived
-  // in CollectionsTab.
-  collectionsApi,
   hidden,
   primaryCurrency,
-  pendingChallengeDrillId,
-  clearPendingChallengeDrill,
   // Reference pages (2026-05-24): deep-link to Listings pre-filtered by
   // reference + click telemetry for the market/connection sliders.
   onViewAll,
@@ -110,19 +95,12 @@ export function ReferencesTab({
 
   // ── Body dispatch (sub driven by the top-tab pills / account menu) ──
   let body;
-  if (current === "tools" || current === "size" || current === "links" || current === "challenges") {
-    // Tools section (Mark 2026-06-01): size comparison · links · challenges
-    // under one sub-tab. Legacy ?sub=size/links/challenges deep-links open
+  if (current === "tools" || current === "size" || current === "links") {
+    // Tools section (Mark 2026-06-01): size comparison · links
+    // under one sub-tab. Legacy ?sub=size/links deep-links open
     // Tools with that tool pre-selected.
     body = (
-      <ToolsView
-        initialTool={current}
-        challengeProps={{
-          user, isAuthConfigured, signInWithGoogle, collectionsApi,
-          allListings, watchlist, hidden, primaryCurrency, handleShare,
-          pendingChallengeDrillId, clearPendingChallengeDrill,
-        }}
-      />
+      <ToolsView initialTool={current} allListings={allListings} />
     );
   } else if (current === "references") {
     // Reference browse surface (2026-05-27) — the navigable Brand › Model line

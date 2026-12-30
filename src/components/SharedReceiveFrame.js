@@ -4,7 +4,7 @@ import { Pill, Button, ModalClose } from "../ui";
 // SharedReceiveFrame — the ONE shell every "shared with you" / library surface
 // wraps (Mark 2026-06-01). It owns the common chrome + language + layout so a
 // change here propagates to every shared object type (listing · auction catalog
-// · list · article · reference guide · challenge): change the attribution line
+// · list · article · reference guide): change the attribution line
 // or the action-bar geometry once, and all types update. Types supply only
 // DATA via the descriptor — never their own layout — so they physically can't
 // diverge on chrome, and can only differ where the contract grants a slot.
@@ -12,7 +12,6 @@ import { Pill, Button, ModalClose } from "../ui";
 // Contract (the descriptor):
 //   sender       string | ""            — who shared it ("" → "Shared with you")
 //   typeLabel    string                 — "watch" / "reference guide" / …
-//   isLume       bool                   — Lumé curated it (warmer attribution)
 //   hero         JSX                    — the identity/hero zone interior
 //   identity     JSX                    — title + sub-identity block
 //   primaryCTA   { label, href?, onClick? } — the one type-specific verb (olive)
@@ -40,7 +39,6 @@ export function ShareEmpty({ children }) { return <div className="ui-share-empty
 export function SharedReceiveFrame({
   sender = "",
   typeLabel = "item",
-  isLume = false,
   hero,
   identity,
   primaryCTA,
@@ -56,7 +54,7 @@ export function SharedReceiveFrame({
   onClose,
 }) {
   const attribution = sender
-    ? (isLume ? `Lumé picked this ${typeLabel} for you` : `${sender} shared a ${typeLabel} with you`)
+    ? `${sender} shared a ${typeLabel} with you`
     : `Shared with you`;
 
   return (
@@ -98,9 +96,6 @@ export function SharedReceiveFrame({
               <Pill key={a.label} onClick={a.onClick}>{a.label}</Pill>
             ))}
             {onShare && <Pill onClick={onShare}>Share</Pill>}
-            {/* "Ask Lumé" is NOT a button here (Mark 2026-06-01) — the floating
-                Lumé launcher stays on the surface and pops out an "Ask Lumé"
-                callout, opening seeded with this item (see ChatBubbleHost). */}
           </div>
         </div>
       </div>

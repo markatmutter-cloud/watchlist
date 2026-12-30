@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useEffect, useLayoutEffect, useRef, useCallback } from "react";
 import { createPortal } from "react-dom";
-import { useAuth, useWatchlist, useHidden, useAdminHidden, useSearches, useTrackedLots, useSavedAuctions, useCollections, useUserSettings, useUserProfile, isAuthConfigured, addNoteToCollection } from "./supabase";
+import { useAuth, useWatchlist, useHidden, useAdminHidden, useSearches, useTrackedLots, useSavedAuctions, useCollections, useUserSettings, useUserProfile, isAuthConfigured } from "./supabase";
 import { useEventTelemetry } from "./hooks/useEventTelemetry";
 import { useUserLimit } from "./hooks/useUserLimit";
 import { UserLimitBanner } from "./components/UserLimitBanner";
@@ -9,7 +9,6 @@ import {
   daysAgo, freshDate,
   ageBucketFromDate, canonicalizeBrand, detectAuctionLotBrand,
   shortHash,
-  normUrl,
   fetchJsonCached,
   matchesSearch,
   fmtSaleDateRange,
@@ -37,12 +36,10 @@ import { FavSearchModal } from "./components/FavSearchModal";
 import { AddSearchModal } from "./components/AddSearchModal";
 import { CollectionEditModal } from "./components/CollectionEditModal";
 import { CollectionPickerModal } from "./components/CollectionPickerModal";
-import { NotePickerModal } from "./components/NotePickerModal";
 import { SettingsModal } from "./components/SettingsModal";
 import { ViewSettingsControls } from "./components/ViewSettingsControls";
 import { ShareReceiver } from "./components/ShareReceiver";
 import { initialReceiveIntent } from "./receiveIntent";
-import { ChallengeReceiver } from "./components/ChallengeReceiver";
 import { ListReceiver } from "./components/ListReceiver";
 import { CatalogReceiver } from "./components/CatalogReceiver";
 // Code-split (B-22): the auction calendar renders only inside the modal when
@@ -63,8 +60,6 @@ const AdminTab = React.lazy(() =>
 );
 import { ErrorBoundary } from "./components/ErrorBoundary";
 import { ConfirmHost, confirm } from "./components/ConfirmModal";
-import { ChatBubbleHost } from "./components/ChatBubbleHost";
-import { registerActionHandlers, registerItemResolver } from "./components/ActionBus";
 // IdentityBand import retired 2026-05-22 — component file still in
 // the repo for git history, no current call site.
 // import { IdentityBand } from "./components/IdentityBand";
@@ -403,7 +398,7 @@ export default function Watchlist() {
     const normalize = (v) => {
       if (SUB_VALUES.includes(v)) return v;
       // "shared" is now a SECTION inside the Lists sub-tab, not its own tab.
-      if (v === "challenges" || v === "shared") return "lists";
+      if (v === "shared") return "lists";
       // The hearted landing and its sub-tabs went to Watches > ♡ with the Saved tab
       // (src/legacyRoutes.js); anything unrecognised opens Lists.
       return "lists";
@@ -487,7 +482,7 @@ export default function Watchlist() {
   }, [listingsSubTab]);
   // Bundle 2A.2 (2026-05-07) — the standalone `collectionsSubTab`
   // state was dropped. Its sub-tab values (my-collection / wishlist /
-  // lists / challenges) are now part of `watchTopTab` (see SUB_VALUES
+  // lists) are now part of `watchTopTab` (see SUB_VALUES
   // above). When `watchTopTab` is one of those values the render
   // dispatch in shellProps shows CollectionsTab content; otherwise
   // it shows WatchlistTab content. CollectionsTab still expects
@@ -512,14 +507,10 @@ export default function Watchlist() {
   // URL key: `?tab=learn&sub=<value>`. localStorage:
   // `dial_references_sub_tab`. Default = "editorial" (new headline
   // surface).
-  // PR 2026-05-22: Challenges moved from Watchlists to Collecting
-  // (Mark spec, "while at it, move the challenge tab from watchlist
-  // to collecting"). Challenges sits as a Collecting sub-tab
-  // alongside Editorial / Size compare / Links.
-  // "tools" bundles size-comparison + links + challenges (Mark 2026-06-01).
+  // "tools" bundles size-comparison + links (Mark 2026-06-01).
   // Legacy values stay valid so old deep-links resolve; ReferencesTab routes
   // them into the Tools view and the strip highlights Tools.
-  const REFERENCES_SUB_VALUES = ["editorial", "references", "tools", "challenges", "size", "links"];
+  const REFERENCES_SUB_VALUES = ["editorial", "references", "tools", "size", "links"];
   const [referencesSubTab, setReferencesSubTab] = useState(() => {
     if (typeof window !== "undefined") {
       const params = new URLSearchParams(window.location.search);
@@ -528,13 +519,6 @@ export default function Watchlist() {
       if ((tParam === "learn" || tParam === "references") &&
           REFERENCES_SUB_VALUES.includes(sub)) {
         return sub;
-      }
-      // Legacy URL: `?tab=watchlist&sub=challenges` should land on
-      // Collecting > Challenges (the tab init above redirected
-      // tab → "references"; this completes the redirect by setting
-      // the sub-tab too).
-      if (tParam === "watchlist" && sub === "challenges") {
-        return "challenges";
       }
     }
     try {
@@ -586,11 +570,6 @@ export default function Watchlist() {
       // Legacy redirect: ?tab=watchlist&sub=my-collection points at
       // the old sub-tab home for My Watches. Now lands on Watchbox.
       if (t === "watchlist" && sub === "my-collection") return "watchbox";
-      // Legacy redirect (PR 2026-05-22): ?tab=watchlist&sub=challenges
-      // points at the old Watchlists location for Challenges. Now
-      // lands on Collecting > Challenges (?tab=references&sub=challenges
-      // — referencesSubTab init below catches the same param).
-      if (t === "watchlist" && sub === "challenges") return "references";
       // The Saved top tab is retired: its bare URL and hearted subs open Watches > ♡.
       if (savedUrlGoesToWatches(t, sub)) return "listings";
       // External → internal redirect: ?tab=saved / ?tab=learn /
@@ -797,7 +776,7 @@ export default function Watchlist() {
   // access paths. (2026-05-07)
   const [aboutModalOpen, setAboutModalOpen] = useState(false);
   // Sign-in prompt modal — 2-step explainer fired by the top-bar
-  // "Sign in" button. Receivers (ShareReceiver / ChallengeReceiver /
+  // "Sign in" button. Receivers (ShareReceiver / ListReceiver /
   // signed-out feature prompts) keep firing signInWithGoogle directly;
   // they already carry their own context. (2026-05-07)
   const [signInPromptOpen, setSignInPromptOpen] = useState(false);
@@ -853,13 +832,6 @@ export default function Watchlist() {
   // Hook lives at the TOP of App.js's hook list (before any early
   // returns) per CLAUDE.md "don't add hooks deep" guidance.
   const [shareActive, setShareActive] = useState(() => initialReceiveIntent().share);
-  // The shared item the floating Lumé launcher should open SEEDED with (set by
-  // ShareReceiver while a share surface is up; null otherwise). 2026-06-01.
-  const [lumeSeedItem, setLumeSeedItem] = useState(null);
-  // Same one-bit mirror for Watch Challenges receive flow (v1.5).
-  // Either of these flips the shell into "focused landing surface"
-  // mode (regular browse chrome hidden).
-  const [challengeShareActive, setChallengeShareActive] = useState(() => initialReceiveIntent().challenge);
   // List-share receive flow (List Sharing v1, 2026-05-07). Same
   // pattern — one-bit mirror; the ListReceiver component owns its
   // own intent state.
@@ -1041,15 +1013,9 @@ export default function Watchlist() {
   // calls. Mark D5 (2026-05-06): "I can't click on watchlist logo
   // to get back to homepage … feels like I'm stuck or trapped."
   const [shareReceiveResetTick, setShareReceiveResetTick] = useState(0);
-  // After "Take this challenge" the receiver creates a new
-  // challenge for the recipient and we want to drop them into it,
-  // not leave them on the Collections list. ChallengeReceiver sets
-  // this; CollectionsTab forwards it to ChallengesView, which reads
-  // it on mount and drills in.
-  const [pendingChallengeDrillId, setPendingChallengeDrillId] = useState(null);
   // After creating a list, drill straight into it (Mark 2026-06-01 — "land in
   // the new list ready to add"). CollectionsTab → ListsView reads this and
-  // sets its drill-in, then clears it. Mirrors pendingChallengeDrillId.
+  // sets its drill-in, then clears it.
   const [pendingOpenListId, setPendingOpenListId] = useState(null);
 
   // Two-phase sign-in: every "Sign in" CTA in the app fires the
@@ -1088,12 +1054,11 @@ export default function Watchlist() {
   const setTabWithReceiveEscape = (newTab) => {
     try {
       const url = new URL(window.location.href);
-      ["listing", "shared", "newchallenge", "challenge", "t", "n", "b", "d", "list"]
+      ["listing", "shared", "t", "list"]
         .forEach((k) => url.searchParams.delete(k));
       window.history.replaceState({}, "", url.toString());
     } catch {}
     setShareActive(false);
-    setChallengeShareActive(false);
     setListShareActive(false);
     setCatalogShareActive(false);
     // PR_W (2026-05-22): tab change exits the cross-tab Search-all
@@ -1117,7 +1082,7 @@ export default function Watchlist() {
     else if (newTab === "watchlist") setWatchTopTab("lists");
     // `references` is NOT reset here (2026-06-03 IA): Articles and Reference
     // Guides are two top pills over the same internal container, so the
-    // caller (selectTopTab / menu tools / challenge receive) sets the sub
+    // caller (selectTopTab / menu tools) sets the sub
     // explicitly BEFORE switching — a forced "editorial" here would clobber it.
     // Returning to Auctions later should start from the base page, not the
     // catalog you'd drilled into — clear the sale filter on tab nav (Mark).
@@ -1215,13 +1180,10 @@ export default function Watchlist() {
     //   - Listing card share: pass the listing item — URL built
     //     server-side as /share/<id> so preview-bots get per-listing
     //     OG tags (api/share.js).
-    //   - Pre-built share (challenges, future surfaces): pass
+    //   - Pre-built share (lists, future surfaces): pass
     //     `{ url, title? }` with the URL already constructed. This
     //     path skips the listing telemetry event since it's not a
-    //     listing-share. Without this, ChallengeFlow's shareChallenge
-    //     used to no-op silently because handleShare returned early
-    //     on the missing-id branch (Mark 2026-05-06: "Share still
-    //     doesn't work").
+    //     listing-share.
     let shareUrl;
     let shareTitle;
     // Branch order matters. Pre-fix the listing-share path was
@@ -1231,7 +1193,7 @@ export default function Watchlist() {
     // URL instead of /share/<id> (Mark's report 2026-05-07).
     // Check `input.id` FIRST: if the caller passed a listing item,
     // we always want the /share/<id> URL. Pre-built `{url, title}`
-    // payloads from ChallengeFlow / future surfaces fall through.
+    // payloads from other surfaces fall through.
     if (input && input.id) {
       recordEvent("share", input);
       try {
@@ -1240,9 +1202,7 @@ export default function Watchlist() {
         // Sender attribution (Mark spec 2026-05-21): append the
         // signed-in user's display name as `?from=<name>` so the
         // recipient surface can render "Mark Mutter sent you..."
-        // instead of the generic "Someone sent you...". Mirrors the
-        // ChallengeFlow.shareChallengeSpec pattern (see CLAUDE.md
-        // "Sender attribution on shared challenges"). Derived from
+        // instead of the generic "Someone sent you...". Derived from
         // user_metadata.full_name → name → email local-part with
         // each segment capitalised. Falls through silently when no
         // user (anonymous share — keeps the generic copy).
@@ -1328,8 +1288,6 @@ export default function Watchlist() {
   // the same picker. Holds the item being added; null = closed.
   const [pickerTarget, setPickerTarget] = useState(null);
   const openCollectionPicker = useCallback((item) => setPickerTarget(item), []);
-  // Lumé save_note: the note text awaiting a list choice (null = picker closed).
-  const [notePickerText, setNotePickerText] = useState(null);
 
   // Edit modal state — used for both Create new collection (id='new')
   // and Rename existing (id=<uuid>). Lifted here because the sub-tab
@@ -1550,7 +1508,7 @@ export default function Watchlist() {
     // "Hearted" tally read as the action, not as primary brand UI.
     "--heart": "#d92626",
     // Modal / floating-surface shadow. Repeated verbatim across
-    // ShareReceiver / ChallengeReceiver / ChallengeFlow before this
+    // the share receivers before this
     // token landed.
     "--shadow-modal": "0 2px 6px rgba(0,0,0,0.10), 0 16px 40px rgba(0,0,0,0.12)",
     // On-dark text + surface — used inside the HomeTab inverted hero
@@ -1644,7 +1602,7 @@ export default function Watchlist() {
       window.removeEventListener('resize', measure);
       if (ro) ro.disconnect();
     };
-  }, [tab, shareActive, challengeShareActive, listShareActive, catalogShareActive, searchAllActive]);
+  }, [tab, shareActive, listShareActive, catalogShareActive, searchAllActive]);
 
   // Auction lots projected into the main listings feed. Two sources
   // get merged by URL key:
@@ -2675,119 +2633,6 @@ export default function Watchlist() {
     return m;
   }, [items, auctionLotItems]);
 
-  // URL → live item, so a URL in a Lumé reply resolves to the item it points at
-  // by URL match (NOT by hashing the URL — the feed id is merge.py's SHA1, which
-  // shortHash never reproduces). This is what lets the chat open a listing link
-  // in the in-app shared surface instead of bouncing to the dealer.
-  const liveStateByUrl = useMemo(() => {
-    const m = new Map();
-    for (const it of items) if (it && it.url) m.set(normUrl(it.url), it);
-    for (const it of auctionLotItems) if (it && it.url) m.set(normUrl(it.url), it);
-    return m;
-  }, [items, auctionLotItems]);
-
-  // Lumé "open a watch" trigger — bumped by the open_watch action so
-  // ShareReceiver opens the focused surface for an item without a reload.
-  const [shareOpenTick, setShareOpenTick] = useState(0);
-  const [shareOpenId, setShareOpenId] = useState(null);
-
-  // Lumé action handlers — let the concierge bubble drive the app via the
-  // decoupled ActionBus (components/ActionBus.js). Placed AFTER liveStateById
-  // so open_watch can resolve an item by id. Stable setters only in deps
-  // (+ the liveStateById memo) so no exhaustive-deps churn.
-  useEffect(() => {
-    const show_listings = (p = {}) => {
-      resetFilters();
-      // Brand → filter (Mark: "filter rolex is good"). Reference/model go in the
-      // SEARCH box as a SINGLE substring term — NOT the exact refs/models filters,
-      // which AND together and show nothing (e.g. two refs → 0 results). A first
-      // ref or the model name in search narrows cleanly within the brand. (B-42)
-      if (p.brand) setFilterBrands([canonicalizeBrand(p.brand)]);
-      const refTerm = Array.isArray(p.ref) ? p.ref[0] : p.ref;
-      const term = (p.query || refTerm || p.model || "").toString().trim();
-      if (term) setSearch(term);
-      if (p.minPrice != null && p.minPrice !== "") setMinPriceText(String(p.minPrice));
-      if (p.maxPrice != null && p.maxPrice !== "") setMaxPriceText(String(p.maxPrice));
-      // statusMode also routes the sub-tab: live · sold · auctions (Mark wants
-      // sold + auction examples offered too).
-      if (p.statusMode === "auctions") {
-        setListingsSubTab("auctions");
-      } else {
-        const status = p.statusMode === "sold" || p.statusMode === "all" ? p.statusMode : "live";
-        setStatusMode(status);
-        setListingsSubTab(status === "sold" ? "sold" : "live");
-      }
-      setPage(1);
-      setTab("listings");
-    };
-    const read_more = (p = {}) => {
-      if (p.articleUrl) {
-        try { window.open(p.articleUrl, "_blank", "noopener,noreferrer"); } catch {}
-        return;
-      }
-      setReferencesSubTab("references");
-      setTab("references");
-    };
-    const open_watch = (p = {}) => {
-      const id = p.itemId || (p.itemUrl ? shortHash(p.itemUrl) : null);
-      if (!id || !liveStateById.has(id)) {
-        return { ok: false, message: "That one's gone." };
-      }
-      setShareOpenId(id);
-      setShareOpenTick((n) => n + 1);
-      // Show the generic page so ShareReceiver is mounted to receive the tick.
-      setShareActive(true);
-      return { ok: true };
-    };
-    const resolveItem = (p) => {
-      const id = p.itemId || (p.itemUrl ? shortHash(p.itemUrl) : null);
-      return id ? liveStateById.get(id) : null;
-    };
-    const add_to_list = (p = {}) => {
-      const item = resolveItem(p);
-      if (!item) return { ok: false, message: "That one's gone." };
-      // Opens the collection picker: user adds to an existing list OR creates a
-      // new one inline, then the item drops in (Mark: "create new or add to
-      // existing, then the element within it"). Picker (z2500) floats over the bubble.
-      openCollectionPicker(item);
-      return { ok: true };
-    };
-    const create_list = async (p = {}) => {
-      const item = resolveItem(p);
-      // With an item, the picker's "+ create new list" path covers create+add
-      // in one go — same flow as add_to_list.
-      if (item) { openCollectionPicker(item); return { ok: true }; }
-      const name = (p.listName || "").trim();
-      if (!name) return { ok: false, message: "What should I call the list?" };
-      const { error } = await collectionsApi.createCollection(name);
-      if (error) return { ok: false, message: "Couldn't create that list." };
-      return { ok: true, message: `Created "${name}".` };
-    };
-    const save_note = (p = {}) => {
-      const text = (p.noteText || "").trim();
-      if (!text) return { ok: false, message: "Nothing to note." };
-      // Opens the note picker — user picks an existing list or creates one, then
-      // the note saves there (NotePickerModal, z2500 over the bubble).
-      setNotePickerText(text);
-      return { ok: true };
-    };
-    const unregActions = registerActionHandlers({
-      show_listings, read_more, open_watch, add_to_list, create_list, save_note,
-    });
-    // Sync resolver so Lumé's chat can route a watch link in its reply body to
-    // the in-app shared surface (via open_watch) instead of the dealer site —
-    // only when the URL resolves to a live watch we hold; everything else stays
-    // a normal external link. Resolve by URL match (the feed id is SHA1, which
-    // shortHash can't reproduce — hashing here is the bug that sent every link
-    // to the dealer).
-    const unregResolver = registerItemResolver((url) => liveStateByUrl.get(normUrl(url)) || null);
-    return () => { unregActions(); unregResolver(); };
-  }, [
-    resetFilters, setFilterBrands, setFilterModels, setFilterRefs, setSearch,
-    setMinPriceText, setMaxPriceText, setStatusMode, setListingsSubTab,
-    setPage, setReferencesSubTab, setTab, liveStateById, liveStateByUrl,
-    openCollectionPicker, collectionsApi,
-  ]);
 
   const watchItems = useMemo(() => {
     // Hearted dealer items from `watchlist_items`. Mark 2026-05-07
@@ -3297,9 +3142,8 @@ export default function Watchlist() {
           <MenuItem onClick={() => { close(); setTabWithReceiveEscape("watchlist"); setWatchTopTab("lists"); setPage(1); }}>Lists</MenuItem>
           <MenuItem onClick={() => { close(); setTab("watchbox"); setPage(1); }}>My Watchbox</MenuItem>
           {/* Tools, relocated from the dissolved Collecting tab (2026-06-03). Sub set first so
-              setTabWithReceiveEscape doesn't need to know which tool. Challenges' home is provisional. */}
+              setTabWithReceiveEscape doesn't need to know which tool. */}
           <MenuItem onClick={() => { close(); setReferencesSubTab("size"); setTabWithReceiveEscape("references"); setPage(1); }}>Size comparison</MenuItem>
-          <MenuItem onClick={() => { close(); setReferencesSubTab("challenges"); setTabWithReceiveEscape("references"); setPage(1); }}>Challenges</MenuItem>
           {isAdmin && (
             <MenuItem badge="Admin" onClick={() => { close(); setTab("admin"); setPage(1); }}>Site stats</MenuItem>
           )}
@@ -3405,7 +3249,7 @@ export default function Watchlist() {
   // ⚠️ DO NOT add hooks (useState/useMemo/useEffect/useCallback) below this line. Hooks after an early return → React #310 ("rendered more hooks than previous render"); white-screened prod 3×. New hooks go ABOVE all early returns, or in a child component mounted unconditionally. Also: a useEffect deps array must not reference state declared later (TDZ).
   // Tint for the load / error screens: same rule as the ready render below,
   // minus the catalog takeover (not known until the data is in).
-  const anyTakeoverNow = shareActive || challengeShareActive || listShareActive || catalogShareActive || searchAllActive;
+  const anyTakeoverNow = shareActive || listShareActive || catalogShareActive || searchAllActive;
   const preloadTint = (
     <ChromeTint dark={dark} light={chromeIsLight({ catalogFullPage: false })} />
   );
@@ -4082,9 +3926,8 @@ export default function Watchlist() {
     />
   );
 
-  // References tab JSX. Watch Challenges moved out to the new
-  // Collections tab on 2026-05-06 (PR #86); References (Cool Stuff)
-  // now hosts only Watch size comparison + Links.
+  // References tab JSX. Articles, Reference Guides, and the tools
+  // (size comparison + Links).
   const referencesTabJSX = (
     <ReferencesTab
       user={user}
@@ -4138,14 +3981,9 @@ export default function Watchlist() {
         const id = shortHash(article.url);
         toggleAdminHidden(id, adminHidden.has(id), { reason: "article" });
       } : undefined}
-      // Challenges plumbing (PR 2026-05-22, moved here from
-      // CollectionsTab/Watchlists). Same prop bag ChallengesView
-      // consumed before; just routed to the new mount point.
       collectionsApi={collectionsApi}
       hidden={hidden}
       primaryCurrency={primaryCurrency}
-      pendingChallengeDrillId={pendingChallengeDrillId}
-      clearPendingChallengeDrill={() => setPendingChallengeDrillId(null)}
       // Reference pages (2026-05-24): "View all" on a market slider deep-links
       // to Listings pre-filtered by the page's reference set (same pattern as
       // homeJumpToDealer). onClickListing carries the existing card telemetry.
@@ -4165,7 +4003,7 @@ export default function Watchlist() {
   // standalone Collections top-level tab folded into Saved (internal
   // `tab=watchlist`); CollectionsTab itself renders unchanged but
   // it's now reached via Saved sub-tabs (my-collection / wishlist /
-  // lists / challenges). The dispatch between WatchlistTab and
+  // lists). The dispatch between WatchlistTab and
   // CollectionsTab content lives in `savedContentJSX` below — shells
   // Top-level Share tab retired 2026-05-14 (Mark spec). Its two roles
   // — discovery of incoming shared lists + send-a-list CTA — were
@@ -4198,8 +4036,6 @@ export default function Watchlist() {
       startCreateCollection={startCreateCollection}
       observeCard={observeCard}
       onClickListing={onClickListing}
-      pendingChallengeDrillId={pendingChallengeDrillId}
-      clearPendingChallengeDrill={() => setPendingChallengeDrillId(null)}
       // B-08 unified Watchlists landing: searches + Watchbox now live
       // as sections on the one ListsView screen (no more Searches
       // sub-tab). Pass the same search-editor handles WatchlistTab got,
@@ -4278,8 +4114,6 @@ export default function Watchlist() {
       startCreateCollection={startCreateCollection}
       observeCard={observeCard}
       onClickListing={onClickListing}
-      pendingChallengeDrillId={pendingChallengeDrillId}
-      clearPendingChallengeDrill={() => setPendingChallengeDrillId(null)}
       // Force-pin to My Watches regardless of watchTopTab — Watchbox
       // is the surface; the Watchlists sub-tab strip isn't shown.
       collectionsSubTab="my-collection"
@@ -4379,14 +4213,6 @@ export default function Watchlist() {
         removeItemFromCollection={collectionsApi.removeItemFromCollection}
         createCollection={collectionsApi.createCollection}
       />
-      <NotePickerModal
-        noteText={notePickerText}
-        setNoteText={setNotePickerText}
-        collections={collectionsApi.collections}
-        itemsByCollection={collectionsApi.itemsByCollection}
-        createCollection={collectionsApi.createCollection}
-        addNote={addNoteToCollection}
-      />
     </>
   );
 
@@ -4444,46 +4270,14 @@ export default function Watchlist() {
       // receive surface so the user can navigate away cleanly.
       setTab={setTabWithReceiveEscape}
       resetTick={shareReceiveResetTick}
-      // Lumé open_watch: App bumps openTick (+ openListingId) to open the
-      // focused surface for a specific item in-app, no reload.
-      openTick={shareOpenTick}
-      openListingId={shareOpenId}
       // Action-bar verbs (2026-06-01): Add to list + Share onward.
       openCollectionPicker={user ? openCollectionPicker : undefined}
       handleShare={handleShare}
-      // Seed the floating Lumé launcher with the shared item (Mark 2026-06-01).
-      onSeedItem={setLumeSeedItem}
-    />
-  );
-
-  // Watch Challenges receive surface (v1.5). Same isolation pattern
-  // as ShareReceiver — all hooks live inside the component, App.js
-  // only mirrors a one-bit `challengeShareActive` so the shells can
-  // gate their browse chrome.
-  const challengeReceiverJSX = (
-    <ChallengeReceiver
-      user={user}
-      isAuthConfigured={isAuthConfigured}
-      signInWithGoogle={triggerSignInPrompt}
-      collectionsApi={collectionsApi}
-      setChallengeShareActive={setChallengeShareActive}
-      setTab={setTabWithReceiveEscape}
-      resetTick={shareReceiveResetTick}
-      onTakenChallenge={(id) => {
-        // Drop the recipient straight into their freshly-created
-        // challenge. PR 2026-05-22: Challenges moved from Watchlists
-        // to Collecting; receive flow now lands on
-        // ?tab=references&sub=challenges. ReferencesTab forwards
-        // pendingChallengeDrillId to ChallengesView for the drill-in.
-        setPendingChallengeDrillId(id);
-        setReferencesSubTab("challenges");
-        setTabWithReceiveEscape("references");
-      }}
     />
   );
 
   // List-share receive surface (List Sharing v1, 2026-05-07). Same
-  // isolation pattern as ShareReceiver / ChallengeReceiver — all
+  // isolation pattern as ShareReceiver — all
   // hooks live inside the component; App.js only mirrors a one-bit
   // `listShareActive` so the shells can gate browse chrome.
   const listReceiverJSX = (
@@ -4608,23 +4402,23 @@ export default function Watchlist() {
   // Every takeover surface (share receivers, cross-tab search, the auction-catalog full
   // page) still uses the shell until it is migrated too.
   const magWatchesActive = tab === "listings"
-    && !shareActive && !challengeShareActive && !listShareActive && !catalogShareActive
+    && !shareActive && !listShareActive && !catalogShareActive
     && !searchAllActive && !catalogFullPage;
 
   // The Lists container (internal tab "watchlist": Lists + Searches) is built from src/ui too.
   const listsPageActive = tab === "watchlist"
-    && !shareActive && !challengeShareActive && !listShareActive && !catalogShareActive
+    && !shareActive && !listShareActive && !catalogShareActive
     && !searchAllActive && !catalogFullPage && !styleSheetOn;
 
   // Articles and Reference Guides are built from src/ui (Mark, 2026-10-17: one definition
   // per piece), so they no longer sit inside the legacy shells: PageShell gives them the
   // header, the modals and the overlays, and the page lays itself out with PageFrame. The
-  // other `references` subs (size comparison, challenges, links) are tools and still use
+  // other `references` subs (size comparison, links) are tools and still use
   // the shells. There is no way back to the old chrome: keeping the old chrome
   // alive beside the new is exactly how pages ended up a blend of two systems.
   const referencesPageActive = tab === "references"
     && (referencesSubTab === "editorial" || referencesSubTab === "references")
-    && !shareActive && !challengeShareActive && !listShareActive && !catalogShareActive
+    && !shareActive && !listShareActive && !catalogShareActive
     && !searchAllActive && !catalogFullPage && !styleSheetOn;
   const sharedOverlaysJSX = (
     <>
@@ -4748,15 +4542,15 @@ export default function Watchlist() {
   );
 
   // Everything else that is not Home or the auction-catalog takeover wears the same frame:
-  // the tools under References (size comparison, challenges, links), Watchbox, admin, the share
+  // the tools under References (size comparison, links), Watchbox, admin, the share
   // receivers and cross-tab search. They have no bars of their own, just content under the header.
-  const anyShareActive = shareActive || challengeShareActive || listShareActive || catalogShareActive;
+  const anyShareActive = shareActive || listShareActive || catalogShareActive;
   const genericPageActive = !styleSheetOn
     && !referencesPageActive && !listsPageActive && !magWatchesActive
     && (anyTakeoverNow || tab === "watchbox" || tab === "admin" || tab === "references");
   const genericContentJSX = searchAllActive ? searchAllResultsJSX
     : anyShareActive
-    ? <>{shareReceiverJSX}{challengeReceiverJSX}{listReceiverJSX}{catalogReceiverJSX}</>
+    ? <>{shareReceiverJSX}{listReceiverJSX}{catalogReceiverJSX}</>
     : tab === "watchbox" ? watchboxTabJSX
     : tab === "admin" ? adminTabJSX
     : referencesTabJSX;
@@ -4768,7 +4562,7 @@ export default function Watchlist() {
 
   // The auction catalog: one sale as a full page. Its own olive title bar replaces the tab header.
   const catalogPageActive = !!catalogSale && !styleSheetOn
-    && !shareActive && !challengeShareActive && !listShareActive && !catalogShareActive && !searchAllActive;
+    && !shareActive && !listShareActive && !catalogShareActive && !searchAllActive;
   const catalogPageJSX = !catalogPageActive ? null : (
     <CatalogPage
       {...pageChromeProps}
@@ -4796,8 +4590,7 @@ export default function Watchlist() {
     <ErrorBoundary>
       {/* The Watches, Articles and Guides tabs swap the shell for the shared page
           (src/ui). The swap is at the shell boundary, not inside it, so the shells'
-          chrome is untouched for everything else — and ChatBubbleHost /
-          ConfirmHost below still mount either way. */}
+          chrome is untouched for everything else, and ConfirmHost below still mounts either way. */}
       {styleSheetOn
         ? <StyleSheet tabs={styleSheetTabs} authJSX={authJSX} isMobile={isMobile}
                       onHome={() => { window.location.href = "/"; }} />
@@ -4815,18 +4608,6 @@ export default function Watchlist() {
       <ConfirmHost />
       {/* The browser's tint follows whichever surface is at the top. */}
       <ChromeTint dark={dark} light={chromeIsLight({ catalogFullPage })} />
-      <ChatBubbleHost
-        seedItem={lumeSeedItem}
-        liveItems={items}
-        auctionLotItems={auctionLotItems}
-        articles={adminHidden.size ? homeArticles.filter(a => !adminHidden.has(shortHash(a.url))) : homeArticles}
-        watchlist={watchlist}
-        savedSearches={userSearches}
-        cardCtx={{
-          watchlist, hidden, handleWish, isAdmin, toggleHide, user,
-          openCollectionPicker, primaryCurrency, handleShare, observeCard, onClickListing,
-        }}
-      />
     </ErrorBoundary>
   );
 }

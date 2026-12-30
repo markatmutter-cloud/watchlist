@@ -46,12 +46,6 @@ describe("SettingsModal", () => {
     expect(screen.getByRole("radio", { name: /EUR/ })).toBeInTheDocument();
   });
 
-  test("the default-landing 'Make Lumé my home' preference is gone (removed with the Lumé tab 2026-06-18)", () => {
-    render(<SettingsModal open={true} {...baseProps} user={{ id: "u1" }} />);
-    expect(screen.queryByText("Make Lumé my home")).not.toBeInTheDocument();
-    expect(screen.queryByText("Where the app opens")).not.toBeInTheDocument();
-  });
-
   test("renders the mobile column picker (1/2/3) when isMobile", () => {
     render(<SettingsModal open={true} {...baseProps} isMobile />);
     expect(screen.getByRole("radio", { name: "1" })).toBeInTheDocument();

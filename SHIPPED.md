@@ -790,6 +790,8 @@ within each section roughly last.
   runs multi-turn scenarios through the real prompt+data on the real models, then
   an LLM judge grades each reply against the LUME_TONE_GUIDANCE rubric. Dev tool
   (needs the API key); the systematic replacement for spot-checking live.
+- **2026-12-30 — Lumé and Watch Challenges removed (Mark).** Chat, its endpoint, eval workflow and the
+  Challenges tool are gone; saved challenges stay in the database, hidden. Design notes in `docs/retired/`.
 
 ## UI & chrome (cross-cutting)
 

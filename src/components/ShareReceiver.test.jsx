@@ -26,11 +26,8 @@ describe("ShareReceiver", () => {
         onClickListing={() => {}}
         setTab={() => {}}
         resetTick={0}
-        openTick={0}
-        openListingId={null}
         openCollectionPicker={null}
         handleShare={null}
-        onSeedItem={() => {}}
       />
     );
     expect(container).toBeEmptyDOMElement();

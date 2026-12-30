@@ -43,11 +43,6 @@ const baseCollectionsApi = {
   addManualItem: noopAsync,
   markItemAsSold: noopAsync,
   reorderItems: noopAsync,
-  createChallenge: noopAsync,
-  updateChallenge: noopAsync,
-  addToShortlist: noopAsync,
-  togglePickStatus: noopAsync,
-  updateReasoning: noopAsync,
   inviteCollaborator: noopAsync,
   revokeCollaborator: noopAsync,
   acceptInvite: noopAsync,
@@ -89,8 +84,6 @@ function buildProps(overrides = {}) {
     startCreateCollection: noop,
     observeCard: noop,
     onClickListing: noop,
-    pendingChallengeDrillId: null,
-    clearPendingChallengeDrill: noop,
     collectionsSubTab: "my-collection",
     setCollectionsSubTab: noop,
     tabResetTick: 0,
@@ -129,12 +122,6 @@ describe("CollectionsTab render-without-crash", () => {
   test("Lists sub-tab renders without throwing (no lists yet)", () => {
     expect(() => {
       render(<CollectionsTab {...buildProps({ collectionsSubTab: "lists" })} />);
-    }).not.toThrow();
-  });
-
-  test("Challenges sub-tab renders without throwing", () => {
-    expect(() => {
-      render(<CollectionsTab {...buildProps({ collectionsSubTab: "challenges" })} />);
     }).not.toThrow();
   });
 

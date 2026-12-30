@@ -51,23 +51,23 @@ describe("src/ui", () => {
   const MIGRATED = [
     "components/EditorialView.js", "components/ReferenceBrowse.js",
     "components/MagazineWatches.js", "components/FilterDrawer.js", "components/ListingsFilters.js",
-    "components/LumeConversation.js", "components/ChatBubbleHost.js", "components/LumeCanvas.js",
+   
     "components/ReferencesTab.js", "components/CatalogPage.js", "components/ListsPage.js",
     "components/CollectionsTab.js", "components/AuctionCalendar.js", "components/ReferencePage.js",
-    "components/SearchResultsView.js", "components/ActiveFiltersStrip.js", "components/ChallengesView.js",
-    "components/ChallengeReceiver.js", "components/ListReviewMode.js",
+    "components/SearchResultsView.js", "components/ActiveFiltersStrip.js",
+    "components/ListReviewMode.js",
     "components/CollectionEditModal.js", "components/FavSearchModal.js", "components/AddSearchModal.js",
     "components/ConfirmModal.js", "components/SignInPromptModal.js", "components/MarkAsSoldModal.js",
     "components/ManageListSheet.js", "components/ManualEntryForm.js", "components/ListingPickerModal.js",
-    "components/CollectionPickerModal.js", "components/NotePickerModal.js", "components/TrackNewItemModal.js",
+    "components/CollectionPickerModal.js", "components/TrackNewItemModal.js",
     "components/SettingsModal.js", "components/AboutModal.js", "components/WatchDetailSheet.js",
-    "components/SharedReceiveFrame.js", "components/ChallengeFlow.js", "components/AdminTab.js",
+    "components/SharedReceiveFrame.js", "components/AdminTab.js",
     "components/SizeCompare.js", "components/Links.js", "components/SiteFooter.js",
     "components/ViewSettingsControls.js", "components/CardShell.js",
     "components/Breadcrumb.js", "components/ErrorBoundary.js", "components/LotMigrationBanner.js",
-    "components/LumeModule.js", "components/LumeResultGrid.js", "components/LumeResultPanel.js",
+   
     "components/CardStrip.js", "components/MagazineHome.js",
-    "components/LumeMemorySettings.js", "components/LumeLead.js", "components/ListRow.js", "components/DossierBlocks.js",
+    "components/ListRow.js", "components/DossierBlocks.js",
   ];
   const LEGACY = [
     /from "\.\/StandardFilterBar"/, /from "\.\/PageHeader"/, /from "\.\/Chip"/, /from "\.\/SavedPill"/,
@@ -84,14 +84,12 @@ describe("src/ui", () => {
   });
 
   // One form field. A raw <input>/<select>/<textarea> in a page or dialog is a hand-rolled look
-  // (its own border, radius, padding): use Input / Textarea / Select. LumeInput's chat box is the
-  // one exception (it lives in the Lumé panel's own composer, styled by .ui-lume-*).
+  // (its own border, radius, padding): use Input / Textarea / Select.
   const FIELD_OK = [/type="(file|hidden|checkbox|search)"/];
-  const FIELD_EXEMPT = ["components/LumeInput.js"];
   const componentFiles = fs.readdirSync(path.join(__dirname, "..", "components"))
     .filter((f) => f.endsWith(".js") && !f.endsWith(".test.js"))
     .map((f) => `components/${f}`).concat(["App.js"]);
-  test.each(componentFiles.filter((f) => !FIELD_EXEMPT.includes(f)))("%s has no raw form fields", (file) => {
+  test.each(componentFiles)("%s has no raw form fields", (file) => {
     const src = fs.readFileSync(path.join(__dirname, "..", file), "utf8")
       .replace(/^\s*\/\/[^\n]*$/gm, "").replace(/\/\*[\s\S]*?\*\//g, "");
     const offenders = [];
@@ -112,9 +110,8 @@ describe("src/ui", () => {
   });
 
   // One page-content heading. A hand-sized <h1> in a page is a one-off title (18px here, 22px
-  // there, Bodoni on a list): use SectionHead. The exceptions are not page headings: Lumé's lead
-  // headline, a guide's hero title over its photo, and the masthead wordmark.
-  const H1_EXEMPT = ["components/LumeLead.js", "components/ReferencePage.js", "components/MagazineChrome.js"];
+  // there, Bodoni on a list): use SectionHead. The exceptions are not page headings: a guide's hero title over its photo, and the masthead wordmark.
+  const H1_EXEMPT = [ "components/ReferencePage.js", "components/MagazineChrome.js"];
   test.each(componentFiles.filter((f) => !H1_EXEMPT.includes(f)))("%s has no hand-sized <h1>", (file) => {
     const src = fs.readFileSync(path.join(__dirname, "..", file), "utf8")
       .replace(/^\s*\/\/[^\n]*$/gm, "").replace(/\/\*[\s\S]*?\*\//g, "");

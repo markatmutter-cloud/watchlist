@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useRef, useMemo } from "react";
 import { supabase } from "../supabase";
 import { Card } from "./Card";
-import { ChallengesView } from "./ChallengesView";
 import { ManualEntryForm } from "./ManualEntryForm";
 import { ListingPickerModal } from "./ListingPickerModal";
 import { MarkAsSoldModal } from "./MarkAsSoldModal";
@@ -30,7 +29,6 @@ import { Section } from "./Section";
 //   lists         — user-created lists + shared inbox + Hidden
 //                   synthetic row. Drilling into a row shows that
 //                   list's items as a Card grid.
-//   challenges    — Watch Challenges (delegates to ChallengesView).
 //
 // Sub-tab dispatch is driven by `collectionsSubTab` from App.js.
 // `?col=<uuid>` URL param is now used only in the Lists sub-tab —
@@ -352,8 +350,6 @@ export function CollectionsTab({
   startCreateCollection,
   observeCard,
   onClickListing,
-  pendingChallengeDrillId,
-  clearPendingChallengeDrill,
   collectionsSubTab,
   setCollectionsSubTab,
   tabResetTick,
@@ -488,16 +484,6 @@ export function CollectionsTab({
     return () => window.removeEventListener("popstate", onPop);
   }, []);
 
-  // Take-this-challenge → drill straight into the challenges
-  // surface. App.js sets pendingChallengeDrillId after the receive
-  // flow creates the challenge; switch to the challenges sub-tab so
-  // ChallengesView mounts and reads the prop.
-  useEffect(() => {
-    if (pendingChallengeDrillId && setCollectionsSubTab) {
-      setCollectionsSubTab("challenges");
-    }
-  }, [pendingChallengeDrillId, setCollectionsSubTab]);
-
   // Just-created list → switch to the Lists sub-tab so ListsView mounts and
   // reads pendingOpenListId to drill straight in (Mark 2026-06-01).
   useEffect(() => {
@@ -511,7 +497,7 @@ export function CollectionsTab({
       <EmptyState
         size="tall"
         heading="Sign in to organize your watches"
-        blurb="Owned watches, watches you've sold, your wishlist, custom lists, challenges, all in one place. Sync across every device."
+        blurb="Owned watches, watches you've sold, your wishlist, and custom lists, all in one place. Sync across every device."
         action={isAuthConfigured && (
           <Button primary inline onClick={signInWithGoogle}>Sign in</Button>
         )}
@@ -639,27 +625,10 @@ export function CollectionsTab({
         setCollectionCover={collectionsApi?.setCollectionCover}
       />
     );
-  } else if (subTab === "challenges") {
-    body = (
-      <ChallengesView
-        user={user}
-        isAuthConfigured={isAuthConfigured}
-        signInWithGoogle={signInWithGoogle}
-        collectionsApi={collectionsApi}
-        allListings={allListings}
-        watchlist={watchlist}
-        hidden={hidden}
-        primaryCurrency={primaryCurrency}
-        handleShare={handleShare}
-        pendingChallengeDrillId={pendingChallengeDrillId}
-        clearPendingChallengeDrill={clearPendingChallengeDrill}
-      />
-    );
   }
 
   return (
-    // No paddingTop here — each inner view (ListsView / MyWatchesView /
-    // ChallengesView) already adds `paddingTop: 4` so the SubTabIntro
+    // No paddingTop here — each inner view (ListsView / MyWatchesView) already adds `paddingTop: 4` so the SubTabIntro
     // banner lines up with the Searches sub-tab in WatchlistTab. Adding
     // 4px here too made these three sub-tabs sit 4px lower than Searches
     // (Mark feedback 2026-05-11).

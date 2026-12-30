@@ -16,14 +16,13 @@ describe("AboutModal", () => {
   test("renders the About view by default", () => {
     render(<AboutModal open onClose={() => {}} primaryCurrency="USD" />);
     expect(screen.getByText("What you can do")).toBeInTheDocument();
-    expect(screen.getByText("Ask")).toBeInTheDocument(); // Lumé card
+    expect(screen.queryByText("Ask")).toBeNull(); // Lumé retired 2026-12-30
     expect(screen.getByText("Get started →")).toBeInTheDocument();
   });
 
   test("toggles to the How-it-works view and back", () => {
     render(<AboutModal open onClose={() => {}} primaryCurrency="USD" />);
     fireEvent.click(screen.getByText("How it works"));
-    expect(screen.getByText("Ask Lumé")).toBeInTheDocument();
     expect(screen.getByText("Heart watches")).toBeInTheDocument();
     fireEvent.click(screen.getByText("← About"));
     expect(screen.getByText("What you can do")).toBeInTheDocument();

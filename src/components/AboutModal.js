@@ -17,8 +17,7 @@ import { buildFeedbackMailto, captureFeedbackContext } from "../utils";
 //     so it never rots.
 //   - No letter badges on the feature cards (B/S/P/L/D read as
 //     keyboard shortcuts). Plain bold verbs.
-//   - Lumé gets a card ("Ask"); the recommender rides inside
-//     "Discover" with the part-machine/part-human/still-learning
+//   - The recommender rides inside "Discover" with the part-machine/part-human/still-learning
 //     transparency framing (locked recommender-trust language).
 //   - Keep the "obsession (/financial situation)" line — Mark's voice.
 //
@@ -78,7 +77,6 @@ const FEATURES = [
   ["Learn",  "Hand-built reference guides on the watches worth knowing, plus a daily feed of articles from across the watch world."],
   ["Discover", "Auction archives, price movement, and AI-mapped connections between references. Part machine, part human, still learning."],
   ["Plan",   "Track what you own, what you've sold, and what you'd buy next. See the cash impact of your moves before you make them."],
-  ["Ask",    "Lumé, the site's resident watch expert. Ask about a reference, a listing, or what to look for. Grounded in the site's own data, and honest when it doesn't know."],
 ];
 
 // "How it works" — the second view. Each row is a short verb +
@@ -95,7 +93,6 @@ const HOW_TO_USE = [
   ["Track what you own", "Open Watchbox from the account menu. + Add a watch (off-platform, with photo) or + From feed (an existing dealer listing). Tap a watch for the detail sheet: your thoughts, buy/sell numbers, journal."],
   ["Plan a move",   "Watchbox → Plan. Tap ↑ on a watch in your Collection to flag it for sale; pick from the picker below to add to your shortlist. Net cash impact updates live."],
   ["Read the guides", "Reference Guides tab → open a guide. A guide covers the reference's history, what to look for, and how examples differ."],
-  ["Ask Lumé",      "Tap the speech bubble in the corner of any page. Ask about a reference, a listing, or what to look for. Answers come from the site's own data."],
 ];
 
 export function AboutModal({ open, onClose, primaryCurrency }) {
