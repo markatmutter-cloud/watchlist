@@ -6,16 +6,16 @@
     "rows": 65
   },
   "Amsterdam Watch Company": {
-    "fingerprint": "7e85abd4137cf7d6",
+    "fingerprint": "3203425e0dd72e16",
     "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 346
+    "rows": 354
   },
   "Analog Shift": {
-    "fingerprint": "1c9307290a5f8c9a",
+    "fingerprint": "8ce59a80ef9966c2",
     "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 713
+    "rows": 709
   },
   "Belmont Watches": {
     "fingerprint": "c1ef99a5ed351f65",
@@ -36,10 +36,10 @@
     "rows": 141
   },
   "Central Watch": {
-    "fingerprint": "7f4d91d8e48c6e76",
-    "lastChanged": "2026-12-30",
+    "fingerprint": "8b0a433c0d6f2240",
+    "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 212
+    "rows": 209
   },
   "Chronoholic": {
     "fingerprint": "1e046eb43f7384b8",
@@ -54,10 +54,10 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "d8e6b94d0da44bc0",
+    "fingerprint": "3173b5e5dd5c6254",
     "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 101
+    "rows": 99
   },
   "Craft & Tailored": {
     "fingerprint": "3591da772c924451",
@@ -90,16 +90,16 @@
     "rows": 37
   },
   "Hairspring": {
-    "fingerprint": "6f1cf4c6c2393715",
+    "fingerprint": "dd37e8d02c9e3e92",
     "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 54
+    "rows": 55
   },
   "Heuertime": {
-    "fingerprint": "bf7873de7cdbdc24",
+    "fingerprint": "07c57ab04a105801",
     "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 26
+    "rows": 19
   },
   "Huntington Company": {
     "fingerprint": "4df8c120b21906ba",
@@ -132,16 +132,16 @@
     "rows": 106
   },
   "Pascal Karp": {
-    "fingerprint": "3560c9e8479457f5",
-    "lastChanged": "2026-12-30",
+    "fingerprint": "076513100b2b6183",
+    "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
     "rows": 106
   },
   "Romain R\u00e9a": {
-    "fingerprint": "03444774d79acdd4",
-    "lastChanged": "2026-12-30",
+    "fingerprint": "467cfef0e6d11fae",
+    "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 228
+    "rows": 229
   },
   "S.Song Watches": {
     "fingerprint": "fdb175262e9ccb47",
@@ -150,19 +150,19 @@
     "rows": 12
   },
   "Salt Vintage Watches": {
-    "fingerprint": "ab0b521795232377",
-    "lastChanged": "2026-12-30",
-    "lastSeen": "2026-12-31",
-    "rows": 52
-  },
-  "Shuck the Oyster": {
-    "fingerprint": "187f1b6de5b2cf65",
+    "fingerprint": "520323bff1af05c3",
     "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 10
+    "rows": 51
+  },
+  "Shuck the Oyster": {
+    "fingerprint": "b3739a0edf1171de",
+    "lastChanged": "2026-12-31",
+    "lastSeen": "2026-12-31",
+    "rows": 31
   },
   "Sierra Time Co": {
-    "fingerprint": "72b4d5567ec07a7e",
+    "fingerprint": "48f6c8bb3bbde0e4",
     "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
     "rows": 39
@@ -198,10 +198,10 @@
     "rows": 95
   },
   "Tropical Watch": {
-    "fingerprint": "632a76918f19bd0c",
+    "fingerprint": "152c3a5134eeb526",
     "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 123
+    "rows": 122
   },
   "Vintage Watch Collective": {
     "fingerprint": "c357eb260d3858eb",
@@ -222,10 +222,10 @@
     "rows": 40
   },
   "Vision Vintage Watches": {
-    "fingerprint": "e00ffc37a3a14890",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "ebc97d678295ba93",
+    "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 117
+    "rows": 118
   },
   "Watch Brothers London": {
     "fingerprint": "8e18861a22897811",
@@ -264,10 +264,10 @@
     "rows": 2
   },
   "Wind Vintage": {
-    "fingerprint": "d438013335404dcf",
-    "lastChanged": "2026-12-30",
+    "fingerprint": "4260342e520d73a2",
+    "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 205
+    "rows": 207
   },
   "calendar:antiquorum": {
     "fingerprint": "b40f198606c07f9c",
@@ -426,9 +426,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "9c6a96531248a228",
+    "fingerprint": "c2fa20843b45c274",
     "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 14880
+    "rows": 14897
   }
 }

@@ -1,9 +1,21 @@
 {
-  "amsterdamvintagewatches": {
+  "belmont": {
     "misses": 1,
     "reason": "no CSV produced this run"
   },
-  "wok": {
+  "bulangandsons": {
+    "misses": 1,
+    "reason": "no CSV produced this run"
+  },
+  "huntington": {
+    "misses": 1,
+    "reason": "no CSV produced this run"
+  },
+  "thevintagewatch": {
+    "misses": 1,
+    "reason": "no CSV produced this run"
+  },
+  "vintagewatchfam": {
     "misses": 1,
     "reason": "no CSV produced this run"
   }
