@@ -305,6 +305,30 @@ def snoozed_names(today: str | None = None) -> dict[str, str]:
     return out
 
 
+# The home scraper (scripts/bonhams_residential_scrape.sh) writes today's date
+# here on every run, even a failed one. Its data files prove nothing: they sit in
+# the repo, so CI "sees" them every run however long the machine has been off. It
+# went quiet on 2026-12-25 and nothing said so for five days.
+HOME_STATUS = DATA / "residential_status.json"
+HOME_BUDGET = 2
+
+
+def home_scraper_silent(path: Path | None = None, today: str | None = None) -> dict | None:
+    """The home machine's own stale() row, or None while it is reporting in."""
+    path = path or HOME_STATUS
+    try:
+        last = max(v["lastRun"] for v in json.loads(path.read_text()).values())
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        last = None
+    age = _age(last, today or _today())
+    if age <= HOME_BUDGET:
+        return None
+    since = f"since {last} ({age}d)" if last else "(no readable status file)"
+    return {"key": "home scraper", "surface": "home", "seen_age": age, "changed_age": age,
+            "reasons": [f"the Mac that scrapes Bonhams and Lancashire hasn't reported {since}. "
+                        "Is it on, awake and logged in?"]}
+
+
 def stale(ledger: Path = LEDGER, today: str | None = None) -> list[dict]:
     """Sources past their budget, worst first. Snoozed ones are excluded."""
     today = today or _today()
@@ -371,6 +395,9 @@ def main(argv: list[str]) -> int:
               + (f" — {reason}" if reason else ""))
 
     bad = stale(LEDGER)
+    home = home_scraper_silent()
+    if home:
+        bad.insert(0, home)
     if not bad:
         print("Freshness gate: every source is within its staleness budget. ✓")
         return 0

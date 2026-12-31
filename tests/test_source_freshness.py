@@ -282,3 +282,13 @@ def test_a_slow_source_that_stops_scraping_still_pages_fast(tmp_path):
     }))
     bad = sf.stale(ledger, today="2026-09-09")
     assert any("no data for" in r for row in bad for r in row["reasons"])
+
+
+def test_a_silent_home_scraper_pages(tmp_path):
+    """Its data files stay in the repo, so nothing else can notice it stopped."""
+    import source_freshness as sf
+    p = tmp_path / "residential_status.json"
+    p.write_text(json.dumps({"watchesoflancashire": {"lastRun": "2026-12-25", "lastError": "x"}}))
+    assert sf.home_scraper_silent(p, "2026-12-27") is None, "a failed run still proves it is on"
+    assert "2026-12-25" in sf.home_scraper_silent(p, "2026-12-28")["reasons"][0]
+    assert sf.home_scraper_silent(tmp_path / "missing.json", "2026-12-28"), "no file is not good news"
