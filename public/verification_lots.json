@@ -1,15 +1,7 @@
 {
-  "date": "2026-12-30",
-  "updated_at": "2026-12-30T13:37:00+00:00",
-  "alerts": [
-    {
-      "house": "Phillips",
-      "level": "ERROR",
-      "today": 0,
-      "previous": 12,
-      "note": "house absent from today's lot scrape (was present yesterday)"
-    }
-  ],
+  "date": "2026-12-31",
+  "updated_at": "2026-12-31T13:54:33+00:00",
+  "alerts": [],
   "counts": {
     "Antiquorum": 69,
     "Christie's": 639,
