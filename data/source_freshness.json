@@ -54,16 +54,16 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "d8e6b94d0da44bc0",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "b7f7efcbcd9f2259",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-31",
     "rows": 101
   },
   "Craft & Tailored": {
-    "fingerprint": "3591da772c924451",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "383fd57c5382441d",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-31",
-    "rows": 105
+    "rows": 104
   },
   "DB1983": {
     "fingerprint": "545e53b89642050f",
@@ -102,10 +102,10 @@
     "rows": 19
   },
   "Huntington Company": {
-    "fingerprint": "4df8c120b21906ba",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "6636324d05a36d87",
+    "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-31",
-    "rows": 102
+    "rows": 103
   },
   "Luna Royster": {
     "fingerprint": "9c0fa1b3a26c0123",
@@ -126,8 +126,8 @@
     "rows": 21
   },
   "Oliver & Clarke": {
-    "fingerprint": "0874a2c04c70e71e",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "b895038ed963c0e1",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-31",
     "rows": 106
   },
@@ -156,16 +156,16 @@
     "rows": 52
   },
   "Shuck the Oyster": {
-    "fingerprint": "4909ae43edfdfb17",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "7a30c2b9c5be2c61",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-31",
-    "rows": 13
+    "rows": 24
   },
   "Sierra Time Co": {
-    "fingerprint": "72b4d5567ec07a7e",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "597889eb8baf20a1",
+    "lastChanged": "2026-12-29",
     "lastSeen": "2026-12-31",
-    "rows": 39
+    "rows": 35
   },
   "Somlo": {
     "fingerprint": "df20eb52651c4ef7",
@@ -198,14 +198,14 @@
     "rows": 95
   },
   "Tropical Watch": {
-    "fingerprint": "632a76918f19bd0c",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "dd9dee84ccd8974a",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-31",
-    "rows": 123
+    "rows": 121
   },
   "Vintage Watch Collective": {
-    "fingerprint": "c357eb260d3858eb",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "32126fec1b06dde9",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-31",
     "rows": 57
   },
@@ -252,8 +252,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "775884933ba405e6",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "4a5751a478dbe1f9",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-31",
     "rows": 52
   },
@@ -312,10 +312,10 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "75d082ac05df03e3",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "ef481a94a5125096",
+    "lastChanged": "2026-12-30",
     "lastSeen": "2026-12-31",
-    "rows": 38
+    "rows": 39
   },
   "editorial:acollectedman_journal": {
     "fingerprint": "5b2287a5ce9dddd2",
@@ -414,8 +414,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "aea64d5caa44b3fb",
-    "lastChanged": "2026-12-30",
+    "fingerprint": "237b596d7402cca9",
+    "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
     "rows": 7946
   },
@@ -426,9 +426,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "d91035b7d25ec5f7",
+    "fingerprint": "614e31a451462230",
     "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 14879
+    "rows": 14873
   }
 }
