@@ -11,9 +11,7 @@
 #
 # SETUP NOTE (B-99, 2026-09-18): Lancashire now needs a browser, because its
 # Cloudflare challenge is the "managed" kind that only JavaScript satisfies.
-# One-time, in this clone:
-#     pip3 install -r requirements-residential.txt
-#     python3 -m playwright install chromium
+# scripts/install_residential_host.sh installs it.
 # Without it the Lancashire leg fails loudly (and records the failure) while
 # the Bonhams legs carry on untouched.
 #
@@ -35,7 +33,9 @@ export PATH="/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin"
 # Resolve the repo root from this script's location (works in any clone).
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 GIT=/usr/bin/git
-PY=/usr/bin/python3
+# The installer builds this one; macOS's own Python is too old for playwright.
+PY="$HOME/.watchlist-venv/bin/python"
+[ -x "$PY" ] || PY=/usr/bin/python3
 LOG="${HOME}/Library/Logs/watchlist-bonhams-scrape.log"
 
 cd "$REPO" || exit 1

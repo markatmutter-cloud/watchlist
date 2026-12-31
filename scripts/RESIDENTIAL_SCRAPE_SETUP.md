@@ -1,7 +1,7 @@
 # Residential scrape host setup (B-25)
 
 Some sources 403 GitHub's datacenter IPs outright, so they cannot run in CI at
-all. This sets up a residential host — Mark's laptop, via a `launchd`
+all. This sets up a residential host — Mark's Mac Mini, via a `launchd`
 LaunchAgent — to scrape them a few times a day and push the results, which CI's
 `merge.py` then folds in exactly as if they had been scraped centrally.
 
@@ -52,8 +52,9 @@ bash ~/watchlist-bonhams/scripts/install_residential_host.sh
 
 `install_residential_host.sh` is **idempotent and portable** (uses `$HOME`/your
 uid, so it works for any user on any Mac): it sets up the dedicated clone,
-installs `curl-cffi` **and Playwright + Chromium** (Lancashire needs a real
-browser — see B-99), generates the launchd plist with this machine's paths,
+checks this Mac can push, installs `curl-cffi` **and Playwright + Chromium**
+(Lancashire needs a real browser, B-99) into `~/.watchlist-venv` on Python 3.10+
+(macOS's own 3.9 is too old for the pinned Playwright), generates the launchd plist with this machine's paths,
 loads the agent, and does one smoke-test run (approve the one-time git keychain
 prompt when it appears). Re-run it anytime to update or reload. Remove with
 `bash ~/watchlist-bonhams/scripts/uninstall_residential_host.sh`.
@@ -61,7 +62,13 @@ prompt when it appears). Re-run it anytime to update or reload. Remove with
 The manual steps below are what the installer automates — for reference / if you
 want to do it by hand.
 
+**Moving to another Mac:** run the installer on the new one, then the uninstaller
+on the old one. On a Mac that stays on, turn off automatic sleep (System
+Settings > Energy), and leave the user logged in: a LaunchAgent only runs then.
+
 ## Manual setup (what the installer does)
+
+> Out of date for the Python steps: use the installer.
 
 ```bash
 # 1. Dedicated clone (only ever on main). Adjust the path if you like, but then
@@ -113,7 +120,7 @@ realised price at close, so there's nothing to chase between closes.
 
 ```bash
 # Run once now, ignoring the throttle:
-cd ~/watchlist-bonhams && /usr/bin/python3 bonhams_lots_scraper.py --throttle --force
+cd ~/watchlist-bonhams && ~/.watchlist-venv/bin/python bonhams_lots_scraper.py --throttle --force
 
 # Logs:
 tail -f ~/Library/Logs/watchlist-bonhams-scrape.log      # wrapper + scraper
