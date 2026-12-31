@@ -1,22 +1,7 @@
 {
   "date": "2026-12-31",
-  "updated_at": "2026-12-31T01:06:39+00:00",
-  "alerts": [
-    {
-      "source": "Maunder Watches",
-      "level": "ERROR",
-      "today": 0,
-      "previous": 73,
-      "note": "source absent from today's listings (was present yesterday)"
-    },
-    {
-      "source": "Watch Center",
-      "level": "ERROR",
-      "today": 0,
-      "previous": 261,
-      "note": "source absent from today's listings (was present yesterday)"
-    }
-  ],
+  "updated_at": "2026-12-31T09:11:07+00:00",
+  "alerts": [],
   "counts": {
     "Wind Vintage": 149,
     "Tropical Watch": 122,
@@ -30,7 +15,7 @@
     "Oliver & Clarke": 94,
     "Craft & Tailored": 77,
     "Watch Brothers London": 4,
-    "Sierra Time Co": 40,
+    "Sierra Time Co": 39,
     "DB1983": 41,
     "Hairspring": 41,
     "Somlo": 170,
@@ -40,19 +25,18 @@
     "Watchfid": 52,
     "Bulang & Sons": 141,
     "Moonphase": 21,
-    "Huntington Company": 96,
+    "Huntington Company": 95,
     "The Vintage Watch": 31,
     "Chronoholic": 4,
     "Vintage Watch Fam": 675,
-    "Shuck the Oyster": 36,
+    "Shuck the Oyster": 20,
     "Central Watch": 205,
     "Vintage Watch Collective": 49,
     "Vision Vintage Watches": 91,
     "Watchurbia": 2,
     "Watch Club": 47,
-    "Vintage Watch Shop": 40,
     "Watches of Lancashire": 53,
-    "Heuertime": 18,
+    "Heuertime": 25,
     "ClassicHeuer": 43,
     "Luna Royster": 35,
     "S.Song Watches": 12,
@@ -61,8 +45,9 @@
     "Amsterdam Vintage Watches": 62,
     "Salt Vintage Watches": 52,
     "Tommy Zhao": 94,
-    "eBay": 38
+    "eBay": 37,
+    "Vintage Watch Shop": 40
   },
-  "total_listings": 4397,
+  "total_listings": 4385,
   "sources_tracked": 44
 }
