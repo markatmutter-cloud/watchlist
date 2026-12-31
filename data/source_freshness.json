@@ -342,10 +342,10 @@
     "rows": 25
   },
   "editorial:fratello": {
-    "fingerprint": "60254d28d4c13498",
-    "lastChanged": "2026-12-30",
+    "fingerprint": "06408ecc03bc3716",
+    "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
-    "rows": 3882
+    "rows": 3883
   },
   "editorial:hodinkee_picks": {
     "fingerprint": "099ffae56c9959be",
@@ -402,8 +402,8 @@
     "rows": 55
   },
   "editorial:watchfid_editorial": {
-    "fingerprint": "bc906b5786be21b0",
-    "lastChanged": "2026-12-28",
+    "fingerprint": "c559f74c2d4dd3aa",
+    "lastChanged": "2026-12-31",
     "lastSeen": "2026-12-31",
     "rows": 318
   },
