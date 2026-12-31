@@ -1,1 +1,10 @@
-{}
+{
+  "Maunder Watches": {
+    "misses": 1,
+    "reason": "verify_sources ERROR: source absent from today's listings (was present yesterday)"
+  },
+  "Watch Center": {
+    "misses": 1,
+    "reason": "verify_sources ERROR: source absent from today's listings (was present yesterday)"
+  }
+}
