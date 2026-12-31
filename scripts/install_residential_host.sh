@@ -47,8 +47,8 @@ can_push() { GIT_TERMINAL_PROMPT=0 git -C "$CLONE_DIR" push --dry-run origin mai
 if ! can_push; then
   GH="$(command -v gh || true)"; [ -n "$GH" ] || GH=/opt/homebrew/bin/gh
   if [ -x "$GH" ]; then
-    "$GH" auth status -h github.com >/dev/null 2>&1 || "$GH" auth login -h github.com -p https -w
-    "$GH" auth setup-git -h github.com
+    "$GH" auth status -h github.com >/dev/null 2>&1 || "$GH" auth login -h github.com -p https -w || true
+    "$GH" auth setup-git -h github.com || true
   fi
   can_push || { echo "✗ this Mac can't push to the watchlist repo. Sign in with: gh auth login"; exit 1; }
 fi
