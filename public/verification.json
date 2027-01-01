@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updated_at": "2027-01-01T09:29:14+00:00",
+  "updated_at": "2027-01-01T21:29:45+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 151,
@@ -15,9 +15,9 @@
     "Oliver & Clarke": 94,
     "Craft & Tailored": 76,
     "Watch Brothers London": 4,
-    "Sierra Time Co": 39,
+    "Sierra Time Co": 46,
     "DB1983": 41,
-    "Hairspring": 42,
+    "Hairspring": 43,
     "Somlo": 170,
     "Analog Shift": 684,
     "Watches of Knightsbridge": 64,
@@ -29,9 +29,9 @@
     "The Vintage Watch": 31,
     "Chronoholic": 4,
     "Vintage Watch Fam": 667,
-    "Shuck the Oyster": 41,
+    "Shuck the Oyster": 31,
     "Central Watch": 202,
-    "Vintage Watch Collective": 49,
+    "Vintage Watch Collective": 48,
     "Vision Vintage Watches": 92,
     "Watchurbia": 2,
     "Watch Club": 47,
@@ -39,15 +39,15 @@
     "Watches of Lancashire": 53,
     "Heuertime": 18,
     "ClassicHeuer": 43,
-    "Luna Royster": 34,
+    "Luna Royster": 35,
     "S.Song Watches": 12,
     "Swiss Hours": 70,
     "Amsterdam Watch Company": 343,
     "Amsterdam Vintage Watches": 62,
-    "Salt Vintage Watches": 51,
+    "Salt Vintage Watches": 63,
     "Tommy Zhao": 94,
-    "eBay": 39
+    "eBay": 37
   },
-  "total_listings": 4379,
+  "total_listings": 4387,
   "sources_tracked": 44
 }

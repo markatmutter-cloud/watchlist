@@ -54,8 +54,8 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "3173b5e5dd5c6254",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "85a0523008a045ea",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
     "rows": 99
   },
@@ -90,10 +90,10 @@
     "rows": 37
   },
   "Hairspring": {
-    "fingerprint": "4b4f4d998b50f699",
+    "fingerprint": "0052d0606e367fc7",
     "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 55
+    "rows": 56
   },
   "Heuertime": {
     "fingerprint": "07c57ab04a105801",
@@ -108,10 +108,10 @@
     "rows": 89
   },
   "Luna Royster": {
-    "fingerprint": "6faa85951a1c5fef",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "307f4100d4169e9b",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 34
+    "rows": 35
   },
   "Menta Watches": {
     "fingerprint": "6b799cfae12be1e6",
@@ -126,10 +126,10 @@
     "rows": 21
   },
   "Oliver & Clarke": {
-    "fingerprint": "0874a2c04c70e71e",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "4ea62da2ec0acff0",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 106
+    "rows": 104
   },
   "Pascal Karp": {
     "fingerprint": "076513100b2b6183",
@@ -150,22 +150,22 @@
     "rows": 12
   },
   "Salt Vintage Watches": {
-    "fingerprint": "520323bff1af05c3",
-    "lastChanged": "2026-12-31",
-    "lastSeen": "2027-01-01",
-    "rows": 51
-  },
-  "Shuck the Oyster": {
-    "fingerprint": "c17cc5302ce12634",
+    "fingerprint": "67304ff9f838db58",
     "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 23
+    "rows": 63
+  },
+  "Shuck the Oyster": {
+    "fingerprint": "0325c2dc32ccc5f1",
+    "lastChanged": "2027-01-01",
+    "lastSeen": "2027-01-01",
+    "rows": 11
   },
   "Sierra Time Co": {
-    "fingerprint": "48f6c8bb3bbde0e4",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "9a2a15038e5c2986",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 39
+    "rows": 46
   },
   "Somlo": {
     "fingerprint": "df20eb52651c4ef7",
@@ -186,10 +186,10 @@
     "rows": 32
   },
   "Tokant": {
-    "fingerprint": "6d531bfb734d5bc0",
-    "lastChanged": "2026-12-29",
+    "fingerprint": "86c141a88574d3c5",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 33
+    "rows": 31
   },
   "Tommy Zhao": {
     "fingerprint": "ddffe09520f8214c",
@@ -198,19 +198,19 @@
     "rows": 95
   },
   "Tropical Watch": {
-    "fingerprint": "ad9b7a16c97c7ee1",
+    "fingerprint": "8cae33d5f310d0e9",
     "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 122
+    "rows": 121
   },
   "Vintage Watch Collective": {
-    "fingerprint": "c357eb260d3858eb",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "5fb0ee4e071c7ac0",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
     "rows": 57
   },
   "Vintage Watch Fam": {
-    "fingerprint": "e898b00e468a1b0a",
+    "fingerprint": "ef49ded1b00ba534",
     "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
     "rows": 682
@@ -426,9 +426,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "427305d64040577c",
+    "fingerprint": "7aefca07a8ad1203",
     "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 14898
+    "rows": 14918
   }
 }
