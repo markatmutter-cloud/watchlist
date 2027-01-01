@@ -12,10 +12,10 @@
     "rows": 354
   },
   "Analog Shift": {
-    "fingerprint": "8ce59a80ef9966c2",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "de91dec0fa823eb4",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 709
+    "rows": 708
   },
   "Belmont Watches": {
     "fingerprint": "c1ef99a5ed351f65",
@@ -60,10 +60,10 @@
     "rows": 99
   },
   "Craft & Tailored": {
-    "fingerprint": "3591da772c924451",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "6780b0375ea00ea1",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 105
+    "rows": 104
   },
   "DB1983": {
     "fingerprint": "545e53b89642050f",
@@ -90,8 +90,8 @@
     "rows": 37
   },
   "Hairspring": {
-    "fingerprint": "dd37e8d02c9e3e92",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "4b4f4d998b50f699",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
     "rows": 55
   },
@@ -102,10 +102,10 @@
     "rows": 19
   },
   "Huntington Company": {
-    "fingerprint": "4df8c120b21906ba",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "4c056f2cf4db0d42",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 102
+    "rows": 89
   },
   "Luna Royster": {
     "fingerprint": "6faa85951a1c5fef",
@@ -156,10 +156,10 @@
     "rows": 51
   },
   "Shuck the Oyster": {
-    "fingerprint": "b3739a0edf1171de",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "48b54a9b58bf520b",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 31
+    "rows": 25
   },
   "Sierra Time Co": {
     "fingerprint": "48f6c8bb3bbde0e4",
@@ -198,8 +198,8 @@
     "rows": 95
   },
   "Tropical Watch": {
-    "fingerprint": "152c3a5134eeb526",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "ad9b7a16c97c7ee1",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
     "rows": 122
   },
@@ -210,10 +210,10 @@
     "rows": 57
   },
   "Vintage Watch Fam": {
-    "fingerprint": "830fe86ce0f08117",
-    "lastChanged": "2026-12-30",
+    "fingerprint": "e898b00e468a1b0a",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 690
+    "rows": 682
   },
   "Vintage Watch Shop": {
     "fingerprint": "007f801eb7f54544",
@@ -252,8 +252,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "775884933ba405e6",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "a7447358b0fb3a6b",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
     "rows": 52
   },
@@ -264,8 +264,8 @@
     "rows": 2
   },
   "Wind Vintage": {
-    "fingerprint": "4260342e520d73a2",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "fc830d76547628dd",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
     "rows": 207
   },
@@ -414,8 +414,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "14e382cc151dc6c2",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "f4a45acdebac3550",
+    "lastChanged": "2026-12-31",
     "lastSeen": "2027-01-01",
     "rows": 7946
   },
@@ -426,9 +426,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "c2fa20843b45c274",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "965f4b44ea9df011",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 14897
+    "rows": 14898
   }
 }
