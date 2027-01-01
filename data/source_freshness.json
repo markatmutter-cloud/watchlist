@@ -156,10 +156,10 @@
     "rows": 51
   },
   "Shuck the Oyster": {
-    "fingerprint": "48b54a9b58bf520b",
+    "fingerprint": "c17cc5302ce12634",
     "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 25
+    "rows": 23
   },
   "Sierra Time Co": {
     "fingerprint": "48f6c8bb3bbde0e4",
@@ -312,10 +312,10 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "0a2f1f96054124f6",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "80bcf6b3f318459c",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
-    "rows": 40
+    "rows": 39
   },
   "editorial:acollectedman_journal": {
     "fingerprint": "5b2287a5ce9dddd2",
@@ -414,8 +414,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "f4a45acdebac3550",
-    "lastChanged": "2026-12-31",
+    "fingerprint": "14e382cc151dc6c2",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
     "rows": 7946
   },
@@ -426,7 +426,7 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "965f4b44ea9df011",
+    "fingerprint": "d3d0cc8159ab64f5",
     "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-01",
     "rows": 14898
