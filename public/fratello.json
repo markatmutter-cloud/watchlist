@@ -12948,7 +12948,7 @@
     "model_line": null,
     "published_at": "2026-12-02",
     "reference_no": null,
-    "scraped_at": "2026-12-03T09:56:40Z",
+    "scraped_at": "2027-01-02T15:12:27Z",
     "slug": "event-invitation-join-us-for-an-omega-x-fratello-evening-on-december-15",
     "source": "fratello",
     "source_type": "editorial_blog",
@@ -12957,9 +12957,9 @@
       "news"
     ],
     "title": "Event Invitation: Join Us For An OMEGA × Fratello Evening On December 15",
-    "updated_at": "2026-12-02",
+    "updated_at": "2026-12-03",
     "url": "https://www.fratellowatches.com/event-invitation-join-us-for-an-omega-x-fratello-evening-on-december-15/",
-    "word_count": 909
+    "word_count": 130
   },
   "https://www.fratellowatches.com/event-report-24-hours-of-spa-with-iwc-and-amg/": {
     "author": "Fratello",
@@ -37575,7 +37575,7 @@
     "model_line": null,
     "published_at": "2026-12-02",
     "reference_no": null,
-    "scraped_at": "2026-12-03T09:56:40Z",
+    "scraped_at": "2027-01-02T15:12:30Z",
     "slug": "my-first-g-shock-the-g-5600ue-1",
     "source": "fratello",
     "source_type": "editorial_blog",
@@ -48400,7 +48400,7 @@
     "model_line": null,
     "published_at": "2026-12-03",
     "reference_no": null,
-    "scraped_at": "2026-12-03T09:56:40Z",
+    "scraped_at": "2027-01-02T15:12:27Z",
     "slug": "rjs-best-watches-of-2026-featuring-piaget-chopard-fleming-rolex-and-more",
     "source": "fratello",
     "source_type": "editorial_blog",
@@ -48410,9 +48410,9 @@
       "review"
     ],
     "title": "RJ’s Best Watches Of 2026: Featuring Piaget, Chopard, Fleming, Rolex, And More",
-    "updated_at": "2026-12-03",
+    "updated_at": "2026-12-04",
     "url": "https://www.fratellowatches.com/rjs-best-watches-of-2026-featuring-piaget-chopard-fleming-rolex-and-more/",
-    "word_count": 1999
+    "word_count": 1993
   },
   "https://www.fratellowatches.com/rjs-gada-watch-the-omega-speedmaster-calibre-321/": {
     "author": "Fratello",
@@ -78129,6 +78129,25 @@
     "updated_at": "2021-08-10",
     "url": "https://www.fratellowatches.com/the-vintage-watches-that-have-entered-the-collection-in-2021-so-far/",
     "word_count": 1300
+  },
+  "https://www.fratellowatches.com/the-watch-and-the-wearer-andre-labans-tudor-submariner/": {
+    "author": "Fratello",
+    "brand": "Tudor",
+    "excerpt": "With Tudor having just celebrated its 100th anniversary in 2026, there’s no shortage of stories about the brand’s watches on famous wrists. This one belonged to someone most watch fans have never heard of. He was a chemical engineer",
+    "image": "https://www.fratellowatches.com/cdn-cgi/image/anim=false/wp-content/uploads/2026/12/Laban-Tudor-sub-cover.jpg",
+    "model": null,
+    "model_line": null,
+    "published_at": "2027-01-02",
+    "reference_no": null,
+    "scraped_at": "2027-01-02T15:12:27Z",
+    "slug": "the-watch-and-the-wearer-andre-labans-tudor-submariner",
+    "source": "fratello",
+    "source_type": "editorial_blog",
+    "sub_model": null,
+    "title": "The Watch And The Wearer: André Laban’s Tudor Submariner",
+    "updated_at": "2027-01-02",
+    "url": "https://www.fratellowatches.com/the-watch-and-the-wearer-andre-labans-tudor-submariner/",
+    "word_count": 1155
   },
   "https://www.fratellowatches.com/the-watch-and-the-wearer-bluey-truscotts-gold-rolex/": {
     "author": "Fratello",
