@@ -54,7 +54,7 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "e0a7f431f26d69b5",
+    "fingerprint": "3f7a15e054501147",
     "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
     "rows": 99
@@ -84,10 +84,10 @@
     "rows": 5
   },
   "Grey & Patina": {
-    "fingerprint": "8a0f5120a4e719e0",
-    "lastChanged": "2026-12-30",
+    "fingerprint": "ec612afccf1f0a38",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
-    "rows": 37
+    "rows": 38
   },
   "Hairspring": {
     "fingerprint": "0052d0606e367fc7",
@@ -126,10 +126,10 @@
     "rows": 21
   },
   "Oliver & Clarke": {
-    "fingerprint": "4ea62da2ec0acff0",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "24f34902f268faf5",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
-    "rows": 104
+    "rows": 103
   },
   "Pascal Karp": {
     "fingerprint": "076513100b2b6183",
@@ -156,16 +156,16 @@
     "rows": 63
   },
   "Shuck the Oyster": {
-    "fingerprint": "78baf70f50d311ef",
+    "fingerprint": "f2d54fe7040116d5",
     "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
-    "rows": 23
+    "rows": 17
   },
   "Sierra Time Co": {
-    "fingerprint": "9a2a15038e5c2986",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "b52b72b360011dc0",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
-    "rows": 46
+    "rows": 49
   },
   "Somlo": {
     "fingerprint": "df20eb52651c4ef7",
@@ -204,7 +204,7 @@
     "rows": 121
   },
   "Vintage Watch Collective": {
-    "fingerprint": "c357eb260d3858eb",
+    "fingerprint": "5fb0ee4e071c7ac0",
     "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
     "rows": 57
@@ -258,10 +258,10 @@
     "rows": 52
   },
   "Watchurbia": {
-    "fingerprint": "f628703f96418f00",
-    "lastChanged": "2026-12-16",
+    "fingerprint": "2e647fabd6ebab7f",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
-    "rows": 2
+    "rows": 1
   },
   "Wind Vintage": {
     "fingerprint": "fc830d76547628dd",
@@ -312,8 +312,8 @@
     "rows": 1
   },
   "eBay": {
-    "fingerprint": "e7d341a2ca37412d",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "5dc85d559c0245b8",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
     "rows": 39
   },
@@ -414,8 +414,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "602cde4a29781e02",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "d43aebe4b31c1263",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
     "rows": 7946
   },
@@ -426,9 +426,9 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "7977eec4262f690f",
+    "fingerprint": "e587966641c65ad7",
     "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
-    "rows": 14918
+    "rows": 14923
   }
 }
