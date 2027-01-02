@@ -12,10 +12,10 @@
     "rows": 354
   },
   "Analog Shift": {
-    "fingerprint": "de91dec0fa823eb4",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "1c832e869adec2f3",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
-    "rows": 708
+    "rows": 707
   },
   "Belmont Watches": {
     "fingerprint": "c1ef99a5ed351f65",
@@ -54,8 +54,8 @@
     "rows": 124
   },
   "Collectors Corner NY": {
-    "fingerprint": "85a0523008a045ea",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "e0a7f431f26d69b5",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
     "rows": 99
   },
@@ -156,10 +156,10 @@
     "rows": 63
   },
   "Shuck the Oyster": {
-    "fingerprint": "0325c2dc32ccc5f1",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "78baf70f50d311ef",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
-    "rows": 11
+    "rows": 23
   },
   "Sierra Time Co": {
     "fingerprint": "9a2a15038e5c2986",
@@ -186,10 +186,10 @@
     "rows": 32
   },
   "Tokant": {
-    "fingerprint": "86c141a88574d3c5",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "a0b091f56c05f9f2",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
-    "rows": 31
+    "rows": 30
   },
   "Tommy Zhao": {
     "fingerprint": "ddffe09520f8214c",
@@ -198,14 +198,14 @@
     "rows": 95
   },
   "Tropical Watch": {
-    "fingerprint": "8cae33d5f310d0e9",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "91f9f0338768850c",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
     "rows": 121
   },
   "Vintage Watch Collective": {
-    "fingerprint": "5fb0ee4e071c7ac0",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "c357eb260d3858eb",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
     "rows": 57
   },
@@ -252,8 +252,8 @@
     "rows": 54
   },
   "Watchfid": {
-    "fingerprint": "a7447358b0fb3a6b",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "1cea0e4ebc81c2c0",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
     "rows": 52
   },
@@ -414,8 +414,8 @@
     "rows": 299
   },
   "merged:auction_lots": {
-    "fingerprint": "d43aebe4b31c1263",
-    "lastChanged": "2027-01-02",
+    "fingerprint": "602cde4a29781e02",
+    "lastChanged": "2027-01-01",
     "lastSeen": "2027-01-02",
     "rows": 7946
   },
@@ -426,8 +426,8 @@
     "rows": 133
   },
   "merged:listings": {
-    "fingerprint": "7aefca07a8ad1203",
-    "lastChanged": "2027-01-01",
+    "fingerprint": "7977eec4262f690f",
+    "lastChanged": "2027-01-02",
     "lastSeen": "2027-01-02",
     "rows": 14918
   }

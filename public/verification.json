@@ -1,18 +1,18 @@
 {
-  "date": "2027-01-01",
-  "updated_at": "2027-01-01T21:29:45+00:00",
+  "date": "2027-01-02",
+  "updated_at": "2027-01-02T01:31:56+00:00",
   "alerts": [],
   "counts": {
     "Wind Vintage": 151,
-    "Tropical Watch": 121,
+    "Tropical Watch": 120,
     "Menta Watches": 69,
     "Collectors Corner NY": 90,
     "Falco Watches": 5,
     "Pascal Karp": 105,
-    "Tokant": 32,
+    "Tokant": 30,
     "Romain R\u00e9a": 229,
     "Grey & Patina": 37,
-    "Oliver & Clarke": 94,
+    "Oliver & Clarke": 92,
     "Craft & Tailored": 76,
     "Watch Brothers London": 4,
     "Sierra Time Co": 46,
@@ -29,9 +29,9 @@
     "The Vintage Watch": 31,
     "Chronoholic": 4,
     "Vintage Watch Fam": 667,
-    "Shuck the Oyster": 31,
+    "Shuck the Oyster": 30,
     "Central Watch": 202,
-    "Vintage Watch Collective": 48,
+    "Vintage Watch Collective": 49,
     "Vision Vintage Watches": 92,
     "Watchurbia": 2,
     "Watch Club": 47,
@@ -46,8 +46,8 @@
     "Amsterdam Vintage Watches": 62,
     "Salt Vintage Watches": 63,
     "Tommy Zhao": 94,
-    "eBay": 37
+    "eBay": 38
   },
-  "total_listings": 4387,
+  "total_listings": 4383,
   "sources_tracked": 44
 }
